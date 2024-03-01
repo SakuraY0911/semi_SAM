@@ -1,0 +1,5660 @@
+{
+    "data_isic2018/train/images/761.png": [
+        "data_isic2018/train/masks/761.png"
+    ],
+    "data_isic2018/train/images/573.png": [
+        "data_isic2018/train/masks/573.png"
+    ],
+    "data_isic2018/train/images/1118.png": [
+        "data_isic2018/train/masks/1118.png"
+    ],
+    "data_isic2018/train/images/1828.png": [
+        "data_isic2018/train/masks/1828.png"
+    ],
+    "data_isic2018/train/images/841.png": [
+        "data_isic2018/train/masks/841.png"
+    ],
+    "data_isic2018/train/images/75.png": [
+        "data_isic2018/train/masks/75.png"
+    ],
+    "data_isic2018/train/images/572.png": [
+        "data_isic2018/train/masks/572.png"
+    ],
+    "data_isic2018/train/images/249.png": [
+        "data_isic2018/train/masks/249.png"
+    ],
+    "data_isic2018/train/images/394.png": [
+        "data_isic2018/train/masks/394.png"
+    ],
+    "data_isic2018/train/images/1838.png": [
+        "data_isic2018/train/masks/1838.png"
+    ],
+    "data_isic2018/train/images/903.png": [
+        "data_isic2018/train/masks/903.png"
+    ],
+    "data_isic2018/train/images/150.png": [
+        "data_isic2018/train/masks/150.png"
+    ],
+    "data_isic2018/train/images/1269.png": [
+        "data_isic2018/train/masks/1269.png"
+    ],
+    "data_isic2018/train/images/913.png": [
+        "data_isic2018/train/masks/913.png"
+    ],
+    "data_isic2018/train/images/409.png": [
+        "data_isic2018/train/masks/409.png"
+    ],
+    "data_isic2018/train/images/1630.png": [
+        "data_isic2018/train/masks/1630.png"
+    ],
+    "data_isic2018/train/images/369.png": [
+        "data_isic2018/train/masks/369.png"
+    ],
+    "data_isic2018/train/images/606.png": [
+        "data_isic2018/train/masks/606.png"
+    ],
+    "data_isic2018/train/images/400.png": [
+        "data_isic2018/train/masks/400.png"
+    ],
+    "data_isic2018/train/images/927.png": [
+        "data_isic2018/train/masks/927.png"
+    ],
+    "data_isic2018/train/images/272.png": [
+        "data_isic2018/train/masks/272.png"
+    ],
+    "data_isic2018/train/images/1848.png": [
+        "data_isic2018/train/masks/1848.png"
+    ],
+    "data_isic2018/train/images/1441.png": [
+        "data_isic2018/train/masks/1441.png"
+    ],
+    "data_isic2018/train/images/1221.png": [
+        "data_isic2018/train/masks/1221.png"
+    ],
+    "data_isic2018/train/images/1345.png": [
+        "data_isic2018/train/masks/1345.png"
+    ],
+    "data_isic2018/train/images/1420.png": [
+        "data_isic2018/train/masks/1420.png"
+    ],
+    "data_isic2018/train/images/1730.png": [
+        "data_isic2018/train/masks/1730.png"
+    ],
+    "data_isic2018/train/images/547.png": [
+        "data_isic2018/train/masks/547.png"
+    ],
+    "data_isic2018/train/images/521.png": [
+        "data_isic2018/train/masks/521.png"
+    ],
+    "data_isic2018/train/images/1484.png": [
+        "data_isic2018/train/masks/1484.png"
+    ],
+    "data_isic2018/train/images/978.png": [
+        "data_isic2018/train/masks/978.png"
+    ],
+    "data_isic2018/train/images/1432.png": [
+        "data_isic2018/train/masks/1432.png"
+    ],
+    "data_isic2018/train/images/122.png": [
+        "data_isic2018/train/masks/122.png"
+    ],
+    "data_isic2018/train/images/1532.png": [
+        "data_isic2018/train/masks/1532.png"
+    ],
+    "data_isic2018/train/images/752.png": [
+        "data_isic2018/train/masks/752.png"
+    ],
+    "data_isic2018/train/images/1094.png": [
+        "data_isic2018/train/masks/1094.png"
+    ],
+    "data_isic2018/train/images/0.png": [
+        "data_isic2018/train/masks/0.png"
+    ],
+    "data_isic2018/train/images/1515.png": [
+        "data_isic2018/train/masks/1515.png"
+    ],
+    "data_isic2018/train/images/1381.png": [
+        "data_isic2018/train/masks/1381.png"
+    ],
+    "data_isic2018/train/images/1091.png": [
+        "data_isic2018/train/masks/1091.png"
+    ],
+    "data_isic2018/train/images/1749.png": [
+        "data_isic2018/train/masks/1749.png"
+    ],
+    "data_isic2018/train/images/619.png": [
+        "data_isic2018/train/masks/619.png"
+    ],
+    "data_isic2018/train/images/1589.png": [
+        "data_isic2018/train/masks/1589.png"
+    ],
+    "data_isic2018/train/images/1778.png": [
+        "data_isic2018/train/masks/1778.png"
+    ],
+    "data_isic2018/train/images/5.png": [
+        "data_isic2018/train/masks/5.png"
+    ],
+    "data_isic2018/train/images/1157.png": [
+        "data_isic2018/train/masks/1157.png"
+    ],
+    "data_isic2018/train/images/1105.png": [
+        "data_isic2018/train/masks/1105.png"
+    ],
+    "data_isic2018/train/images/6.png": [
+        "data_isic2018/train/masks/6.png"
+    ],
+    "data_isic2018/train/images/1513.png": [
+        "data_isic2018/train/masks/1513.png"
+    ],
+    "data_isic2018/train/images/732.png": [
+        "data_isic2018/train/masks/732.png"
+    ],
+    "data_isic2018/train/images/1735.png": [
+        "data_isic2018/train/masks/1735.png"
+    ],
+    "data_isic2018/train/images/242.png": [
+        "data_isic2018/train/masks/242.png"
+    ],
+    "data_isic2018/train/images/1252.png": [
+        "data_isic2018/train/masks/1252.png"
+    ],
+    "data_isic2018/train/images/1285.png": [
+        "data_isic2018/train/masks/1285.png"
+    ],
+    "data_isic2018/train/images/711.png": [
+        "data_isic2018/train/masks/711.png"
+    ],
+    "data_isic2018/train/images/305.png": [
+        "data_isic2018/train/masks/305.png"
+    ],
+    "data_isic2018/train/images/1178.png": [
+        "data_isic2018/train/masks/1178.png"
+    ],
+    "data_isic2018/train/images/1729.png": [
+        "data_isic2018/train/masks/1729.png"
+    ],
+    "data_isic2018/train/images/834.png": [
+        "data_isic2018/train/masks/834.png"
+    ],
+    "data_isic2018/train/images/640.png": [
+        "data_isic2018/train/masks/640.png"
+    ],
+    "data_isic2018/train/images/1765.png": [
+        "data_isic2018/train/masks/1765.png"
+    ],
+    "data_isic2018/train/images/1404.png": [
+        "data_isic2018/train/masks/1404.png"
+    ],
+    "data_isic2018/train/images/1518.png": [
+        "data_isic2018/train/masks/1518.png"
+    ],
+    "data_isic2018/train/images/1038.png": [
+        "data_isic2018/train/masks/1038.png"
+    ],
+    "data_isic2018/train/images/1786.png": [
+        "data_isic2018/train/masks/1786.png"
+    ],
+    "data_isic2018/train/images/1585.png": [
+        "data_isic2018/train/masks/1585.png"
+    ],
+    "data_isic2018/train/images/1137.png": [
+        "data_isic2018/train/masks/1137.png"
+    ],
+    "data_isic2018/train/images/1185.png": [
+        "data_isic2018/train/masks/1185.png"
+    ],
+    "data_isic2018/train/images/413.png": [
+        "data_isic2018/train/masks/413.png"
+    ],
+    "data_isic2018/train/images/1817.png": [
+        "data_isic2018/train/masks/1817.png"
+    ],
+    "data_isic2018/train/images/972.png": [
+        "data_isic2018/train/masks/972.png"
+    ],
+    "data_isic2018/train/images/802.png": [
+        "data_isic2018/train/masks/802.png"
+    ],
+    "data_isic2018/train/images/431.png": [
+        "data_isic2018/train/masks/431.png"
+    ],
+    "data_isic2018/train/images/1551.png": [
+        "data_isic2018/train/masks/1551.png"
+    ],
+    "data_isic2018/train/images/1258.png": [
+        "data_isic2018/train/masks/1258.png"
+    ],
+    "data_isic2018/train/images/965.png": [
+        "data_isic2018/train/masks/965.png"
+    ],
+    "data_isic2018/train/images/1632.png": [
+        "data_isic2018/train/masks/1632.png"
+    ],
+    "data_isic2018/train/images/46.png": [
+        "data_isic2018/train/masks/46.png"
+    ],
+    "data_isic2018/train/images/1865.png": [
+        "data_isic2018/train/masks/1865.png"
+    ],
+    "data_isic2018/train/images/1789.png": [
+        "data_isic2018/train/masks/1789.png"
+    ],
+    "data_isic2018/train/images/1346.png": [
+        "data_isic2018/train/masks/1346.png"
+    ],
+    "data_isic2018/train/images/1861.png": [
+        "data_isic2018/train/masks/1861.png"
+    ],
+    "data_isic2018/train/images/1011.png": [
+        "data_isic2018/train/masks/1011.png"
+    ],
+    "data_isic2018/train/images/959.png": [
+        "data_isic2018/train/masks/959.png"
+    ],
+    "data_isic2018/train/images/1223.png": [
+        "data_isic2018/train/masks/1223.png"
+    ],
+    "data_isic2018/train/images/1192.png": [
+        "data_isic2018/train/masks/1192.png"
+    ],
+    "data_isic2018/train/images/908.png": [
+        "data_isic2018/train/masks/908.png"
+    ],
+    "data_isic2018/train/images/229.png": [
+        "data_isic2018/train/masks/229.png"
+    ],
+    "data_isic2018/train/images/435.png": [
+        "data_isic2018/train/masks/435.png"
+    ],
+    "data_isic2018/train/images/1563.png": [
+        "data_isic2018/train/masks/1563.png"
+    ],
+    "data_isic2018/train/images/295.png": [
+        "data_isic2018/train/masks/295.png"
+    ],
+    "data_isic2018/train/images/475.png": [
+        "data_isic2018/train/masks/475.png"
+    ],
+    "data_isic2018/train/images/991.png": [
+        "data_isic2018/train/masks/991.png"
+    ],
+    "data_isic2018/train/images/1586.png": [
+        "data_isic2018/train/masks/1586.png"
+    ],
+    "data_isic2018/train/images/1400.png": [
+        "data_isic2018/train/masks/1400.png"
+    ],
+    "data_isic2018/train/images/1537.png": [
+        "data_isic2018/train/masks/1537.png"
+    ],
+    "data_isic2018/train/images/1434.png": [
+        "data_isic2018/train/masks/1434.png"
+    ],
+    "data_isic2018/train/images/40.png": [
+        "data_isic2018/train/masks/40.png"
+    ],
+    "data_isic2018/train/images/564.png": [
+        "data_isic2018/train/masks/564.png"
+    ],
+    "data_isic2018/train/images/1351.png": [
+        "data_isic2018/train/masks/1351.png"
+    ],
+    "data_isic2018/train/images/772.png": [
+        "data_isic2018/train/masks/772.png"
+    ],
+    "data_isic2018/train/images/1734.png": [
+        "data_isic2018/train/masks/1734.png"
+    ],
+    "data_isic2018/train/images/1398.png": [
+        "data_isic2018/train/masks/1398.png"
+    ],
+    "data_isic2018/train/images/1560.png": [
+        "data_isic2018/train/masks/1560.png"
+    ],
+    "data_isic2018/train/images/826.png": [
+        "data_isic2018/train/masks/826.png"
+    ],
+    "data_isic2018/train/images/706.png": [
+        "data_isic2018/train/masks/706.png"
+    ],
+    "data_isic2018/train/images/57.png": [
+        "data_isic2018/train/masks/57.png"
+    ],
+    "data_isic2018/train/images/1490.png": [
+        "data_isic2018/train/masks/1490.png"
+    ],
+    "data_isic2018/train/images/1335.png": [
+        "data_isic2018/train/masks/1335.png"
+    ],
+    "data_isic2018/train/images/488.png": [
+        "data_isic2018/train/masks/488.png"
+    ],
+    "data_isic2018/train/images/425.png": [
+        "data_isic2018/train/masks/425.png"
+    ],
+    "data_isic2018/train/images/1182.png": [
+        "data_isic2018/train/masks/1182.png"
+    ],
+    "data_isic2018/train/images/471.png": [
+        "data_isic2018/train/masks/471.png"
+    ],
+    "data_isic2018/train/images/1500.png": [
+        "data_isic2018/train/masks/1500.png"
+    ],
+    "data_isic2018/train/images/278.png": [
+        "data_isic2018/train/masks/278.png"
+    ],
+    "data_isic2018/train/images/1644.png": [
+        "data_isic2018/train/masks/1644.png"
+    ],
+    "data_isic2018/train/images/1606.png": [
+        "data_isic2018/train/masks/1606.png"
+    ],
+    "data_isic2018/train/images/649.png": [
+        "data_isic2018/train/masks/649.png"
+    ],
+    "data_isic2018/train/images/1748.png": [
+        "data_isic2018/train/masks/1748.png"
+    ],
+    "data_isic2018/train/images/421.png": [
+        "data_isic2018/train/masks/421.png"
+    ],
+    "data_isic2018/train/images/716.png": [
+        "data_isic2018/train/masks/716.png"
+    ],
+    "data_isic2018/train/images/1755.png": [
+        "data_isic2018/train/masks/1755.png"
+    ],
+    "data_isic2018/train/images/759.png": [
+        "data_isic2018/train/masks/759.png"
+    ],
+    "data_isic2018/train/images/1864.png": [
+        "data_isic2018/train/masks/1864.png"
+    ],
+    "data_isic2018/train/images/546.png": [
+        "data_isic2018/train/masks/546.png"
+    ],
+    "data_isic2018/train/images/718.png": [
+        "data_isic2018/train/masks/718.png"
+    ],
+    "data_isic2018/train/images/1846.png": [
+        "data_isic2018/train/masks/1846.png"
+    ],
+    "data_isic2018/train/images/763.png": [
+        "data_isic2018/train/masks/763.png"
+    ],
+    "data_isic2018/train/images/1472.png": [
+        "data_isic2018/train/masks/1472.png"
+    ],
+    "data_isic2018/train/images/1295.png": [
+        "data_isic2018/train/masks/1295.png"
+    ],
+    "data_isic2018/train/images/1548.png": [
+        "data_isic2018/train/masks/1548.png"
+    ],
+    "data_isic2018/train/images/1300.png": [
+        "data_isic2018/train/masks/1300.png"
+    ],
+    "data_isic2018/train/images/1475.png": [
+        "data_isic2018/train/masks/1475.png"
+    ],
+    "data_isic2018/train/images/924.png": [
+        "data_isic2018/train/masks/924.png"
+    ],
+    "data_isic2018/train/images/1833.png": [
+        "data_isic2018/train/masks/1833.png"
+    ],
+    "data_isic2018/train/images/317.png": [
+        "data_isic2018/train/masks/317.png"
+    ],
+    "data_isic2018/train/images/1787.png": [
+        "data_isic2018/train/masks/1787.png"
+    ],
+    "data_isic2018/train/images/1822.png": [
+        "data_isic2018/train/masks/1822.png"
+    ],
+    "data_isic2018/train/images/636.png": [
+        "data_isic2018/train/masks/636.png"
+    ],
+    "data_isic2018/train/images/769.png": [
+        "data_isic2018/train/masks/769.png"
+    ],
+    "data_isic2018/train/images/1332.png": [
+        "data_isic2018/train/masks/1332.png"
+    ],
+    "data_isic2018/train/images/871.png": [
+        "data_isic2018/train/masks/871.png"
+    ],
+    "data_isic2018/train/images/529.png": [
+        "data_isic2018/train/masks/529.png"
+    ],
+    "data_isic2018/train/images/84.png": [
+        "data_isic2018/train/masks/84.png"
+    ],
+    "data_isic2018/train/images/1631.png": [
+        "data_isic2018/train/masks/1631.png"
+    ],
+    "data_isic2018/train/images/135.png": [
+        "data_isic2018/train/masks/135.png"
+    ],
+    "data_isic2018/train/images/1256.png": [
+        "data_isic2018/train/masks/1256.png"
+    ],
+    "data_isic2018/train/images/228.png": [
+        "data_isic2018/train/masks/228.png"
+    ],
+    "data_isic2018/train/images/1084.png": [
+        "data_isic2018/train/masks/1084.png"
+    ],
+    "data_isic2018/train/images/1469.png": [
+        "data_isic2018/train/masks/1469.png"
+    ],
+    "data_isic2018/train/images/915.png": [
+        "data_isic2018/train/masks/915.png"
+    ],
+    "data_isic2018/train/images/1153.png": [
+        "data_isic2018/train/masks/1153.png"
+    ],
+    "data_isic2018/train/images/651.png": [
+        "data_isic2018/train/masks/651.png"
+    ],
+    "data_isic2018/train/images/1666.png": [
+        "data_isic2018/train/masks/1666.png"
+    ],
+    "data_isic2018/train/images/1308.png": [
+        "data_isic2018/train/masks/1308.png"
+    ],
+    "data_isic2018/train/images/248.png": [
+        "data_isic2018/train/masks/248.png"
+    ],
+    "data_isic2018/train/images/1004.png": [
+        "data_isic2018/train/masks/1004.png"
+    ],
+    "data_isic2018/train/images/1088.png": [
+        "data_isic2018/train/masks/1088.png"
+    ],
+    "data_isic2018/train/images/1298.png": [
+        "data_isic2018/train/masks/1298.png"
+    ],
+    "data_isic2018/train/images/1736.png": [
+        "data_isic2018/train/masks/1736.png"
+    ],
+    "data_isic2018/train/images/592.png": [
+        "data_isic2018/train/masks/592.png"
+    ],
+    "data_isic2018/train/images/107.png": [
+        "data_isic2018/train/masks/107.png"
+    ],
+    "data_isic2018/train/images/296.png": [
+        "data_isic2018/train/masks/296.png"
+    ],
+    "data_isic2018/train/images/1584.png": [
+        "data_isic2018/train/masks/1584.png"
+    ],
+    "data_isic2018/train/images/156.png": [
+        "data_isic2018/train/masks/156.png"
+    ],
+    "data_isic2018/train/images/216.png": [
+        "data_isic2018/train/masks/216.png"
+    ],
+    "data_isic2018/train/images/1782.png": [
+        "data_isic2018/train/masks/1782.png"
+    ],
+    "data_isic2018/train/images/302.png": [
+        "data_isic2018/train/masks/302.png"
+    ],
+    "data_isic2018/train/images/852.png": [
+        "data_isic2018/train/masks/852.png"
+    ],
+    "data_isic2018/train/images/495.png": [
+        "data_isic2018/train/masks/495.png"
+    ],
+    "data_isic2018/train/images/419.png": [
+        "data_isic2018/train/masks/419.png"
+    ],
+    "data_isic2018/train/images/728.png": [
+        "data_isic2018/train/masks/728.png"
+    ],
+    "data_isic2018/train/images/444.png": [
+        "data_isic2018/train/masks/444.png"
+    ],
+    "data_isic2018/train/images/1405.png": [
+        "data_isic2018/train/masks/1405.png"
+    ],
+    "data_isic2018/train/images/1876.png": [
+        "data_isic2018/train/masks/1876.png"
+    ],
+    "data_isic2018/train/images/989.png": [
+        "data_isic2018/train/masks/989.png"
+    ],
+    "data_isic2018/train/images/37.png": [
+        "data_isic2018/train/masks/37.png"
+    ],
+    "data_isic2018/train/images/1605.png": [
+        "data_isic2018/train/masks/1605.png"
+    ],
+    "data_isic2018/train/images/1684.png": [
+        "data_isic2018/train/masks/1684.png"
+    ],
+    "data_isic2018/train/images/837.png": [
+        "data_isic2018/train/masks/837.png"
+    ],
+    "data_isic2018/train/images/1059.png": [
+        "data_isic2018/train/masks/1059.png"
+    ],
+    "data_isic2018/train/images/1570.png": [
+        "data_isic2018/train/masks/1570.png"
+    ],
+    "data_isic2018/train/images/1309.png": [
+        "data_isic2018/train/masks/1309.png"
+    ],
+    "data_isic2018/train/images/313.png": [
+        "data_isic2018/train/masks/313.png"
+    ],
+    "data_isic2018/train/images/1392.png": [
+        "data_isic2018/train/masks/1392.png"
+    ],
+    "data_isic2018/train/images/508.png": [
+        "data_isic2018/train/masks/508.png"
+    ],
+    "data_isic2018/train/images/550.png": [
+        "data_isic2018/train/masks/550.png"
+    ],
+    "data_isic2018/train/images/1103.png": [
+        "data_isic2018/train/masks/1103.png"
+    ],
+    "data_isic2018/train/images/1049.png": [
+        "data_isic2018/train/masks/1049.png"
+    ],
+    "data_isic2018/train/images/476.png": [
+        "data_isic2018/train/masks/476.png"
+    ],
+    "data_isic2018/train/images/1367.png": [
+        "data_isic2018/train/masks/1367.png"
+    ],
+    "data_isic2018/train/images/397.png": [
+        "data_isic2018/train/masks/397.png"
+    ],
+    "data_isic2018/train/images/1470.png": [
+        "data_isic2018/train/masks/1470.png"
+    ],
+    "data_isic2018/train/images/576.png": [
+        "data_isic2018/train/masks/576.png"
+    ],
+    "data_isic2018/train/images/1837.png": [
+        "data_isic2018/train/masks/1837.png"
+    ],
+    "data_isic2018/train/images/1173.png": [
+        "data_isic2018/train/masks/1173.png"
+    ],
+    "data_isic2018/train/images/762.png": [
+        "data_isic2018/train/masks/762.png"
+    ],
+    "data_isic2018/train/images/14.png": [
+        "data_isic2018/train/masks/14.png"
+    ],
+    "data_isic2018/train/images/747.png": [
+        "data_isic2018/train/masks/747.png"
+    ],
+    "data_isic2018/train/images/1193.png": [
+        "data_isic2018/train/masks/1193.png"
+    ],
+    "data_isic2018/train/images/509.png": [
+        "data_isic2018/train/masks/509.png"
+    ],
+    "data_isic2018/train/images/567.png": [
+        "data_isic2018/train/masks/567.png"
+    ],
+    "data_isic2018/train/images/306.png": [
+        "data_isic2018/train/masks/306.png"
+    ],
+    "data_isic2018/train/images/485.png": [
+        "data_isic2018/train/masks/485.png"
+    ],
+    "data_isic2018/train/images/405.png": [
+        "data_isic2018/train/masks/405.png"
+    ],
+    "data_isic2018/train/images/893.png": [
+        "data_isic2018/train/masks/893.png"
+    ],
+    "data_isic2018/train/images/1395.png": [
+        "data_isic2018/train/masks/1395.png"
+    ],
+    "data_isic2018/train/images/587.png": [
+        "data_isic2018/train/masks/587.png"
+    ],
+    "data_isic2018/train/images/361.png": [
+        "data_isic2018/train/masks/361.png"
+    ],
+    "data_isic2018/train/images/19.png": [
+        "data_isic2018/train/masks/19.png"
+    ],
+    "data_isic2018/train/images/293.png": [
+        "data_isic2018/train/masks/293.png"
+    ],
+    "data_isic2018/train/images/1516.png": [
+        "data_isic2018/train/masks/1516.png"
+    ],
+    "data_isic2018/train/images/1797.png": [
+        "data_isic2018/train/masks/1797.png"
+    ],
+    "data_isic2018/train/images/12.png": [
+        "data_isic2018/train/masks/12.png"
+    ],
+    "data_isic2018/train/images/923.png": [
+        "data_isic2018/train/masks/923.png"
+    ],
+    "data_isic2018/train/images/544.png": [
+        "data_isic2018/train/masks/544.png"
+    ],
+    "data_isic2018/train/images/1809.png": [
+        "data_isic2018/train/masks/1809.png"
+    ],
+    "data_isic2018/train/images/697.png": [
+        "data_isic2018/train/masks/697.png"
+    ],
+    "data_isic2018/train/images/1127.png": [
+        "data_isic2018/train/masks/1127.png"
+    ],
+    "data_isic2018/train/images/445.png": [
+        "data_isic2018/train/masks/445.png"
+    ],
+    "data_isic2018/train/images/1107.png": [
+        "data_isic2018/train/masks/1107.png"
+    ],
+    "data_isic2018/train/images/169.png": [
+        "data_isic2018/train/masks/169.png"
+    ],
+    "data_isic2018/train/images/1843.png": [
+        "data_isic2018/train/masks/1843.png"
+    ],
+    "data_isic2018/train/images/1655.png": [
+        "data_isic2018/train/masks/1655.png"
+    ],
+    "data_isic2018/train/images/236.png": [
+        "data_isic2018/train/masks/236.png"
+    ],
+    "data_isic2018/train/images/1251.png": [
+        "data_isic2018/train/masks/1251.png"
+    ],
+    "data_isic2018/train/images/32.png": [
+        "data_isic2018/train/masks/32.png"
+    ],
+    "data_isic2018/train/images/1020.png": [
+        "data_isic2018/train/masks/1020.png"
+    ],
+    "data_isic2018/train/images/470.png": [
+        "data_isic2018/train/masks/470.png"
+    ],
+    "data_isic2018/train/images/1759.png": [
+        "data_isic2018/train/masks/1759.png"
+    ],
+    "data_isic2018/train/images/714.png": [
+        "data_isic2018/train/masks/714.png"
+    ],
+    "data_isic2018/train/images/458.png": [
+        "data_isic2018/train/masks/458.png"
+    ],
+    "data_isic2018/train/images/264.png": [
+        "data_isic2018/train/masks/264.png"
+    ],
+    "data_isic2018/train/images/612.png": [
+        "data_isic2018/train/masks/612.png"
+    ],
+    "data_isic2018/train/images/1813.png": [
+        "data_isic2018/train/masks/1813.png"
+    ],
+    "data_isic2018/train/images/1555.png": [
+        "data_isic2018/train/masks/1555.png"
+    ],
+    "data_isic2018/train/images/1667.png": [
+        "data_isic2018/train/masks/1667.png"
+    ],
+    "data_isic2018/train/images/481.png": [
+        "data_isic2018/train/masks/481.png"
+    ],
+    "data_isic2018/train/images/1355.png": [
+        "data_isic2018/train/masks/1355.png"
+    ],
+    "data_isic2018/train/images/144.png": [
+        "data_isic2018/train/masks/144.png"
+    ],
+    "data_isic2018/train/images/541.png": [
+        "data_isic2018/train/masks/541.png"
+    ],
+    "data_isic2018/train/images/1459.png": [
+        "data_isic2018/train/masks/1459.png"
+    ],
+    "data_isic2018/train/images/1323.png": [
+        "data_isic2018/train/masks/1323.png"
+    ],
+    "data_isic2018/train/images/1458.png": [
+        "data_isic2018/train/masks/1458.png"
+    ],
+    "data_isic2018/train/images/1777.png": [
+        "data_isic2018/train/masks/1777.png"
+    ],
+    "data_isic2018/train/images/276.png": [
+        "data_isic2018/train/masks/276.png"
+    ],
+    "data_isic2018/train/images/168.png": [
+        "data_isic2018/train/masks/168.png"
+    ],
+    "data_isic2018/train/images/694.png": [
+        "data_isic2018/train/masks/694.png"
+    ],
+    "data_isic2018/train/images/766.png": [
+        "data_isic2018/train/masks/766.png"
+    ],
+    "data_isic2018/train/images/1025.png": [
+        "data_isic2018/train/masks/1025.png"
+    ],
+    "data_isic2018/train/images/1040.png": [
+        "data_isic2018/train/masks/1040.png"
+    ],
+    "data_isic2018/train/images/1619.png": [
+        "data_isic2018/train/masks/1619.png"
+    ],
+    "data_isic2018/train/images/1799.png": [
+        "data_isic2018/train/masks/1799.png"
+    ],
+    "data_isic2018/train/images/389.png": [
+        "data_isic2018/train/masks/389.png"
+    ],
+    "data_isic2018/train/images/1487.png": [
+        "data_isic2018/train/masks/1487.png"
+    ],
+    "data_isic2018/train/images/545.png": [
+        "data_isic2018/train/masks/545.png"
+    ],
+    "data_isic2018/train/images/1373.png": [
+        "data_isic2018/train/masks/1373.png"
+    ],
+    "data_isic2018/train/images/690.png": [
+        "data_isic2018/train/masks/690.png"
+    ],
+    "data_isic2018/train/images/624.png": [
+        "data_isic2018/train/masks/624.png"
+    ],
+    "data_isic2018/train/images/416.png": [
+        "data_isic2018/train/masks/416.png"
+    ],
+    "data_isic2018/train/images/3.png": [
+        "data_isic2018/train/masks/3.png"
+    ],
+    "data_isic2018/train/images/1168.png": [
+        "data_isic2018/train/masks/1168.png"
+    ],
+    "data_isic2018/train/images/941.png": [
+        "data_isic2018/train/masks/941.png"
+    ],
+    "data_isic2018/train/images/1082.png": [
+        "data_isic2018/train/masks/1082.png"
+    ],
+    "data_isic2018/train/images/1397.png": [
+        "data_isic2018/train/masks/1397.png"
+    ],
+    "data_isic2018/train/images/1856.png": [
+        "data_isic2018/train/masks/1856.png"
+    ],
+    "data_isic2018/train/images/1240.png": [
+        "data_isic2018/train/masks/1240.png"
+    ],
+    "data_isic2018/train/images/1142.png": [
+        "data_isic2018/train/masks/1142.png"
+    ],
+    "data_isic2018/train/images/199.png": [
+        "data_isic2018/train/masks/199.png"
+    ],
+    "data_isic2018/train/images/1567.png": [
+        "data_isic2018/train/masks/1567.png"
+    ],
+    "data_isic2018/train/images/737.png": [
+        "data_isic2018/train/masks/737.png"
+    ],
+    "data_isic2018/train/images/1785.png": [
+        "data_isic2018/train/masks/1785.png"
+    ],
+    "data_isic2018/train/images/1217.png": [
+        "data_isic2018/train/masks/1217.png"
+    ],
+    "data_isic2018/train/images/1306.png": [
+        "data_isic2018/train/masks/1306.png"
+    ],
+    "data_isic2018/train/images/1577.png": [
+        "data_isic2018/train/masks/1577.png"
+    ],
+    "data_isic2018/train/images/1507.png": [
+        "data_isic2018/train/masks/1507.png"
+    ],
+    "data_isic2018/train/images/1638.png": [
+        "data_isic2018/train/masks/1638.png"
+    ],
+    "data_isic2018/train/images/185.png": [
+        "data_isic2018/train/masks/185.png"
+    ],
+    "data_isic2018/train/images/1818.png": [
+        "data_isic2018/train/masks/1818.png"
+    ],
+    "data_isic2018/train/images/1299.png": [
+        "data_isic2018/train/masks/1299.png"
+    ],
+    "data_isic2018/train/images/1086.png": [
+        "data_isic2018/train/masks/1086.png"
+    ],
+    "data_isic2018/train/images/854.png": [
+        "data_isic2018/train/masks/854.png"
+    ],
+    "data_isic2018/train/images/1447.png": [
+        "data_isic2018/train/masks/1447.png"
+    ],
+    "data_isic2018/train/images/693.png": [
+        "data_isic2018/train/masks/693.png"
+    ],
+    "data_isic2018/train/images/869.png": [
+        "data_isic2018/train/masks/869.png"
+    ],
+    "data_isic2018/train/images/1543.png": [
+        "data_isic2018/train/masks/1543.png"
+    ],
+    "data_isic2018/train/images/1023.png": [
+        "data_isic2018/train/masks/1023.png"
+    ],
+    "data_isic2018/train/images/1573.png": [
+        "data_isic2018/train/masks/1573.png"
+    ],
+    "data_isic2018/train/images/100.png": [
+        "data_isic2018/train/masks/100.png"
+    ],
+    "data_isic2018/train/images/111.png": [
+        "data_isic2018/train/masks/111.png"
+    ],
+    "data_isic2018/train/images/341.png": [
+        "data_isic2018/train/masks/341.png"
+    ],
+    "data_isic2018/train/images/334.png": [
+        "data_isic2018/train/masks/334.png"
+    ],
+    "data_isic2018/train/images/1832.png": [
+        "data_isic2018/train/masks/1832.png"
+    ],
+    "data_isic2018/train/images/979.png": [
+        "data_isic2018/train/masks/979.png"
+    ],
+    "data_isic2018/train/images/1206.png": [
+        "data_isic2018/train/masks/1206.png"
+    ],
+    "data_isic2018/train/images/1360.png": [
+        "data_isic2018/train/masks/1360.png"
+    ],
+    "data_isic2018/train/images/1455.png": [
+        "data_isic2018/train/masks/1455.png"
+    ],
+    "data_isic2018/train/images/256.png": [
+        "data_isic2018/train/masks/256.png"
+    ],
+    "data_isic2018/train/images/83.png": [
+        "data_isic2018/train/masks/83.png"
+    ],
+    "data_isic2018/train/images/1412.png": [
+        "data_isic2018/train/masks/1412.png"
+    ],
+    "data_isic2018/train/images/1128.png": [
+        "data_isic2018/train/masks/1128.png"
+    ],
+    "data_isic2018/train/images/1820.png": [
+        "data_isic2018/train/masks/1820.png"
+    ],
+    "data_isic2018/train/images/1322.png": [
+        "data_isic2018/train/masks/1322.png"
+    ],
+    "data_isic2018/train/images/1074.png": [
+        "data_isic2018/train/masks/1074.png"
+    ],
+    "data_isic2018/train/images/1653.png": [
+        "data_isic2018/train/masks/1653.png"
+    ],
+    "data_isic2018/train/images/1552.png": [
+        "data_isic2018/train/masks/1552.png"
+    ],
+    "data_isic2018/train/images/1651.png": [
+        "data_isic2018/train/masks/1651.png"
+    ],
+    "data_isic2018/train/images/872.png": [
+        "data_isic2018/train/masks/872.png"
+    ],
+    "data_isic2018/train/images/1439.png": [
+        "data_isic2018/train/masks/1439.png"
+    ],
+    "data_isic2018/train/images/325.png": [
+        "data_isic2018/train/masks/325.png"
+    ],
+    "data_isic2018/train/images/1588.png": [
+        "data_isic2018/train/masks/1588.png"
+    ],
+    "data_isic2018/train/images/1291.png": [
+        "data_isic2018/train/masks/1291.png"
+    ],
+    "data_isic2018/train/images/1849.png": [
+        "data_isic2018/train/masks/1849.png"
+    ],
+    "data_isic2018/train/images/253.png": [
+        "data_isic2018/train/masks/253.png"
+    ],
+    "data_isic2018/train/images/1317.png": [
+        "data_isic2018/train/masks/1317.png"
+    ],
+    "data_isic2018/train/images/824.png": [
+        "data_isic2018/train/masks/824.png"
+    ],
+    "data_isic2018/train/images/1195.png": [
+        "data_isic2018/train/masks/1195.png"
+    ],
+    "data_isic2018/train/images/279.png": [
+        "data_isic2018/train/masks/279.png"
+    ],
+    "data_isic2018/train/images/1134.png": [
+        "data_isic2018/train/masks/1134.png"
+    ],
+    "data_isic2018/train/images/1326.png": [
+        "data_isic2018/train/masks/1326.png"
+    ],
+    "data_isic2018/train/images/1674.png": [
+        "data_isic2018/train/masks/1674.png"
+    ],
+    "data_isic2018/train/images/1055.png": [
+        "data_isic2018/train/masks/1055.png"
+    ],
+    "data_isic2018/train/images/1318.png": [
+        "data_isic2018/train/masks/1318.png"
+    ],
+    "data_isic2018/train/images/94.png": [
+        "data_isic2018/train/masks/94.png"
+    ],
+    "data_isic2018/train/images/67.png": [
+        "data_isic2018/train/masks/67.png"
+    ],
+    "data_isic2018/train/images/1695.png": [
+        "data_isic2018/train/masks/1695.png"
+    ],
+    "data_isic2018/train/images/1807.png": [
+        "data_isic2018/train/masks/1807.png"
+    ],
+    "data_isic2018/train/images/961.png": [
+        "data_isic2018/train/masks/961.png"
+    ],
+    "data_isic2018/train/images/1122.png": [
+        "data_isic2018/train/masks/1122.png"
+    ],
+    "data_isic2018/train/images/1371.png": [
+        "data_isic2018/train/masks/1371.png"
+    ],
+    "data_isic2018/train/images/331.png": [
+        "data_isic2018/train/masks/331.png"
+    ],
+    "data_isic2018/train/images/999.png": [
+        "data_isic2018/train/masks/999.png"
+    ],
+    "data_isic2018/train/images/604.png": [
+        "data_isic2018/train/masks/604.png"
+    ],
+    "data_isic2018/train/images/1422.png": [
+        "data_isic2018/train/masks/1422.png"
+    ],
+    "data_isic2018/train/images/768.png": [
+        "data_isic2018/train/masks/768.png"
+    ],
+    "data_isic2018/train/images/258.png": [
+        "data_isic2018/train/masks/258.png"
+    ],
+    "data_isic2018/train/images/96.png": [
+        "data_isic2018/train/masks/96.png"
+    ],
+    "data_isic2018/train/images/1424.png": [
+        "data_isic2018/train/masks/1424.png"
+    ],
+    "data_isic2018/train/images/892.png": [
+        "data_isic2018/train/masks/892.png"
+    ],
+    "data_isic2018/train/images/1093.png": [
+        "data_isic2018/train/masks/1093.png"
+    ],
+    "data_isic2018/train/images/955.png": [
+        "data_isic2018/train/masks/955.png"
+    ],
+    "data_isic2018/train/images/788.png": [
+        "data_isic2018/train/masks/788.png"
+    ],
+    "data_isic2018/train/images/1647.png": [
+        "data_isic2018/train/masks/1647.png"
+    ],
+    "data_isic2018/train/images/1186.png": [
+        "data_isic2018/train/masks/1186.png"
+    ],
+    "data_isic2018/train/images/390.png": [
+        "data_isic2018/train/masks/390.png"
+    ],
+    "data_isic2018/train/images/1196.png": [
+        "data_isic2018/train/masks/1196.png"
+    ],
+    "data_isic2018/train/images/412.png": [
+        "data_isic2018/train/masks/412.png"
+    ],
+    "data_isic2018/train/images/1549.png": [
+        "data_isic2018/train/masks/1549.png"
+    ],
+    "data_isic2018/train/images/1844.png": [
+        "data_isic2018/train/masks/1844.png"
+    ],
+    "data_isic2018/train/images/806.png": [
+        "data_isic2018/train/masks/806.png"
+    ],
+    "data_isic2018/train/images/856.png": [
+        "data_isic2018/train/masks/856.png"
+    ],
+    "data_isic2018/train/images/1328.png": [
+        "data_isic2018/train/masks/1328.png"
+    ],
+    "data_isic2018/train/images/510.png": [
+        "data_isic2018/train/masks/510.png"
+    ],
+    "data_isic2018/train/images/381.png": [
+        "data_isic2018/train/masks/381.png"
+    ],
+    "data_isic2018/train/images/1214.png": [
+        "data_isic2018/train/masks/1214.png"
+    ],
+    "data_isic2018/train/images/642.png": [
+        "data_isic2018/train/masks/642.png"
+    ],
+    "data_isic2018/train/images/366.png": [
+        "data_isic2018/train/masks/366.png"
+    ],
+    "data_isic2018/train/images/554.png": [
+        "data_isic2018/train/masks/554.png"
+    ],
+    "data_isic2018/train/images/953.png": [
+        "data_isic2018/train/masks/953.png"
+    ],
+    "data_isic2018/train/images/1356.png": [
+        "data_isic2018/train/masks/1356.png"
+    ],
+    "data_isic2018/train/images/568.png": [
+        "data_isic2018/train/masks/568.png"
+    ],
+    "data_isic2018/train/images/1288.png": [
+        "data_isic2018/train/masks/1288.png"
+    ],
+    "data_isic2018/train/images/1.png": [
+        "data_isic2018/train/masks/1.png"
+    ],
+    "data_isic2018/train/images/1045.png": [
+        "data_isic2018/train/masks/1045.png"
+    ],
+    "data_isic2018/train/images/1292.png": [
+        "data_isic2018/train/masks/1292.png"
+    ],
+    "data_isic2018/train/images/657.png": [
+        "data_isic2018/train/masks/657.png"
+    ],
+    "data_isic2018/train/images/309.png": [
+        "data_isic2018/train/masks/309.png"
+    ],
+    "data_isic2018/train/images/1314.png": [
+        "data_isic2018/train/masks/1314.png"
+    ],
+    "data_isic2018/train/images/1075.png": [
+        "data_isic2018/train/masks/1075.png"
+    ],
+    "data_isic2018/train/images/741.png": [
+        "data_isic2018/train/masks/741.png"
+    ],
+    "data_isic2018/train/images/225.png": [
+        "data_isic2018/train/masks/225.png"
+    ],
+    "data_isic2018/train/images/625.png": [
+        "data_isic2018/train/masks/625.png"
+    ],
+    "data_isic2018/train/images/548.png": [
+        "data_isic2018/train/masks/548.png"
+    ],
+    "data_isic2018/train/images/518.png": [
+        "data_isic2018/train/masks/518.png"
+    ],
+    "data_isic2018/train/images/566.png": [
+        "data_isic2018/train/masks/566.png"
+    ],
+    "data_isic2018/train/images/1283.png": [
+        "data_isic2018/train/masks/1283.png"
+    ],
+    "data_isic2018/train/images/64.png": [
+        "data_isic2018/train/masks/64.png"
+    ],
+    "data_isic2018/train/images/1769.png": [
+        "data_isic2018/train/masks/1769.png"
+    ],
+    "data_isic2018/train/images/920.png": [
+        "data_isic2018/train/masks/920.png"
+    ],
+    "data_isic2018/train/images/839.png": [
+        "data_isic2018/train/masks/839.png"
+    ],
+    "data_isic2018/train/images/1478.png": [
+        "data_isic2018/train/masks/1478.png"
+    ],
+    "data_isic2018/train/images/600.png": [
+        "data_isic2018/train/masks/600.png"
+    ],
+    "data_isic2018/train/images/1690.png": [
+        "data_isic2018/train/masks/1690.png"
+    ],
+    "data_isic2018/train/images/1330.png": [
+        "data_isic2018/train/masks/1330.png"
+    ],
+    "data_isic2018/train/images/1363.png": [
+        "data_isic2018/train/masks/1363.png"
+    ],
+    "data_isic2018/train/images/1085.png": [
+        "data_isic2018/train/masks/1085.png"
+    ],
+    "data_isic2018/train/images/632.png": [
+        "data_isic2018/train/masks/632.png"
+    ],
+    "data_isic2018/train/images/1057.png": [
+        "data_isic2018/train/masks/1057.png"
+    ],
+    "data_isic2018/train/images/207.png": [
+        "data_isic2018/train/masks/207.png"
+    ],
+    "data_isic2018/train/images/1608.png": [
+        "data_isic2018/train/masks/1608.png"
+    ],
+    "data_isic2018/train/images/528.png": [
+        "data_isic2018/train/masks/528.png"
+    ],
+    "data_isic2018/train/images/581.png": [
+        "data_isic2018/train/masks/581.png"
+    ],
+    "data_isic2018/train/images/994.png": [
+        "data_isic2018/train/masks/994.png"
+    ],
+    "data_isic2018/train/images/1681.png": [
+        "data_isic2018/train/masks/1681.png"
+    ],
+    "data_isic2018/train/images/634.png": [
+        "data_isic2018/train/masks/634.png"
+    ],
+    "data_isic2018/train/images/311.png": [
+        "data_isic2018/train/masks/311.png"
+    ],
+    "data_isic2018/train/images/99.png": [
+        "data_isic2018/train/masks/99.png"
+    ],
+    "data_isic2018/train/images/1056.png": [
+        "data_isic2018/train/masks/1056.png"
+    ],
+    "data_isic2018/train/images/801.png": [
+        "data_isic2018/train/masks/801.png"
+    ],
+    "data_isic2018/train/images/715.png": [
+        "data_isic2018/train/masks/715.png"
+    ],
+    "data_isic2018/train/images/38.png": [
+        "data_isic2018/train/masks/38.png"
+    ],
+    "data_isic2018/train/images/1384.png": [
+        "data_isic2018/train/masks/1384.png"
+    ],
+    "data_isic2018/train/images/234.png": [
+        "data_isic2018/train/masks/234.png"
+    ],
+    "data_isic2018/train/images/867.png": [
+        "data_isic2018/train/masks/867.png"
+    ],
+    "data_isic2018/train/images/1793.png": [
+        "data_isic2018/train/masks/1793.png"
+    ],
+    "data_isic2018/train/images/1872.png": [
+        "data_isic2018/train/masks/1872.png"
+    ],
+    "data_isic2018/train/images/617.png": [
+        "data_isic2018/train/masks/617.png"
+    ],
+    "data_isic2018/train/images/808.png": [
+        "data_isic2018/train/masks/808.png"
+    ],
+    "data_isic2018/train/images/1200.png": [
+        "data_isic2018/train/masks/1200.png"
+    ],
+    "data_isic2018/train/images/1835.png": [
+        "data_isic2018/train/masks/1835.png"
+    ],
+    "data_isic2018/train/images/997.png": [
+        "data_isic2018/train/masks/997.png"
+    ],
+    "data_isic2018/train/images/349.png": [
+        "data_isic2018/train/masks/349.png"
+    ],
+    "data_isic2018/train/images/966.png": [
+        "data_isic2018/train/masks/966.png"
+    ],
+    "data_isic2018/train/images/1005.png": [
+        "data_isic2018/train/masks/1005.png"
+    ],
+    "data_isic2018/train/images/93.png": [
+        "data_isic2018/train/masks/93.png"
+    ],
+    "data_isic2018/train/images/460.png": [
+        "data_isic2018/train/masks/460.png"
+    ],
+    "data_isic2018/train/images/22.png": [
+        "data_isic2018/train/masks/22.png"
+    ],
+    "data_isic2018/train/images/1237.png": [
+        "data_isic2018/train/masks/1237.png"
+    ],
+    "data_isic2018/train/images/1882.png": [
+        "data_isic2018/train/masks/1882.png"
+    ],
+    "data_isic2018/train/images/505.png": [
+        "data_isic2018/train/masks/505.png"
+    ],
+    "data_isic2018/train/images/607.png": [
+        "data_isic2018/train/masks/607.png"
+    ],
+    "data_isic2018/train/images/990.png": [
+        "data_isic2018/train/masks/990.png"
+    ],
+    "data_isic2018/train/images/137.png": [
+        "data_isic2018/train/masks/137.png"
+    ],
+    "data_isic2018/train/images/284.png": [
+        "data_isic2018/train/masks/284.png"
+    ],
+    "data_isic2018/train/images/1265.png": [
+        "data_isic2018/train/masks/1265.png"
+    ],
+    "data_isic2018/train/images/1365.png": [
+        "data_isic2018/train/masks/1365.png"
+    ],
+    "data_isic2018/train/images/450.png": [
+        "data_isic2018/train/masks/450.png"
+    ],
+    "data_isic2018/train/images/1156.png": [
+        "data_isic2018/train/masks/1156.png"
+    ],
+    "data_isic2018/train/images/1444.png": [
+        "data_isic2018/train/masks/1444.png"
+    ],
+    "data_isic2018/train/images/1678.png": [
+        "data_isic2018/train/masks/1678.png"
+    ],
+    "data_isic2018/train/images/1723.png": [
+        "data_isic2018/train/masks/1723.png"
+    ],
+    "data_isic2018/train/images/848.png": [
+        "data_isic2018/train/masks/848.png"
+    ],
+    "data_isic2018/train/images/818.png": [
+        "data_isic2018/train/masks/818.png"
+    ],
+    "data_isic2018/train/images/65.png": [
+        "data_isic2018/train/masks/65.png"
+    ],
+    "data_isic2018/train/images/1595.png": [
+        "data_isic2018/train/masks/1595.png"
+    ],
+    "data_isic2018/train/images/1255.png": [
+        "data_isic2018/train/masks/1255.png"
+    ],
+    "data_isic2018/train/images/1029.png": [
+        "data_isic2018/train/masks/1029.png"
+    ],
+    "data_isic2018/train/images/1410.png": [
+        "data_isic2018/train/masks/1410.png"
+    ],
+    "data_isic2018/train/images/154.png": [
+        "data_isic2018/train/masks/154.png"
+    ],
+    "data_isic2018/train/images/557.png": [
+        "data_isic2018/train/masks/557.png"
+    ],
+    "data_isic2018/train/images/1794.png": [
+        "data_isic2018/train/masks/1794.png"
+    ],
+    "data_isic2018/train/images/51.png": [
+        "data_isic2018/train/masks/51.png"
+    ],
+    "data_isic2018/train/images/21.png": [
+        "data_isic2018/train/masks/21.png"
+    ],
+    "data_isic2018/train/images/318.png": [
+        "data_isic2018/train/masks/318.png"
+    ],
+    "data_isic2018/train/images/1628.png": [
+        "data_isic2018/train/masks/1628.png"
+    ],
+    "data_isic2018/train/images/1466.png": [
+        "data_isic2018/train/masks/1466.png"
+    ],
+    "data_isic2018/train/images/627.png": [
+        "data_isic2018/train/masks/627.png"
+    ],
+    "data_isic2018/train/images/1144.png": [
+        "data_isic2018/train/masks/1144.png"
+    ],
+    "data_isic2018/train/images/1845.png": [
+        "data_isic2018/train/masks/1845.png"
+    ],
+    "data_isic2018/train/images/1169.png": [
+        "data_isic2018/train/masks/1169.png"
+    ],
+    "data_isic2018/train/images/1464.png": [
+        "data_isic2018/train/masks/1464.png"
+    ],
+    "data_isic2018/train/images/816.png": [
+        "data_isic2018/train/masks/816.png"
+    ],
+    "data_isic2018/train/images/1796.png": [
+        "data_isic2018/train/masks/1796.png"
+    ],
+    "data_isic2018/train/images/1270.png": [
+        "data_isic2018/train/masks/1270.png"
+    ],
+    "data_isic2018/train/images/1302.png": [
+        "data_isic2018/train/masks/1302.png"
+    ],
+    "data_isic2018/train/images/1080.png": [
+        "data_isic2018/train/masks/1080.png"
+    ],
+    "data_isic2018/train/images/1414.png": [
+        "data_isic2018/train/masks/1414.png"
+    ],
+    "data_isic2018/train/images/784.png": [
+        "data_isic2018/train/masks/784.png"
+    ],
+    "data_isic2018/train/images/654.png": [
+        "data_isic2018/train/masks/654.png"
+    ],
+    "data_isic2018/train/images/252.png": [
+        "data_isic2018/train/masks/252.png"
+    ],
+    "data_isic2018/train/images/158.png": [
+        "data_isic2018/train/masks/158.png"
+    ],
+    "data_isic2018/train/images/1319.png": [
+        "data_isic2018/train/masks/1319.png"
+    ],
+    "data_isic2018/train/images/219.png": [
+        "data_isic2018/train/masks/219.png"
+    ],
+    "data_isic2018/train/images/1129.png": [
+        "data_isic2018/train/masks/1129.png"
+    ],
+    "data_isic2018/train/images/1259.png": [
+        "data_isic2018/train/masks/1259.png"
+    ],
+    "data_isic2018/train/images/58.png": [
+        "data_isic2018/train/masks/58.png"
+    ],
+    "data_isic2018/train/images/971.png": [
+        "data_isic2018/train/masks/971.png"
+    ],
+    "data_isic2018/train/images/1281.png": [
+        "data_isic2018/train/masks/1281.png"
+    ],
+    "data_isic2018/train/images/1579.png": [
+        "data_isic2018/train/masks/1579.png"
+    ],
+    "data_isic2018/train/images/995.png": [
+        "data_isic2018/train/masks/995.png"
+    ],
+    "data_isic2018/train/images/266.png": [
+        "data_isic2018/train/masks/266.png"
+    ],
+    "data_isic2018/train/images/1711.png": [
+        "data_isic2018/train/masks/1711.png"
+    ],
+    "data_isic2018/train/images/603.png": [
+        "data_isic2018/train/masks/603.png"
+    ],
+    "data_isic2018/train/images/398.png": [
+        "data_isic2018/train/masks/398.png"
+    ],
+    "data_isic2018/train/images/1207.png": [
+        "data_isic2018/train/masks/1207.png"
+    ],
+    "data_isic2018/train/images/519.png": [
+        "data_isic2018/train/masks/519.png"
+    ],
+    "data_isic2018/train/images/1162.png": [
+        "data_isic2018/train/masks/1162.png"
+    ],
+    "data_isic2018/train/images/1624.png": [
+        "data_isic2018/train/masks/1624.png"
+    ],
+    "data_isic2018/train/images/1379.png": [
+        "data_isic2018/train/masks/1379.png"
+    ],
+    "data_isic2018/train/images/1757.png": [
+        "data_isic2018/train/masks/1757.png"
+    ],
+    "data_isic2018/train/images/792.png": [
+        "data_isic2018/train/masks/792.png"
+    ],
+    "data_isic2018/train/images/1357.png": [
+        "data_isic2018/train/masks/1357.png"
+    ],
+    "data_isic2018/train/images/1866.png": [
+        "data_isic2018/train/masks/1866.png"
+    ],
+    "data_isic2018/train/images/1104.png": [
+        "data_isic2018/train/masks/1104.png"
+    ],
+    "data_isic2018/train/images/658.png": [
+        "data_isic2018/train/masks/658.png"
+    ],
+    "data_isic2018/train/images/1201.png": [
+        "data_isic2018/train/masks/1201.png"
+    ],
+    "data_isic2018/train/images/221.png": [
+        "data_isic2018/train/masks/221.png"
+    ],
+    "data_isic2018/train/images/78.png": [
+        "data_isic2018/train/masks/78.png"
+    ],
+    "data_isic2018/train/images/738.png": [
+        "data_isic2018/train/masks/738.png"
+    ],
+    "data_isic2018/train/images/81.png": [
+        "data_isic2018/train/masks/81.png"
+    ],
+    "data_isic2018/train/images/1312.png": [
+        "data_isic2018/train/masks/1312.png"
+    ],
+    "data_isic2018/train/images/682.png": [
+        "data_isic2018/train/masks/682.png"
+    ],
+    "data_isic2018/train/images/1239.png": [
+        "data_isic2018/train/masks/1239.png"
+    ],
+    "data_isic2018/train/images/1649.png": [
+        "data_isic2018/train/masks/1649.png"
+    ],
+    "data_isic2018/train/images/1243.png": [
+        "data_isic2018/train/masks/1243.png"
+    ],
+    "data_isic2018/train/images/1228.png": [
+        "data_isic2018/train/masks/1228.png"
+    ],
+    "data_isic2018/train/images/1408.png": [
+        "data_isic2018/train/masks/1408.png"
+    ],
+    "data_isic2018/train/images/399.png": [
+        "data_isic2018/train/masks/399.png"
+    ],
+    "data_isic2018/train/images/1693.png": [
+        "data_isic2018/train/masks/1693.png"
+    ],
+    "data_isic2018/train/images/745.png": [
+        "data_isic2018/train/masks/745.png"
+    ],
+    "data_isic2018/train/images/1725.png": [
+        "data_isic2018/train/masks/1725.png"
+    ],
+    "data_isic2018/train/images/905.png": [
+        "data_isic2018/train/masks/905.png"
+    ],
+    "data_isic2018/train/images/1354.png": [
+        "data_isic2018/train/masks/1354.png"
+    ],
+    "data_isic2018/train/images/1715.png": [
+        "data_isic2018/train/masks/1715.png"
+    ],
+    "data_isic2018/train/images/1006.png": [
+        "data_isic2018/train/masks/1006.png"
+    ],
+    "data_isic2018/train/images/1350.png": [
+        "data_isic2018/train/masks/1350.png"
+    ],
+    "data_isic2018/train/images/259.png": [
+        "data_isic2018/train/masks/259.png"
+    ],
+    "data_isic2018/train/images/1216.png": [
+        "data_isic2018/train/masks/1216.png"
+    ],
+    "data_isic2018/train/images/777.png": [
+        "data_isic2018/train/masks/777.png"
+    ],
+    "data_isic2018/train/images/943.png": [
+        "data_isic2018/train/masks/943.png"
+    ],
+    "data_isic2018/train/images/452.png": [
+        "data_isic2018/train/masks/452.png"
+    ],
+    "data_isic2018/train/images/491.png": [
+        "data_isic2018/train/masks/491.png"
+    ],
+    "data_isic2018/train/images/577.png": [
+        "data_isic2018/train/masks/577.png"
+    ],
+    "data_isic2018/train/images/889.png": [
+        "data_isic2018/train/masks/889.png"
+    ],
+    "data_isic2018/train/images/679.png": [
+        "data_isic2018/train/masks/679.png"
+    ],
+    "data_isic2018/train/images/222.png": [
+        "data_isic2018/train/masks/222.png"
+    ],
+    "data_isic2018/train/images/504.png": [
+        "data_isic2018/train/masks/504.png"
+    ],
+    "data_isic2018/train/images/1517.png": [
+        "data_isic2018/train/masks/1517.png"
+    ],
+    "data_isic2018/train/images/776.png": [
+        "data_isic2018/train/masks/776.png"
+    ],
+    "data_isic2018/train/images/1663.png": [
+        "data_isic2018/train/masks/1663.png"
+    ],
+    "data_isic2018/train/images/1788.png": [
+        "data_isic2018/train/masks/1788.png"
+    ],
+    "data_isic2018/train/images/1801.png": [
+        "data_isic2018/train/masks/1801.png"
+    ],
+    "data_isic2018/train/images/1762.png": [
+        "data_isic2018/train/masks/1762.png"
+    ],
+    "data_isic2018/train/images/757.png": [
+        "data_isic2018/train/masks/757.png"
+    ],
+    "data_isic2018/train/images/151.png": [
+        "data_isic2018/train/masks/151.png"
+    ],
+    "data_isic2018/train/images/1680.png": [
+        "data_isic2018/train/masks/1680.png"
+    ],
+    "data_isic2018/train/images/549.png": [
+        "data_isic2018/train/masks/549.png"
+    ],
+    "data_isic2018/train/images/355.png": [
+        "data_isic2018/train/masks/355.png"
+    ],
+    "data_isic2018/train/images/542.png": [
+        "data_isic2018/train/masks/542.png"
+    ],
+    "data_isic2018/train/images/1451.png": [
+        "data_isic2018/train/masks/1451.png"
+    ],
+    "data_isic2018/train/images/1642.png": [
+        "data_isic2018/train/masks/1642.png"
+    ],
+    "data_isic2018/train/images/1871.png": [
+        "data_isic2018/train/masks/1871.png"
+    ],
+    "data_isic2018/train/images/1271.png": [
+        "data_isic2018/train/masks/1271.png"
+    ],
+    "data_isic2018/train/images/1826.png": [
+        "data_isic2018/train/masks/1826.png"
+    ],
+    "data_isic2018/train/images/411.png": [
+        "data_isic2018/train/masks/411.png"
+    ],
+    "data_isic2018/train/images/1010.png": [
+        "data_isic2018/train/masks/1010.png"
+    ],
+    "data_isic2018/train/images/1096.png": [
+        "data_isic2018/train/masks/1096.png"
+    ],
+    "data_isic2018/train/images/281.png": [
+        "data_isic2018/train/masks/281.png"
+    ],
+    "data_isic2018/train/images/1339.png": [
+        "data_isic2018/train/masks/1339.png"
+    ],
+    "data_isic2018/train/images/1713.png": [
+        "data_isic2018/train/masks/1713.png"
+    ],
+    "data_isic2018/train/images/1197.png": [
+        "data_isic2018/train/masks/1197.png"
+    ],
+    "data_isic2018/train/images/960.png": [
+        "data_isic2018/train/masks/960.png"
+    ],
+    "data_isic2018/train/images/614.png": [
+        "data_isic2018/train/masks/614.png"
+    ],
+    "data_isic2018/train/images/402.png": [
+        "data_isic2018/train/masks/402.png"
+    ],
+    "data_isic2018/train/images/285.png": [
+        "data_isic2018/train/masks/285.png"
+    ],
+    "data_isic2018/train/images/755.png": [
+        "data_isic2018/train/masks/755.png"
+    ],
+    "data_isic2018/train/images/218.png": [
+        "data_isic2018/train/masks/218.png"
+    ],
+    "data_isic2018/train/images/320.png": [
+        "data_isic2018/train/masks/320.png"
+    ],
+    "data_isic2018/train/images/319.png": [
+        "data_isic2018/train/masks/319.png"
+    ],
+    "data_isic2018/train/images/1297.png": [
+        "data_isic2018/train/masks/1297.png"
+    ],
+    "data_isic2018/train/images/181.png": [
+        "data_isic2018/train/masks/181.png"
+    ],
+    "data_isic2018/train/images/973.png": [
+        "data_isic2018/train/masks/973.png"
+    ],
+    "data_isic2018/train/images/329.png": [
+        "data_isic2018/train/masks/329.png"
+    ],
+    "data_isic2018/train/images/469.png": [
+        "data_isic2018/train/masks/469.png"
+    ],
+    "data_isic2018/train/images/186.png": [
+        "data_isic2018/train/masks/186.png"
+    ],
+    "data_isic2018/train/images/1523.png": [
+        "data_isic2018/train/masks/1523.png"
+    ],
+    "data_isic2018/train/images/373.png": [
+        "data_isic2018/train/masks/373.png"
+    ],
+    "data_isic2018/train/images/838.png": [
+        "data_isic2018/train/masks/838.png"
+    ],
+    "data_isic2018/train/images/532.png": [
+        "data_isic2018/train/masks/532.png"
+    ],
+    "data_isic2018/train/images/1783.png": [
+        "data_isic2018/train/masks/1783.png"
+    ],
+    "data_isic2018/train/images/190.png": [
+        "data_isic2018/train/masks/190.png"
+    ],
+    "data_isic2018/train/images/750.png": [
+        "data_isic2018/train/masks/750.png"
+    ],
+    "data_isic2018/train/images/1106.png": [
+        "data_isic2018/train/masks/1106.png"
+    ],
+    "data_isic2018/train/images/1868.png": [
+        "data_isic2018/train/masks/1868.png"
+    ],
+    "data_isic2018/train/images/303.png": [
+        "data_isic2018/train/masks/303.png"
+    ],
+    "data_isic2018/train/images/1493.png": [
+        "data_isic2018/train/masks/1493.png"
+    ],
+    "data_isic2018/train/images/909.png": [
+        "data_isic2018/train/masks/909.png"
+    ],
+    "data_isic2018/train/images/1583.png": [
+        "data_isic2018/train/masks/1583.png"
+    ],
+    "data_isic2018/train/images/1109.png": [
+        "data_isic2018/train/masks/1109.png"
+    ],
+    "data_isic2018/train/images/301.png": [
+        "data_isic2018/train/masks/301.png"
+    ],
+    "data_isic2018/train/images/944.png": [
+        "data_isic2018/train/masks/944.png"
+    ],
+    "data_isic2018/train/images/377.png": [
+        "data_isic2018/train/masks/377.png"
+    ],
+    "data_isic2018/train/images/1032.png": [
+        "data_isic2018/train/masks/1032.png"
+    ],
+    "data_isic2018/train/images/1881.png": [
+        "data_isic2018/train/masks/1881.png"
+    ],
+    "data_isic2018/train/images/963.png": [
+        "data_isic2018/train/masks/963.png"
+    ],
+    "data_isic2018/train/images/1746.png": [
+        "data_isic2018/train/masks/1746.png"
+    ],
+    "data_isic2018/train/images/1099.png": [
+        "data_isic2018/train/masks/1099.png"
+    ],
+    "data_isic2018/train/images/483.png": [
+        "data_isic2018/train/masks/483.png"
+    ],
+    "data_isic2018/train/images/1620.png": [
+        "data_isic2018/train/masks/1620.png"
+    ],
+    "data_isic2018/train/images/226.png": [
+        "data_isic2018/train/masks/226.png"
+    ],
+    "data_isic2018/train/images/993.png": [
+        "data_isic2018/train/masks/993.png"
+    ],
+    "data_isic2018/train/images/1081.png": [
+        "data_isic2018/train/masks/1081.png"
+    ],
+    "data_isic2018/train/images/1722.png": [
+        "data_isic2018/train/masks/1722.png"
+    ],
+    "data_isic2018/train/images/1002.png": [
+        "data_isic2018/train/masks/1002.png"
+    ],
+    "data_isic2018/train/images/956.png": [
+        "data_isic2018/train/masks/956.png"
+    ],
+    "data_isic2018/train/images/685.png": [
+        "data_isic2018/train/masks/685.png"
+    ],
+    "data_isic2018/train/images/1502.png": [
+        "data_isic2018/train/masks/1502.png"
+    ],
+    "data_isic2018/train/images/1208.png": [
+        "data_isic2018/train/masks/1208.png"
+    ],
+    "data_isic2018/train/images/850.png": [
+        "data_isic2018/train/masks/850.png"
+    ],
+    "data_isic2018/train/images/996.png": [
+        "data_isic2018/train/masks/996.png"
+    ],
+    "data_isic2018/train/images/1791.png": [
+        "data_isic2018/train/masks/1791.png"
+    ],
+    "data_isic2018/train/images/618.png": [
+        "data_isic2018/train/masks/618.png"
+    ],
+    "data_isic2018/train/images/735.png": [
+        "data_isic2018/train/masks/735.png"
+    ],
+    "data_isic2018/train/images/112.png": [
+        "data_isic2018/train/masks/112.png"
+    ],
+    "data_isic2018/train/images/1519.png": [
+        "data_isic2018/train/masks/1519.png"
+    ],
+    "data_isic2018/train/images/26.png": [
+        "data_isic2018/train/masks/26.png"
+    ],
+    "data_isic2018/train/images/1150.png": [
+        "data_isic2018/train/masks/1150.png"
+    ],
+    "data_isic2018/train/images/455.png": [
+        "data_isic2018/train/masks/455.png"
+    ],
+    "data_isic2018/train/images/1187.png": [
+        "data_isic2018/train/masks/1187.png"
+    ],
+    "data_isic2018/train/images/359.png": [
+        "data_isic2018/train/masks/359.png"
+    ],
+    "data_isic2018/train/images/1839.png": [
+        "data_isic2018/train/masks/1839.png"
+    ],
+    "data_isic2018/train/images/1431.png": [
+        "data_isic2018/train/masks/1431.png"
+    ],
+    "data_isic2018/train/images/1874.png": [
+        "data_isic2018/train/masks/1874.png"
+    ],
+    "data_isic2018/train/images/395.png": [
+        "data_isic2018/train/masks/395.png"
+    ],
+    "data_isic2018/train/images/586.png": [
+        "data_isic2018/train/masks/586.png"
+    ],
+    "data_isic2018/train/images/582.png": [
+        "data_isic2018/train/masks/582.png"
+    ],
+    "data_isic2018/train/images/401.png": [
+        "data_isic2018/train/masks/401.png"
+    ],
+    "data_isic2018/train/images/126.png": [
+        "data_isic2018/train/masks/126.png"
+    ],
+    "data_isic2018/train/images/501.png": [
+        "data_isic2018/train/masks/501.png"
+    ],
+    "data_isic2018/train/images/925.png": [
+        "data_isic2018/train/masks/925.png"
+    ],
+    "data_isic2018/train/images/227.png": [
+        "data_isic2018/train/masks/227.png"
+    ],
+    "data_isic2018/train/images/1352.png": [
+        "data_isic2018/train/masks/1352.png"
+    ],
+    "data_isic2018/train/images/1001.png": [
+        "data_isic2018/train/masks/1001.png"
+    ],
+    "data_isic2018/train/images/902.png": [
+        "data_isic2018/train/masks/902.png"
+    ],
+    "data_isic2018/train/images/911.png": [
+        "data_isic2018/train/masks/911.png"
+    ],
+    "data_isic2018/train/images/174.png": [
+        "data_isic2018/train/masks/174.png"
+    ],
+    "data_isic2018/train/images/1867.png": [
+        "data_isic2018/train/masks/1867.png"
+    ],
+    "data_isic2018/train/images/62.png": [
+        "data_isic2018/train/masks/62.png"
+    ],
+    "data_isic2018/train/images/948.png": [
+        "data_isic2018/train/masks/948.png"
+    ],
+    "data_isic2018/train/images/950.png": [
+        "data_isic2018/train/masks/950.png"
+    ],
+    "data_isic2018/train/images/479.png": [
+        "data_isic2018/train/masks/479.png"
+    ],
+    "data_isic2018/train/images/182.png": [
+        "data_isic2018/train/masks/182.png"
+    ],
+    "data_isic2018/train/images/780.png": [
+        "data_isic2018/train/masks/780.png"
+    ],
+    "data_isic2018/train/images/1661.png": [
+        "data_isic2018/train/masks/1661.png"
+    ],
+    "data_isic2018/train/images/890.png": [
+        "data_isic2018/train/masks/890.png"
+    ],
+    "data_isic2018/train/images/578.png": [
+        "data_isic2018/train/masks/578.png"
+    ],
+    "data_isic2018/train/images/1614.png": [
+        "data_isic2018/train/masks/1614.png"
+    ],
+    "data_isic2018/train/images/710.png": [
+        "data_isic2018/train/masks/710.png"
+    ],
+    "data_isic2018/train/images/45.png": [
+        "data_isic2018/train/masks/45.png"
+    ],
+    "data_isic2018/train/images/87.png": [
+        "data_isic2018/train/masks/87.png"
+    ],
+    "data_isic2018/train/images/283.png": [
+        "data_isic2018/train/masks/283.png"
+    ],
+    "data_isic2018/train/images/147.png": [
+        "data_isic2018/train/masks/147.png"
+    ],
+    "data_isic2018/train/images/1774.png": [
+        "data_isic2018/train/masks/1774.png"
+    ],
+    "data_isic2018/train/images/799.png": [
+        "data_isic2018/train/masks/799.png"
+    ],
+    "data_isic2018/train/images/1279.png": [
+        "data_isic2018/train/masks/1279.png"
+    ],
+    "data_isic2018/train/images/255.png": [
+        "data_isic2018/train/masks/255.png"
+    ],
+    "data_isic2018/train/images/130.png": [
+        "data_isic2018/train/masks/130.png"
+    ],
+    "data_isic2018/train/images/155.png": [
+        "data_isic2018/train/masks/155.png"
+    ],
+    "data_isic2018/train/images/1764.png": [
+        "data_isic2018/train/masks/1764.png"
+    ],
+    "data_isic2018/train/images/428.png": [
+        "data_isic2018/train/masks/428.png"
+    ],
+    "data_isic2018/train/images/1792.png": [
+        "data_isic2018/train/masks/1792.png"
+    ],
+    "data_isic2018/train/images/339.png": [
+        "data_isic2018/train/masks/339.png"
+    ],
+    "data_isic2018/train/images/206.png": [
+        "data_isic2018/train/masks/206.png"
+    ],
+    "data_isic2018/train/images/1580.png": [
+        "data_isic2018/train/masks/1580.png"
+    ],
+    "data_isic2018/train/images/1212.png": [
+        "data_isic2018/train/masks/1212.png"
+    ],
+    "data_isic2018/train/images/921.png": [
+        "data_isic2018/train/masks/921.png"
+    ],
+    "data_isic2018/train/images/543.png": [
+        "data_isic2018/train/masks/543.png"
+    ],
+    "data_isic2018/train/images/1884.png": [
+        "data_isic2018/train/masks/1884.png"
+    ],
+    "data_isic2018/train/images/129.png": [
+        "data_isic2018/train/masks/129.png"
+    ],
+    "data_isic2018/train/images/427.png": [
+        "data_isic2018/train/masks/427.png"
+    ],
+    "data_isic2018/train/images/517.png": [
+        "data_isic2018/train/masks/517.png"
+    ],
+    "data_isic2018/train/images/4.png": [
+        "data_isic2018/train/masks/4.png"
+    ],
+    "data_isic2018/train/images/1423.png": [
+        "data_isic2018/train/masks/1423.png"
+    ],
+    "data_isic2018/train/images/891.png": [
+        "data_isic2018/train/masks/891.png"
+    ],
+    "data_isic2018/train/images/1073.png": [
+        "data_isic2018/train/masks/1073.png"
+    ],
+    "data_isic2018/train/images/1816.png": [
+        "data_isic2018/train/masks/1816.png"
+    ],
+    "data_isic2018/train/images/280.png": [
+        "data_isic2018/train/masks/280.png"
+    ],
+    "data_isic2018/train/images/1024.png": [
+        "data_isic2018/train/masks/1024.png"
+    ],
+    "data_isic2018/train/images/1617.png": [
+        "data_isic2018/train/masks/1617.png"
+    ],
+    "data_isic2018/train/images/1568.png": [
+        "data_isic2018/train/masks/1568.png"
+    ],
+    "data_isic2018/train/images/791.png": [
+        "data_isic2018/train/masks/791.png"
+    ],
+    "data_isic2018/train/images/487.png": [
+        "data_isic2018/train/masks/487.png"
+    ],
+    "data_isic2018/train/images/721.png": [
+        "data_isic2018/train/masks/721.png"
+    ],
+    "data_isic2018/train/images/1164.png": [
+        "data_isic2018/train/masks/1164.png"
+    ],
+    "data_isic2018/train/images/1393.png": [
+        "data_isic2018/train/masks/1393.png"
+    ],
+    "data_isic2018/train/images/1307.png": [
+        "data_isic2018/train/masks/1307.png"
+    ],
+    "data_isic2018/train/images/1311.png": [
+        "data_isic2018/train/masks/1311.png"
+    ],
+    "data_isic2018/train/images/269.png": [
+        "data_isic2018/train/masks/269.png"
+    ],
+    "data_isic2018/train/images/1180.png": [
+        "data_isic2018/train/masks/1180.png"
+    ],
+    "data_isic2018/train/images/417.png": [
+        "data_isic2018/train/masks/417.png"
+    ],
+    "data_isic2018/train/images/1067.png": [
+        "data_isic2018/train/masks/1067.png"
+    ],
+    "data_isic2018/train/images/324.png": [
+        "data_isic2018/train/masks/324.png"
+    ],
+    "data_isic2018/train/images/760.png": [
+        "data_isic2018/train/masks/760.png"
+    ],
+    "data_isic2018/train/images/1883.png": [
+        "data_isic2018/train/masks/1883.png"
+    ],
+    "data_isic2018/train/images/681.png": [
+        "data_isic2018/train/masks/681.png"
+    ],
+    "data_isic2018/train/images/595.png": [
+        "data_isic2018/train/masks/595.png"
+    ],
+    "data_isic2018/train/images/851.png": [
+        "data_isic2018/train/masks/851.png"
+    ],
+    "data_isic2018/train/images/626.png": [
+        "data_isic2018/train/masks/626.png"
+    ],
+    "data_isic2018/train/images/41.png": [
+        "data_isic2018/train/masks/41.png"
+    ],
+    "data_isic2018/train/images/849.png": [
+        "data_isic2018/train/masks/849.png"
+    ],
+    "data_isic2018/train/images/804.png": [
+        "data_isic2018/train/masks/804.png"
+    ],
+    "data_isic2018/train/images/308.png": [
+        "data_isic2018/train/masks/308.png"
+    ],
+    "data_isic2018/train/images/289.png": [
+        "data_isic2018/train/masks/289.png"
+    ],
+    "data_isic2018/train/images/1739.png": [
+        "data_isic2018/train/masks/1739.png"
+    ],
+    "data_isic2018/train/images/1798.png": [
+        "data_isic2018/train/masks/1798.png"
+    ],
+    "data_isic2018/train/images/1152.png": [
+        "data_isic2018/train/masks/1152.png"
+    ],
+    "data_isic2018/train/images/1489.png": [
+        "data_isic2018/train/masks/1489.png"
+    ],
+    "data_isic2018/train/images/66.png": [
+        "data_isic2018/train/masks/66.png"
+    ],
+    "data_isic2018/train/images/1772.png": [
+        "data_isic2018/train/masks/1772.png"
+    ],
+    "data_isic2018/train/images/605.png": [
+        "data_isic2018/train/masks/605.png"
+    ],
+    "data_isic2018/train/images/597.png": [
+        "data_isic2018/train/masks/597.png"
+    ],
+    "data_isic2018/train/images/615.png": [
+        "data_isic2018/train/masks/615.png"
+    ],
+    "data_isic2018/train/images/414.png": [
+        "data_isic2018/train/masks/414.png"
+    ],
+    "data_isic2018/train/images/363.png": [
+        "data_isic2018/train/masks/363.png"
+    ],
+    "data_isic2018/train/images/584.png": [
+        "data_isic2018/train/masks/584.png"
+    ],
+    "data_isic2018/train/images/388.png": [
+        "data_isic2018/train/masks/388.png"
+    ],
+    "data_isic2018/train/images/36.png": [
+        "data_isic2018/train/masks/36.png"
+    ],
+    "data_isic2018/train/images/1344.png": [
+        "data_isic2018/train/masks/1344.png"
+    ],
+    "data_isic2018/train/images/653.png": [
+        "data_isic2018/train/masks/653.png"
+    ],
+    "data_isic2018/train/images/1815.png": [
+        "data_isic2018/train/masks/1815.png"
+    ],
+    "data_isic2018/train/images/439.png": [
+        "data_isic2018/train/masks/439.png"
+    ],
+    "data_isic2018/train/images/1878.png": [
+        "data_isic2018/train/masks/1878.png"
+    ],
+    "data_isic2018/train/images/533.png": [
+        "data_isic2018/train/masks/533.png"
+    ],
+    "data_isic2018/train/images/1682.png": [
+        "data_isic2018/train/masks/1682.png"
+    ],
+    "data_isic2018/train/images/1485.png": [
+        "data_isic2018/train/masks/1485.png"
+    ],
+    "data_isic2018/train/images/24.png": [
+        "data_isic2018/train/masks/24.png"
+    ],
+    "data_isic2018/train/images/482.png": [
+        "data_isic2018/train/masks/482.png"
+    ],
+    "data_isic2018/train/images/433.png": [
+        "data_isic2018/train/masks/433.png"
+    ],
+    "data_isic2018/train/images/1321.png": [
+        "data_isic2018/train/masks/1321.png"
+    ],
+    "data_isic2018/train/images/48.png": [
+        "data_isic2018/train/masks/48.png"
+    ],
+    "data_isic2018/train/images/1273.png": [
+        "data_isic2018/train/masks/1273.png"
+    ],
+    "data_isic2018/train/images/930.png": [
+        "data_isic2018/train/masks/930.png"
+    ],
+    "data_isic2018/train/images/215.png": [
+        "data_isic2018/train/masks/215.png"
+    ],
+    "data_isic2018/train/images/639.png": [
+        "data_isic2018/train/masks/639.png"
+    ],
+    "data_isic2018/train/images/575.png": [
+        "data_isic2018/train/masks/575.png"
+    ],
+    "data_isic2018/train/images/202.png": [
+        "data_isic2018/train/masks/202.png"
+    ],
+    "data_isic2018/train/images/1452.png": [
+        "data_isic2018/train/masks/1452.png"
+    ],
+    "data_isic2018/train/images/590.png": [
+        "data_isic2018/train/masks/590.png"
+    ],
+    "data_isic2018/train/images/378.png": [
+        "data_isic2018/train/masks/378.png"
+    ],
+    "data_isic2018/train/images/484.png": [
+        "data_isic2018/train/masks/484.png"
+    ],
+    "data_isic2018/train/images/145.png": [
+        "data_isic2018/train/masks/145.png"
+    ],
+    "data_isic2018/train/images/558.png": [
+        "data_isic2018/train/masks/558.png"
+    ],
+    "data_isic2018/train/images/1699.png": [
+        "data_isic2018/train/masks/1699.png"
+    ],
+    "data_isic2018/train/images/1069.png": [
+        "data_isic2018/train/masks/1069.png"
+    ],
+    "data_isic2018/train/images/1877.png": [
+        "data_isic2018/train/masks/1877.png"
+    ],
+    "data_isic2018/train/images/1445.png": [
+        "data_isic2018/train/masks/1445.png"
+    ],
+    "data_isic2018/train/images/719.png": [
+        "data_isic2018/train/masks/719.png"
+    ],
+    "data_isic2018/train/images/1741.png": [
+        "data_isic2018/train/masks/1741.png"
+    ],
+    "data_isic2018/train/images/843.png": [
+        "data_isic2018/train/masks/843.png"
+    ],
+    "data_isic2018/train/images/76.png": [
+        "data_isic2018/train/masks/76.png"
+    ],
+    "data_isic2018/train/images/1640.png": [
+        "data_isic2018/train/masks/1640.png"
+    ],
+    "data_isic2018/train/images/1564.png": [
+        "data_isic2018/train/masks/1564.png"
+    ],
+    "data_isic2018/train/images/835.png": [
+        "data_isic2018/train/masks/835.png"
+    ],
+    "data_isic2018/train/images/727.png": [
+        "data_isic2018/train/masks/727.png"
+    ],
+    "data_isic2018/train/images/1294.png": [
+        "data_isic2018/train/masks/1294.png"
+    ],
+    "data_isic2018/train/images/1814.png": [
+        "data_isic2018/train/masks/1814.png"
+    ],
+    "data_isic2018/train/images/1366.png": [
+        "data_isic2018/train/masks/1366.png"
+    ],
+    "data_isic2018/train/images/652.png": [
+        "data_isic2018/train/masks/652.png"
+    ],
+    "data_isic2018/train/images/124.png": [
+        "data_isic2018/train/masks/124.png"
+    ],
+    "data_isic2018/train/images/647.png": [
+        "data_isic2018/train/masks/647.png"
+    ],
+    "data_isic2018/train/images/1051.png": [
+        "data_isic2018/train/masks/1051.png"
+    ],
+    "data_isic2018/train/images/916.png": [
+        "data_isic2018/train/masks/916.png"
+    ],
+    "data_isic2018/train/images/1242.png": [
+        "data_isic2018/train/masks/1242.png"
+    ],
+    "data_isic2018/train/images/372.png": [
+        "data_isic2018/train/masks/372.png"
+    ],
+    "data_isic2018/train/images/795.png": [
+        "data_isic2018/train/masks/795.png"
+    ],
+    "data_isic2018/train/images/853.png": [
+        "data_isic2018/train/masks/853.png"
+    ],
+    "data_isic2018/train/images/1427.png": [
+        "data_isic2018/train/masks/1427.png"
+    ],
+    "data_isic2018/train/images/1827.png": [
+        "data_isic2018/train/masks/1827.png"
+    ],
+    "data_isic2018/train/images/167.png": [
+        "data_isic2018/train/masks/167.png"
+    ],
+    "data_isic2018/train/images/919.png": [
+        "data_isic2018/train/masks/919.png"
+    ],
+    "data_isic2018/train/images/663.png": [
+        "data_isic2018/train/masks/663.png"
+    ],
+    "data_isic2018/train/images/621.png": [
+        "data_isic2018/train/masks/621.png"
+    ],
+    "data_isic2018/train/images/1072.png": [
+        "data_isic2018/train/masks/1072.png"
+    ],
+    "data_isic2018/train/images/262.png": [
+        "data_isic2018/train/masks/262.png"
+    ],
+    "data_isic2018/train/images/623.png": [
+        "data_isic2018/train/masks/623.png"
+    ],
+    "data_isic2018/train/images/1751.png": [
+        "data_isic2018/train/masks/1751.png"
+    ],
+    "data_isic2018/train/images/746.png": [
+        "data_isic2018/train/masks/746.png"
+    ],
+    "data_isic2018/train/images/1095.png": [
+        "data_isic2018/train/masks/1095.png"
+    ],
+    "data_isic2018/train/images/1779.png": [
+        "data_isic2018/train/masks/1779.png"
+    ],
+    "data_isic2018/train/images/1657.png": [
+        "data_isic2018/train/masks/1657.png"
+    ],
+    "data_isic2018/train/images/536.png": [
+        "data_isic2018/train/masks/536.png"
+    ],
+    "data_isic2018/train/images/121.png": [
+        "data_isic2018/train/masks/121.png"
+    ],
+    "data_isic2018/train/images/1233.png": [
+        "data_isic2018/train/masks/1233.png"
+    ],
+    "data_isic2018/train/images/1147.png": [
+        "data_isic2018/train/masks/1147.png"
+    ],
+    "data_isic2018/train/images/855.png": [
+        "data_isic2018/train/masks/855.png"
+    ],
+    "data_isic2018/train/images/1227.png": [
+        "data_isic2018/train/masks/1227.png"
+    ],
+    "data_isic2018/train/images/1022.png": [
+        "data_isic2018/train/masks/1022.png"
+    ],
+    "data_isic2018/train/images/1033.png": [
+        "data_isic2018/train/masks/1033.png"
+    ],
+    "data_isic2018/train/images/946.png": [
+        "data_isic2018/train/masks/946.png"
+    ],
+    "data_isic2018/train/images/424.png": [
+        "data_isic2018/train/masks/424.png"
+    ],
+    "data_isic2018/train/images/1333.png": [
+        "data_isic2018/train/masks/1333.png"
+    ],
+    "data_isic2018/train/images/128.png": [
+        "data_isic2018/train/masks/128.png"
+    ],
+    "data_isic2018/train/images/676.png": [
+        "data_isic2018/train/masks/676.png"
+    ],
+    "data_isic2018/train/images/1000.png": [
+        "data_isic2018/train/masks/1000.png"
+    ],
+    "data_isic2018/train/images/907.png": [
+        "data_isic2018/train/masks/907.png"
+    ],
+    "data_isic2018/train/images/1541.png": [
+        "data_isic2018/train/masks/1541.png"
+    ],
+    "data_isic2018/train/images/857.png": [
+        "data_isic2018/train/masks/857.png"
+    ],
+    "data_isic2018/train/images/659.png": [
+        "data_isic2018/train/masks/659.png"
+    ],
+    "data_isic2018/train/images/650.png": [
+        "data_isic2018/train/masks/650.png"
+    ],
+    "data_isic2018/train/images/1301.png": [
+        "data_isic2018/train/masks/1301.png"
+    ],
+    "data_isic2018/train/images/866.png": [
+        "data_isic2018/train/masks/866.png"
+    ],
+    "data_isic2018/train/images/1773.png": [
+        "data_isic2018/train/masks/1773.png"
+    ],
+    "data_isic2018/train/images/789.png": [
+        "data_isic2018/train/masks/789.png"
+    ],
+    "data_isic2018/train/images/739.png": [
+        "data_isic2018/train/masks/739.png"
+    ],
+    "data_isic2018/train/images/667.png": [
+        "data_isic2018/train/masks/667.png"
+    ],
+    "data_isic2018/train/images/1382.png": [
+        "data_isic2018/train/masks/1382.png"
+    ],
+    "data_isic2018/train/images/371.png": [
+        "data_isic2018/train/masks/371.png"
+    ],
+    "data_isic2018/train/images/637.png": [
+        "data_isic2018/train/masks/637.png"
+    ],
+    "data_isic2018/train/images/775.png": [
+        "data_isic2018/train/masks/775.png"
+    ],
+    "data_isic2018/train/images/1026.png": [
+        "data_isic2018/train/masks/1026.png"
+    ],
+    "data_isic2018/train/images/241.png": [
+        "data_isic2018/train/masks/241.png"
+    ],
+    "data_isic2018/train/images/157.png": [
+        "data_isic2018/train/masks/157.png"
+    ],
+    "data_isic2018/train/images/1437.png": [
+        "data_isic2018/train/masks/1437.png"
+    ],
+    "data_isic2018/train/images/814.png": [
+        "data_isic2018/train/masks/814.png"
+    ],
+    "data_isic2018/train/images/671.png": [
+        "data_isic2018/train/masks/671.png"
+    ],
+    "data_isic2018/train/images/251.png": [
+        "data_isic2018/train/masks/251.png"
+    ],
+    "data_isic2018/train/images/149.png": [
+        "data_isic2018/train/masks/149.png"
+    ],
+    "data_isic2018/train/images/1199.png": [
+        "data_isic2018/train/masks/1199.png"
+    ],
+    "data_isic2018/train/images/845.png": [
+        "data_isic2018/train/masks/845.png"
+    ],
+    "data_isic2018/train/images/593.png": [
+        "data_isic2018/train/masks/593.png"
+    ],
+    "data_isic2018/train/images/1802.png": [
+        "data_isic2018/train/masks/1802.png"
+    ],
+    "data_isic2018/train/images/1337.png": [
+        "data_isic2018/train/masks/1337.png"
+    ],
+    "data_isic2018/train/images/139.png": [
+        "data_isic2018/train/masks/139.png"
+    ],
+    "data_isic2018/train/images/1766.png": [
+        "data_isic2018/train/masks/1766.png"
+    ],
+    "data_isic2018/train/images/1731.png": [
+        "data_isic2018/train/masks/1731.png"
+    ],
+    "data_isic2018/train/images/589.png": [
+        "data_isic2018/train/masks/589.png"
+    ],
+    "data_isic2018/train/images/328.png": [
+        "data_isic2018/train/masks/328.png"
+    ],
+    "data_isic2018/train/images/1480.png": [
+        "data_isic2018/train/masks/1480.png"
+    ],
+    "data_isic2018/train/images/1821.png": [
+        "data_isic2018/train/masks/1821.png"
+    ],
+    "data_isic2018/train/images/1752.png": [
+        "data_isic2018/train/masks/1752.png"
+    ],
+    "data_isic2018/train/images/292.png": [
+        "data_isic2018/train/masks/292.png"
+    ],
+    "data_isic2018/train/images/123.png": [
+        "data_isic2018/train/masks/123.png"
+    ],
+    "data_isic2018/train/images/933.png": [
+        "data_isic2018/train/masks/933.png"
+    ],
+    "data_isic2018/train/images/1407.png": [
+        "data_isic2018/train/masks/1407.png"
+    ],
+    "data_isic2018/train/images/316.png": [
+        "data_isic2018/train/masks/316.png"
+    ],
+    "data_isic2018/train/images/119.png": [
+        "data_isic2018/train/masks/119.png"
+    ],
+    "data_isic2018/train/images/684.png": [
+        "data_isic2018/train/masks/684.png"
+    ],
+    "data_isic2018/train/images/1092.png": [
+        "data_isic2018/train/masks/1092.png"
+    ],
+    "data_isic2018/train/images/828.png": [
+        "data_isic2018/train/masks/828.png"
+    ],
+    "data_isic2018/train/images/1578.png": [
+        "data_isic2018/train/masks/1578.png"
+    ],
+    "data_isic2018/train/images/494.png": [
+        "data_isic2018/train/masks/494.png"
+    ],
+    "data_isic2018/train/images/669.png": [
+        "data_isic2018/train/masks/669.png"
+    ],
+    "data_isic2018/train/images/346.png": [
+        "data_isic2018/train/masks/346.png"
+    ],
+    "data_isic2018/train/images/1594.png": [
+        "data_isic2018/train/masks/1594.png"
+    ],
+    "data_isic2018/train/images/1672.png": [
+        "data_isic2018/train/masks/1672.png"
+    ],
+    "data_isic2018/train/images/1068.png": [
+        "data_isic2018/train/masks/1068.png"
+    ],
+    "data_isic2018/train/images/1863.png": [
+        "data_isic2018/train/masks/1863.png"
+    ],
+    "data_isic2018/train/images/954.png": [
+        "data_isic2018/train/masks/954.png"
+    ],
+    "data_isic2018/train/images/1457.png": [
+        "data_isic2018/train/masks/1457.png"
+    ],
+    "data_isic2018/train/images/1037.png": [
+        "data_isic2018/train/masks/1037.png"
+    ],
+    "data_isic2018/train/images/1358.png": [
+        "data_isic2018/train/masks/1358.png"
+    ],
+    "data_isic2018/train/images/1600.png": [
+        "data_isic2018/train/masks/1600.png"
+    ],
+    "data_isic2018/train/images/1257.png": [
+        "data_isic2018/train/masks/1257.png"
+    ],
+    "data_isic2018/train/images/794.png": [
+        "data_isic2018/train/masks/794.png"
+    ],
+    "data_isic2018/train/images/1668.png": [
+        "data_isic2018/train/masks/1668.png"
+    ],
+    "data_isic2018/train/images/120.png": [
+        "data_isic2018/train/masks/120.png"
+    ],
+    "data_isic2018/train/images/583.png": [
+        "data_isic2018/train/masks/583.png"
+    ],
+    "data_isic2018/train/images/1316.png": [
+        "data_isic2018/train/masks/1316.png"
+    ],
+    "data_isic2018/train/images/561.png": [
+        "data_isic2018/train/masks/561.png"
+    ],
+    "data_isic2018/train/images/525.png": [
+        "data_isic2018/train/masks/525.png"
+    ],
+    "data_isic2018/train/images/201.png": [
+        "data_isic2018/train/masks/201.png"
+    ],
+    "data_isic2018/train/images/689.png": [
+        "data_isic2018/train/masks/689.png"
+    ],
+    "data_isic2018/train/images/981.png": [
+        "data_isic2018/train/masks/981.png"
+    ],
+    "data_isic2018/train/images/117.png": [
+        "data_isic2018/train/masks/117.png"
+    ],
+    "data_isic2018/train/images/655.png": [
+        "data_isic2018/train/masks/655.png"
+    ],
+    "data_isic2018/train/images/497.png": [
+        "data_isic2018/train/masks/497.png"
+    ],
+    "data_isic2018/train/images/1504.png": [
+        "data_isic2018/train/masks/1504.png"
+    ],
+    "data_isic2018/train/images/1744.png": [
+        "data_isic2018/train/masks/1744.png"
+    ],
+    "data_isic2018/train/images/239.png": [
+        "data_isic2018/train/masks/239.png"
+    ],
+    "data_isic2018/train/images/1241.png": [
+        "data_isic2018/train/masks/1241.png"
+    ],
+    "data_isic2018/train/images/406.png": [
+        "data_isic2018/train/masks/406.png"
+    ],
+    "data_isic2018/train/images/1460.png": [
+        "data_isic2018/train/masks/1460.png"
+    ],
+    "data_isic2018/train/images/1012.png": [
+        "data_isic2018/train/masks/1012.png"
+    ],
+    "data_isic2018/train/images/63.png": [
+        "data_isic2018/train/masks/63.png"
+    ],
+    "data_isic2018/train/images/468.png": [
+        "data_isic2018/train/masks/468.png"
+    ],
+    "data_isic2018/train/images/1569.png": [
+        "data_isic2018/train/masks/1569.png"
+    ],
+    "data_isic2018/train/images/1124.png": [
+        "data_isic2018/train/masks/1124.png"
+    ],
+    "data_isic2018/train/images/386.png": [
+        "data_isic2018/train/masks/386.png"
+    ],
+    "data_isic2018/train/images/1039.png": [
+        "data_isic2018/train/masks/1039.png"
+    ],
+    "data_isic2018/train/images/326.png": [
+        "data_isic2018/train/masks/326.png"
+    ],
+    "data_isic2018/train/images/876.png": [
+        "data_isic2018/train/masks/876.png"
+    ],
+    "data_isic2018/train/images/559.png": [
+        "data_isic2018/train/masks/559.png"
+    ],
+    "data_isic2018/train/images/1673.png": [
+        "data_isic2018/train/masks/1673.png"
+    ],
+    "data_isic2018/train/images/270.png": [
+        "data_isic2018/train/masks/270.png"
+    ],
+    "data_isic2018/train/images/1163.png": [
+        "data_isic2018/train/masks/1163.png"
+    ],
+    "data_isic2018/train/images/717.png": [
+        "data_isic2018/train/masks/717.png"
+    ],
+    "data_isic2018/train/images/1372.png": [
+        "data_isic2018/train/masks/1372.png"
+    ],
+    "data_isic2018/train/images/803.png": [
+        "data_isic2018/train/masks/803.png"
+    ],
+    "data_isic2018/train/images/448.png": [
+        "data_isic2018/train/masks/448.png"
+    ],
+    "data_isic2018/train/images/1063.png": [
+        "data_isic2018/train/masks/1063.png"
+    ],
+    "data_isic2018/train/images/844.png": [
+        "data_isic2018/train/masks/844.png"
+    ],
+    "data_isic2018/train/images/1707.png": [
+        "data_isic2018/train/masks/1707.png"
+    ],
+    "data_isic2018/train/images/951.png": [
+        "data_isic2018/train/masks/951.png"
+    ],
+    "data_isic2018/train/images/660.png": [
+        "data_isic2018/train/masks/660.png"
+    ],
+    "data_isic2018/train/images/1875.png": [
+        "data_isic2018/train/masks/1875.png"
+    ],
+    "data_isic2018/train/images/347.png": [
+        "data_isic2018/train/masks/347.png"
+    ],
+    "data_isic2018/train/images/179.png": [
+        "data_isic2018/train/masks/179.png"
+    ],
+    "data_isic2018/train/images/1534.png": [
+        "data_isic2018/train/masks/1534.png"
+    ],
+    "data_isic2018/train/images/1296.png": [
+        "data_isic2018/train/masks/1296.png"
+    ],
+    "data_isic2018/train/images/720.png": [
+        "data_isic2018/train/masks/720.png"
+    ],
+    "data_isic2018/train/images/680.png": [
+        "data_isic2018/train/masks/680.png"
+    ],
+    "data_isic2018/train/images/1160.png": [
+        "data_isic2018/train/masks/1160.png"
+    ],
+    "data_isic2018/train/images/1700.png": [
+        "data_isic2018/train/masks/1700.png"
+    ],
+    "data_isic2018/train/images/1634.png": [
+        "data_isic2018/train/masks/1634.png"
+    ],
+    "data_isic2018/train/images/1592.png": [
+        "data_isic2018/train/masks/1592.png"
+    ],
+    "data_isic2018/train/images/391.png": [
+        "data_isic2018/train/masks/391.png"
+    ],
+    "data_isic2018/train/images/472.png": [
+        "data_isic2018/train/masks/472.png"
+    ],
+    "data_isic2018/train/images/438.png": [
+        "data_isic2018/train/masks/438.png"
+    ],
+    "data_isic2018/train/images/430.png": [
+        "data_isic2018/train/masks/430.png"
+    ],
+    "data_isic2018/train/images/796.png": [
+        "data_isic2018/train/masks/796.png"
+    ],
+    "data_isic2018/train/images/939.png": [
+        "data_isic2018/train/masks/939.png"
+    ],
+    "data_isic2018/train/images/440.png": [
+        "data_isic2018/train/masks/440.png"
+    ],
+    "data_isic2018/train/images/1747.png": [
+        "data_isic2018/train/masks/1747.png"
+    ],
+    "data_isic2018/train/images/1488.png": [
+        "data_isic2018/train/masks/1488.png"
+    ],
+    "data_isic2018/train/images/822.png": [
+        "data_isic2018/train/masks/822.png"
+    ],
+    "data_isic2018/train/images/704.png": [
+        "data_isic2018/train/masks/704.png"
+    ],
+    "data_isic2018/train/images/380.png": [
+        "data_isic2018/train/masks/380.png"
+    ],
+    "data_isic2018/train/images/1597.png": [
+        "data_isic2018/train/masks/1597.png"
+    ],
+    "data_isic2018/train/images/662.png": [
+        "data_isic2018/train/masks/662.png"
+    ],
+    "data_isic2018/train/images/1669.png": [
+        "data_isic2018/train/masks/1669.png"
+    ],
+    "data_isic2018/train/images/60.png": [
+        "data_isic2018/train/masks/60.png"
+    ],
+    "data_isic2018/train/images/170.png": [
+        "data_isic2018/train/masks/170.png"
+    ],
+    "data_isic2018/train/images/678.png": [
+        "data_isic2018/train/masks/678.png"
+    ],
+    "data_isic2018/train/images/434.png": [
+        "data_isic2018/train/masks/434.png"
+    ],
+    "data_isic2018/train/images/1742.png": [
+        "data_isic2018/train/masks/1742.png"
+    ],
+    "data_isic2018/train/images/1413.png": [
+        "data_isic2018/train/masks/1413.png"
+    ],
+    "data_isic2018/train/images/54.png": [
+        "data_isic2018/train/masks/54.png"
+    ],
+    "data_isic2018/train/images/840.png": [
+        "data_isic2018/train/masks/840.png"
+    ],
+    "data_isic2018/train/images/1506.png": [
+        "data_isic2018/train/masks/1506.png"
+    ],
+    "data_isic2018/train/images/1664.png": [
+        "data_isic2018/train/masks/1664.png"
+    ],
+    "data_isic2018/train/images/1621.png": [
+        "data_isic2018/train/masks/1621.png"
+    ],
+    "data_isic2018/train/images/362.png": [
+        "data_isic2018/train/masks/362.png"
+    ],
+    "data_isic2018/train/images/1660.png": [
+        "data_isic2018/train/masks/1660.png"
+    ],
+    "data_isic2018/train/images/456.png": [
+        "data_isic2018/train/masks/456.png"
+    ],
+    "data_isic2018/train/images/451.png": [
+        "data_isic2018/train/masks/451.png"
+    ],
+    "data_isic2018/train/images/730.png": [
+        "data_isic2018/train/masks/730.png"
+    ],
+    "data_isic2018/train/images/1784.png": [
+        "data_isic2018/train/masks/1784.png"
+    ],
+    "data_isic2018/train/images/1776.png": [
+        "data_isic2018/train/masks/1776.png"
+    ],
+    "data_isic2018/train/images/1689.png": [
+        "data_isic2018/train/masks/1689.png"
+    ],
+    "data_isic2018/train/images/1320.png": [
+        "data_isic2018/train/masks/1320.png"
+    ],
+    "data_isic2018/train/images/722.png": [
+        "data_isic2018/train/masks/722.png"
+    ],
+    "data_isic2018/train/images/992.png": [
+        "data_isic2018/train/masks/992.png"
+    ],
+    "data_isic2018/train/images/962.png": [
+        "data_isic2018/train/masks/962.png"
+    ],
+    "data_isic2018/train/images/1177.png": [
+        "data_isic2018/train/masks/1177.png"
+    ],
+    "data_isic2018/train/images/1009.png": [
+        "data_isic2018/train/masks/1009.png"
+    ],
+    "data_isic2018/train/images/635.png": [
+        "data_isic2018/train/masks/635.png"
+    ],
+    "data_isic2018/train/images/1219.png": [
+        "data_isic2018/train/masks/1219.png"
+    ],
+    "data_isic2018/train/images/342.png": [
+        "data_isic2018/train/masks/342.png"
+    ],
+    "data_isic2018/train/images/1329.png": [
+        "data_isic2018/train/masks/1329.png"
+    ],
+    "data_isic2018/train/images/1133.png": [
+        "data_isic2018/train/masks/1133.png"
+    ],
+    "data_isic2018/train/images/688.png": [
+        "data_isic2018/train/masks/688.png"
+    ],
+    "data_isic2018/train/images/665.png": [
+        "data_isic2018/train/masks/665.png"
+    ],
+    "data_isic2018/train/images/321.png": [
+        "data_isic2018/train/masks/321.png"
+    ],
+    "data_isic2018/train/images/1378.png": [
+        "data_isic2018/train/masks/1378.png"
+    ],
+    "data_isic2018/train/images/1183.png": [
+        "data_isic2018/train/masks/1183.png"
+    ],
+    "data_isic2018/train/images/987.png": [
+        "data_isic2018/train/masks/987.png"
+    ],
+    "data_isic2018/train/images/668.png": [
+        "data_isic2018/train/masks/668.png"
+    ],
+    "data_isic2018/train/images/11.png": [
+        "data_isic2018/train/masks/11.png"
+    ],
+    "data_isic2018/train/images/1635.png": [
+        "data_isic2018/train/masks/1635.png"
+    ],
+    "data_isic2018/train/images/336.png": [
+        "data_isic2018/train/masks/336.png"
+    ],
+    "data_isic2018/train/images/148.png": [
+        "data_isic2018/train/masks/148.png"
+    ],
+    "data_isic2018/train/images/70.png": [
+        "data_isic2018/train/masks/70.png"
+    ],
+    "data_isic2018/train/images/1743.png": [
+        "data_isic2018/train/masks/1743.png"
+    ],
+    "data_isic2018/train/images/1650.png": [
+        "data_isic2018/train/masks/1650.png"
+    ],
+    "data_isic2018/train/images/1190.png": [
+        "data_isic2018/train/masks/1190.png"
+    ],
+    "data_isic2018/train/images/1830.png": [
+        "data_isic2018/train/masks/1830.png"
+    ],
+    "data_isic2018/train/images/1558.png": [
+        "data_isic2018/train/masks/1558.png"
+    ],
+    "data_isic2018/train/images/1795.png": [
+        "data_isic2018/train/masks/1795.png"
+    ],
+    "data_isic2018/train/images/1027.png": [
+        "data_isic2018/train/masks/1027.png"
+    ],
+    "data_isic2018/train/images/935.png": [
+        "data_isic2018/train/masks/935.png"
+    ],
+    "data_isic2018/train/images/1533.png": [
+        "data_isic2018/train/masks/1533.png"
+    ],
+    "data_isic2018/train/images/968.png": [
+        "data_isic2018/train/masks/968.png"
+    ],
+    "data_isic2018/train/images/1456.png": [
+        "data_isic2018/train/masks/1456.png"
+    ],
+    "data_isic2018/train/images/1671.png": [
+        "data_isic2018/train/masks/1671.png"
+    ],
+    "data_isic2018/train/images/1416.png": [
+        "data_isic2018/train/masks/1416.png"
+    ],
+    "data_isic2018/train/images/539.png": [
+        "data_isic2018/train/masks/539.png"
+    ],
+    "data_isic2018/train/images/1426.png": [
+        "data_isic2018/train/masks/1426.png"
+    ],
+    "data_isic2018/train/images/1388.png": [
+        "data_isic2018/train/masks/1388.png"
+    ],
+    "data_isic2018/train/images/827.png": [
+        "data_isic2018/train/masks/827.png"
+    ],
+    "data_isic2018/train/images/17.png": [
+        "data_isic2018/train/masks/17.png"
+    ],
+    "data_isic2018/train/images/1140.png": [
+        "data_isic2018/train/masks/1140.png"
+    ],
+    "data_isic2018/train/images/1433.png": [
+        "data_isic2018/train/masks/1433.png"
+    ],
+    "data_isic2018/train/images/1386.png": [
+        "data_isic2018/train/masks/1386.png"
+    ],
+    "data_isic2018/train/images/352.png": [
+        "data_isic2018/train/masks/352.png"
+    ],
+    "data_isic2018/train/images/1531.png": [
+        "data_isic2018/train/masks/1531.png"
+    ],
+    "data_isic2018/train/images/1017.png": [
+        "data_isic2018/train/masks/1017.png"
+    ],
+    "data_isic2018/train/images/1481.png": [
+        "data_isic2018/train/masks/1481.png"
+    ],
+    "data_isic2018/train/images/1639.png": [
+        "data_isic2018/train/masks/1639.png"
+    ],
+    "data_isic2018/train/images/622.png": [
+        "data_isic2018/train/masks/622.png"
+    ],
+    "data_isic2018/train/images/1760.png": [
+        "data_isic2018/train/masks/1760.png"
+    ],
+    "data_isic2018/train/images/692.png": [
+        "data_isic2018/train/masks/692.png"
+    ],
+    "data_isic2018/train/images/28.png": [
+        "data_isic2018/train/masks/28.png"
+    ],
+    "data_isic2018/train/images/1293.png": [
+        "data_isic2018/train/masks/1293.png"
+    ],
+    "data_isic2018/train/images/233.png": [
+        "data_isic2018/train/masks/233.png"
+    ],
+    "data_isic2018/train/images/1041.png": [
+        "data_isic2018/train/masks/1041.png"
+    ],
+    "data_isic2018/train/images/383.png": [
+        "data_isic2018/train/masks/383.png"
+    ],
+    "data_isic2018/train/images/1676.png": [
+        "data_isic2018/train/masks/1676.png"
+    ],
+    "data_isic2018/train/images/175.png": [
+        "data_isic2018/train/masks/175.png"
+    ],
+    "data_isic2018/train/images/72.png": [
+        "data_isic2018/train/masks/72.png"
+    ],
+    "data_isic2018/train/images/588.png": [
+        "data_isic2018/train/masks/588.png"
+    ],
+    "data_isic2018/train/images/1058.png": [
+        "data_isic2018/train/masks/1058.png"
+    ],
+    "data_isic2018/train/images/1683.png": [
+        "data_isic2018/train/masks/1683.png"
+    ],
+    "data_isic2018/train/images/1340.png": [
+        "data_isic2018/train/masks/1340.png"
+    ],
+    "data_isic2018/train/images/498.png": [
+        "data_isic2018/train/masks/498.png"
+    ],
+    "data_isic2018/train/images/1486.png": [
+        "data_isic2018/train/masks/1486.png"
+    ],
+    "data_isic2018/train/images/208.png": [
+        "data_isic2018/train/masks/208.png"
+    ],
+    "data_isic2018/train/images/677.png": [
+        "data_isic2018/train/masks/677.png"
+    ],
+    "data_isic2018/train/images/18.png": [
+        "data_isic2018/train/masks/18.png"
+    ],
+    "data_isic2018/train/images/672.png": [
+        "data_isic2018/train/masks/672.png"
+    ],
+    "data_isic2018/train/images/753.png": [
+        "data_isic2018/train/masks/753.png"
+    ],
+    "data_isic2018/train/images/906.png": [
+        "data_isic2018/train/masks/906.png"
+    ],
+    "data_isic2018/train/images/1013.png": [
+        "data_isic2018/train/masks/1013.png"
+    ],
+    "data_isic2018/train/images/1115.png": [
+        "data_isic2018/train/masks/1115.png"
+    ],
+    "data_isic2018/train/images/656.png": [
+        "data_isic2018/train/masks/656.png"
+    ],
+    "data_isic2018/train/images/1440.png": [
+        "data_isic2018/train/masks/1440.png"
+    ],
+    "data_isic2018/train/images/1721.png": [
+        "data_isic2018/train/masks/1721.png"
+    ],
+    "data_isic2018/train/images/1728.png": [
+        "data_isic2018/train/masks/1728.png"
+    ],
+    "data_isic2018/train/images/1763.png": [
+        "data_isic2018/train/masks/1763.png"
+    ],
+    "data_isic2018/train/images/705.png": [
+        "data_isic2018/train/masks/705.png"
+    ],
+    "data_isic2018/train/images/1222.png": [
+        "data_isic2018/train/masks/1222.png"
+    ],
+    "data_isic2018/train/images/74.png": [
+        "data_isic2018/train/masks/74.png"
+    ],
+    "data_isic2018/train/images/1717.png": [
+        "data_isic2018/train/masks/1717.png"
+    ],
+    "data_isic2018/train/images/1253.png": [
+        "data_isic2018/train/masks/1253.png"
+    ],
+    "data_isic2018/train/images/33.png": [
+        "data_isic2018/train/masks/33.png"
+    ],
+    "data_isic2018/train/images/422.png": [
+        "data_isic2018/train/masks/422.png"
+    ],
+    "data_isic2018/train/images/1368.png": [
+        "data_isic2018/train/masks/1368.png"
+    ],
+    "data_isic2018/train/images/1829.png": [
+        "data_isic2018/train/masks/1829.png"
+    ],
+    "data_isic2018/train/images/492.png": [
+        "data_isic2018/train/masks/492.png"
+    ],
+    "data_isic2018/train/images/1131.png": [
+        "data_isic2018/train/masks/1131.png"
+    ],
+    "data_isic2018/train/images/133.png": [
+        "data_isic2018/train/masks/133.png"
+    ],
+    "data_isic2018/train/images/1290.png": [
+        "data_isic2018/train/masks/1290.png"
+    ],
+    "data_isic2018/train/images/116.png": [
+        "data_isic2018/train/masks/116.png"
+    ],
+    "data_isic2018/train/images/729.png": [
+        "data_isic2018/train/masks/729.png"
+    ],
+    "data_isic2018/train/images/183.png": [
+        "data_isic2018/train/masks/183.png"
+    ],
+    "data_isic2018/train/images/1409.png": [
+        "data_isic2018/train/masks/1409.png"
+    ],
+    "data_isic2018/train/images/474.png": [
+        "data_isic2018/train/masks/474.png"
+    ],
+    "data_isic2018/train/images/443.png": [
+        "data_isic2018/train/masks/443.png"
+    ],
+    "data_isic2018/train/images/307.png": [
+        "data_isic2018/train/masks/307.png"
+    ],
+    "data_isic2018/train/images/1154.png": [
+        "data_isic2018/train/masks/1154.png"
+    ],
+    "data_isic2018/train/images/101.png": [
+        "data_isic2018/train/masks/101.png"
+    ],
+    "data_isic2018/train/images/881.png": [
+        "data_isic2018/train/masks/881.png"
+    ],
+    "data_isic2018/train/images/723.png": [
+        "data_isic2018/train/masks/723.png"
+    ],
+    "data_isic2018/train/images/375.png": [
+        "data_isic2018/train/masks/375.png"
+    ],
+    "data_isic2018/train/images/809.png": [
+        "data_isic2018/train/masks/809.png"
+    ],
+    "data_isic2018/train/images/490.png": [
+        "data_isic2018/train/masks/490.png"
+    ],
+    "data_isic2018/train/images/1282.png": [
+        "data_isic2018/train/masks/1282.png"
+    ],
+    "data_isic2018/train/images/1348.png": [
+        "data_isic2018/train/masks/1348.png"
+    ],
+    "data_isic2018/train/images/1590.png": [
+        "data_isic2018/train/masks/1590.png"
+    ],
+    "data_isic2018/train/images/833.png": [
+        "data_isic2018/train/masks/833.png"
+    ],
+    "data_isic2018/train/images/1112.png": [
+        "data_isic2018/train/masks/1112.png"
+    ],
+    "data_isic2018/train/images/1401.png": [
+        "data_isic2018/train/masks/1401.png"
+    ],
+    "data_isic2018/train/images/1572.png": [
+        "data_isic2018/train/masks/1572.png"
+    ],
+    "data_isic2018/train/images/798.png": [
+        "data_isic2018/train/masks/798.png"
+    ],
+    "data_isic2018/train/images/1841.png": [
+        "data_isic2018/train/masks/1841.png"
+    ],
+    "data_isic2018/train/images/1538.png": [
+        "data_isic2018/train/masks/1538.png"
+    ],
+    "data_isic2018/train/images/291.png": [
+        "data_isic2018/train/masks/291.png"
+    ],
+    "data_isic2018/train/images/39.png": [
+        "data_isic2018/train/masks/39.png"
+    ],
+    "data_isic2018/train/images/396.png": [
+        "data_isic2018/train/masks/396.png"
+    ],
+    "data_isic2018/train/images/875.png": [
+        "data_isic2018/train/masks/875.png"
+    ],
+    "data_isic2018/train/images/1623.png": [
+        "data_isic2018/train/masks/1623.png"
+    ],
+    "data_isic2018/train/images/1574.png": [
+        "data_isic2018/train/masks/1574.png"
+    ],
+    "data_isic2018/train/images/888.png": [
+        "data_isic2018/train/masks/888.png"
+    ],
+    "data_isic2018/train/images/1880.png": [
+        "data_isic2018/train/masks/1880.png"
+    ],
+    "data_isic2018/train/images/240.png": [
+        "data_isic2018/train/masks/240.png"
+    ],
+    "data_isic2018/train/images/756.png": [
+        "data_isic2018/train/masks/756.png"
+    ],
+    "data_isic2018/train/images/1454.png": [
+        "data_isic2018/train/masks/1454.png"
+    ],
+    "data_isic2018/train/images/980.png": [
+        "data_isic2018/train/masks/980.png"
+    ],
+    "data_isic2018/train/images/1125.png": [
+        "data_isic2018/train/masks/1125.png"
+    ],
+    "data_isic2018/train/images/1840.png": [
+        "data_isic2018/train/masks/1840.png"
+    ],
+    "data_isic2018/train/images/846.png": [
+        "data_isic2018/train/masks/846.png"
+    ],
+    "data_isic2018/train/images/797.png": [
+        "data_isic2018/train/masks/797.png"
+    ],
+    "data_isic2018/train/images/1492.png": [
+        "data_isic2018/train/masks/1492.png"
+    ],
+    "data_isic2018/train/images/1524.png": [
+        "data_isic2018/train/masks/1524.png"
+    ],
+    "data_isic2018/train/images/1089.png": [
+        "data_isic2018/train/masks/1089.png"
+    ],
+    "data_isic2018/train/images/511.png": [
+        "data_isic2018/train/masks/511.png"
+    ],
+    "data_isic2018/train/images/68.png": [
+        "data_isic2018/train/masks/68.png"
+    ],
+    "data_isic2018/train/images/1831.png": [
+        "data_isic2018/train/masks/1831.png"
+    ],
+    "data_isic2018/train/images/825.png": [
+        "data_isic2018/train/masks/825.png"
+    ],
+    "data_isic2018/train/images/904.png": [
+        "data_isic2018/train/masks/904.png"
+    ],
+    "data_isic2018/train/images/1151.png": [
+        "data_isic2018/train/masks/1151.png"
+    ],
+    "data_isic2018/train/images/1148.png": [
+        "data_isic2018/train/masks/1148.png"
+    ],
+    "data_isic2018/train/images/194.png": [
+        "data_isic2018/train/masks/194.png"
+    ],
+    "data_isic2018/train/images/1501.png": [
+        "data_isic2018/train/masks/1501.png"
+    ],
+    "data_isic2018/train/images/767.png": [
+        "data_isic2018/train/masks/767.png"
+    ],
+    "data_isic2018/train/images/1540.png": [
+        "data_isic2018/train/masks/1540.png"
+    ],
+    "data_isic2018/train/images/932.png": [
+        "data_isic2018/train/masks/932.png"
+    ],
+    "data_isic2018/train/images/1510.png": [
+        "data_isic2018/train/masks/1510.png"
+    ],
+    "data_isic2018/train/images/793.png": [
+        "data_isic2018/train/masks/793.png"
+    ],
+    "data_isic2018/train/images/687.png": [
+        "data_isic2018/train/masks/687.png"
+    ],
+    "data_isic2018/train/images/1857.png": [
+        "data_isic2018/train/masks/1857.png"
+    ],
+    "data_isic2018/train/images/540.png": [
+        "data_isic2018/train/masks/540.png"
+    ],
+    "data_isic2018/train/images/565.png": [
+        "data_isic2018/train/masks/565.png"
+    ],
+    "data_isic2018/train/images/1121.png": [
+        "data_isic2018/train/masks/1121.png"
+    ],
+    "data_isic2018/train/images/1535.png": [
+        "data_isic2018/train/masks/1535.png"
+    ],
+    "data_isic2018/train/images/89.png": [
+        "data_isic2018/train/masks/89.png"
+    ],
+    "data_isic2018/train/images/1758.png": [
+        "data_isic2018/train/masks/1758.png"
+    ],
+    "data_isic2018/train/images/1232.png": [
+        "data_isic2018/train/masks/1232.png"
+    ],
+    "data_isic2018/train/images/1450.png": [
+        "data_isic2018/train/masks/1450.png"
+    ],
+    "data_isic2018/train/images/1224.png": [
+        "data_isic2018/train/masks/1224.png"
+    ],
+    "data_isic2018/train/images/1383.png": [
+        "data_isic2018/train/masks/1383.png"
+    ],
+    "data_isic2018/train/images/1369.png": [
+        "data_isic2018/train/masks/1369.png"
+    ],
+    "data_isic2018/train/images/726.png": [
+        "data_isic2018/train/masks/726.png"
+    ],
+    "data_isic2018/train/images/356.png": [
+        "data_isic2018/train/masks/356.png"
+    ],
+    "data_isic2018/train/images/821.png": [
+        "data_isic2018/train/masks/821.png"
+    ],
+    "data_isic2018/train/images/1733.png": [
+        "data_isic2018/train/masks/1733.png"
+    ],
+    "data_isic2018/train/images/1215.png": [
+        "data_isic2018/train/masks/1215.png"
+    ],
+    "data_isic2018/train/images/1471.png": [
+        "data_isic2018/train/masks/1471.png"
+    ],
+    "data_isic2018/train/images/877.png": [
+        "data_isic2018/train/masks/877.png"
+    ],
+    "data_isic2018/train/images/118.png": [
+        "data_isic2018/train/masks/118.png"
+    ],
+    "data_isic2018/train/images/1544.png": [
+        "data_isic2018/train/masks/1544.png"
+    ],
+    "data_isic2018/train/images/1052.png": [
+        "data_isic2018/train/masks/1052.png"
+    ],
+    "data_isic2018/train/images/1116.png": [
+        "data_isic2018/train/masks/1116.png"
+    ],
+    "data_isic2018/train/images/516.png": [
+        "data_isic2018/train/masks/516.png"
+    ],
+    "data_isic2018/train/images/1110.png": [
+        "data_isic2018/train/masks/1110.png"
+    ],
+    "data_isic2018/train/images/80.png": [
+        "data_isic2018/train/masks/80.png"
+    ],
+    "data_isic2018/train/images/177.png": [
+        "data_isic2018/train/masks/177.png"
+    ],
+    "data_isic2018/train/images/1284.png": [
+        "data_isic2018/train/masks/1284.png"
+    ],
+    "data_isic2018/train/images/103.png": [
+        "data_isic2018/train/masks/103.png"
+    ],
+    "data_isic2018/train/images/1738.png": [
+        "data_isic2018/train/masks/1738.png"
+    ],
+    "data_isic2018/train/images/1629.png": [
+        "data_isic2018/train/masks/1629.png"
+    ],
+    "data_isic2018/train/images/357.png": [
+        "data_isic2018/train/masks/357.png"
+    ],
+    "data_isic2018/train/images/1341.png": [
+        "data_isic2018/train/masks/1341.png"
+    ],
+    "data_isic2018/train/images/312.png": [
+        "data_isic2018/train/masks/312.png"
+    ],
+    "data_isic2018/train/images/847.png": [
+        "data_isic2018/train/masks/847.png"
+    ],
+    "data_isic2018/train/images/743.png": [
+        "data_isic2018/train/masks/743.png"
+    ],
+    "data_isic2018/train/images/1145.png": [
+        "data_isic2018/train/masks/1145.png"
+    ],
+    "data_isic2018/train/images/1235.png": [
+        "data_isic2018/train/masks/1235.png"
+    ],
+    "data_isic2018/train/images/1536.png": [
+        "data_isic2018/train/masks/1536.png"
+    ],
+    "data_isic2018/train/images/1587.png": [
+        "data_isic2018/train/masks/1587.png"
+    ],
+    "data_isic2018/train/images/1111.png": [
+        "data_isic2018/train/masks/1111.png"
+    ],
+    "data_isic2018/train/images/771.png": [
+        "data_isic2018/train/masks/771.png"
+    ],
+    "data_isic2018/train/images/1184.png": [
+        "data_isic2018/train/masks/1184.png"
+    ],
+    "data_isic2018/train/images/1062.png": [
+        "data_isic2018/train/masks/1062.png"
+    ],
+    "data_isic2018/train/images/1767.png": [
+        "data_isic2018/train/masks/1767.png"
+    ],
+    "data_isic2018/train/images/1449.png": [
+        "data_isic2018/train/masks/1449.png"
+    ],
+    "data_isic2018/train/images/1819.png": [
+        "data_isic2018/train/masks/1819.png"
+    ],
+    "data_isic2018/train/images/1514.png": [
+        "data_isic2018/train/masks/1514.png"
+    ],
+    "data_isic2018/train/images/273.png": [
+        "data_isic2018/train/masks/273.png"
+    ],
+    "data_isic2018/train/images/56.png": [
+        "data_isic2018/train/masks/56.png"
+    ],
+    "data_isic2018/train/images/337.png": [
+        "data_isic2018/train/masks/337.png"
+    ],
+    "data_isic2018/train/images/314.png": [
+        "data_isic2018/train/masks/314.png"
+    ],
+    "data_isic2018/train/images/610.png": [
+        "data_isic2018/train/masks/610.png"
+    ],
+    "data_isic2018/train/images/1114.png": [
+        "data_isic2018/train/masks/1114.png"
+    ],
+    "data_isic2018/train/images/1338.png": [
+        "data_isic2018/train/masks/1338.png"
+    ],
+    "data_isic2018/train/images/958.png": [
+        "data_isic2018/train/masks/958.png"
+    ],
+    "data_isic2018/train/images/675.png": [
+        "data_isic2018/train/masks/675.png"
+    ],
+    "data_isic2018/train/images/1313.png": [
+        "data_isic2018/train/masks/1313.png"
+    ],
+    "data_isic2018/train/images/1601.png": [
+        "data_isic2018/train/masks/1601.png"
+    ],
+    "data_isic2018/train/images/778.png": [
+        "data_isic2018/train/masks/778.png"
+    ],
+    "data_isic2018/train/images/1443.png": [
+        "data_isic2018/train/masks/1443.png"
+    ],
+    "data_isic2018/train/images/683.png": [
+        "data_isic2018/train/masks/683.png"
+    ],
+    "data_isic2018/train/images/231.png": [
+        "data_isic2018/train/masks/231.png"
+    ],
+    "data_isic2018/train/images/1289.png": [
+        "data_isic2018/train/masks/1289.png"
+    ],
+    "data_isic2018/train/images/1331.png": [
+        "data_isic2018/train/masks/1331.png"
+    ],
+    "data_isic2018/train/images/109.png": [
+        "data_isic2018/train/masks/109.png"
+    ],
+    "data_isic2018/train/images/1418.png": [
+        "data_isic2018/train/masks/1418.png"
+    ],
+    "data_isic2018/train/images/436.png": [
+        "data_isic2018/train/masks/436.png"
+    ],
+    "data_isic2018/train/images/53.png": [
+        "data_isic2018/train/masks/53.png"
+    ],
+    "data_isic2018/train/images/1508.png": [
+        "data_isic2018/train/masks/1508.png"
+    ],
+    "data_isic2018/train/images/1465.png": [
+        "data_isic2018/train/masks/1465.png"
+    ],
+    "data_isic2018/train/images/1491.png": [
+        "data_isic2018/train/masks/1491.png"
+    ],
+    "data_isic2018/train/images/1272.png": [
+        "data_isic2018/train/masks/1272.png"
+    ],
+    "data_isic2018/train/images/1343.png": [
+        "data_isic2018/train/masks/1343.png"
+    ],
+    "data_isic2018/train/images/1566.png": [
+        "data_isic2018/train/masks/1566.png"
+    ],
+    "data_isic2018/train/images/1553.png": [
+        "data_isic2018/train/masks/1553.png"
+    ],
+    "data_isic2018/train/images/423.png": [
+        "data_isic2018/train/masks/423.png"
+    ],
+    "data_isic2018/train/images/616.png": [
+        "data_isic2018/train/masks/616.png"
+    ],
+    "data_isic2018/train/images/335.png": [
+        "data_isic2018/train/masks/335.png"
+    ],
+    "data_isic2018/train/images/348.png": [
+        "data_isic2018/train/masks/348.png"
+    ],
+    "data_isic2018/train/images/1191.png": [
+        "data_isic2018/train/masks/1191.png"
+    ],
+    "data_isic2018/train/images/1141.png": [
+        "data_isic2018/train/masks/1141.png"
+    ],
+    "data_isic2018/train/images/1812.png": [
+        "data_isic2018/train/masks/1812.png"
+    ],
+    "data_isic2018/train/images/1231.png": [
+        "data_isic2018/train/masks/1231.png"
+    ],
+    "data_isic2018/train/images/1403.png": [
+        "data_isic2018/train/masks/1403.png"
+    ],
+    "data_isic2018/train/images/1643.png": [
+        "data_isic2018/train/masks/1643.png"
+    ],
+    "data_isic2018/train/images/287.png": [
+        "data_isic2018/train/masks/287.png"
+    ],
+    "data_isic2018/train/images/1675.png": [
+        "data_isic2018/train/masks/1675.png"
+    ],
+    "data_isic2018/train/images/874.png": [
+        "data_isic2018/train/masks/874.png"
+    ],
+    "data_isic2018/train/images/1473.png": [
+        "data_isic2018/train/masks/1473.png"
+    ],
+    "data_isic2018/train/images/974.png": [
+        "data_isic2018/train/masks/974.png"
+    ],
+    "data_isic2018/train/images/1324.png": [
+        "data_isic2018/train/masks/1324.png"
+    ],
+    "data_isic2018/train/images/1836.png": [
+        "data_isic2018/train/masks/1836.png"
+    ],
+    "data_isic2018/train/images/1342.png": [
+        "data_isic2018/train/masks/1342.png"
+    ],
+    "data_isic2018/train/images/184.png": [
+        "data_isic2018/train/masks/184.png"
+    ],
+    "data_isic2018/train/images/1770.png": [
+        "data_isic2018/train/masks/1770.png"
+    ],
+    "data_isic2018/train/images/1804.png": [
+        "data_isic2018/train/masks/1804.png"
+    ],
+    "data_isic2018/train/images/1250.png": [
+        "data_isic2018/train/masks/1250.png"
+    ],
+    "data_isic2018/train/images/514.png": [
+        "data_isic2018/train/masks/514.png"
+    ],
+    "data_isic2018/train/images/178.png": [
+        "data_isic2018/train/masks/178.png"
+    ],
+    "data_isic2018/train/images/1347.png": [
+        "data_isic2018/train/masks/1347.png"
+    ],
+    "data_isic2018/train/images/344.png": [
+        "data_isic2018/train/masks/344.png"
+    ],
+    "data_isic2018/train/images/863.png": [
+        "data_isic2018/train/masks/863.png"
+    ],
+    "data_isic2018/train/images/442.png": [
+        "data_isic2018/train/masks/442.png"
+    ],
+    "data_isic2018/train/images/1527.png": [
+        "data_isic2018/train/masks/1527.png"
+    ],
+    "data_isic2018/train/images/1753.png": [
+        "data_isic2018/train/masks/1753.png"
+    ],
+    "data_isic2018/train/images/478.png": [
+        "data_isic2018/train/masks/478.png"
+    ],
+    "data_isic2018/train/images/1530.png": [
+        "data_isic2018/train/masks/1530.png"
+    ],
+    "data_isic2018/train/images/1622.png": [
+        "data_isic2018/train/masks/1622.png"
+    ],
+    "data_isic2018/train/images/785.png": [
+        "data_isic2018/train/masks/785.png"
+    ],
+    "data_isic2018/train/images/1249.png": [
+        "data_isic2018/train/masks/1249.png"
+    ],
+    "data_isic2018/train/images/570.png": [
+        "data_isic2018/train/masks/570.png"
+    ],
+    "data_isic2018/train/images/499.png": [
+        "data_isic2018/train/masks/499.png"
+    ],
+    "data_isic2018/train/images/1264.png": [
+        "data_isic2018/train/masks/1264.png"
+    ],
+    "data_isic2018/train/images/1139.png": [
+        "data_isic2018/train/masks/1139.png"
+    ],
+    "data_isic2018/train/images/832.png": [
+        "data_isic2018/train/masks/832.png"
+    ],
+    "data_isic2018/train/images/571.png": [
+        "data_isic2018/train/masks/571.png"
+    ],
+    "data_isic2018/train/images/134.png": [
+        "data_isic2018/train/masks/134.png"
+    ],
+    "data_isic2018/train/images/977.png": [
+        "data_isic2018/train/masks/977.png"
+    ],
+    "data_isic2018/train/images/914.png": [
+        "data_isic2018/train/masks/914.png"
+    ],
+    "data_isic2018/train/images/836.png": [
+        "data_isic2018/train/masks/836.png"
+    ],
+    "data_isic2018/train/images/1658.png": [
+        "data_isic2018/train/masks/1658.png"
+    ],
+    "data_isic2018/train/images/25.png": [
+        "data_isic2018/train/masks/25.png"
+    ],
+    "data_isic2018/train/images/338.png": [
+        "data_isic2018/train/masks/338.png"
+    ],
+    "data_isic2018/train/images/1429.png": [
+        "data_isic2018/train/masks/1429.png"
+    ],
+    "data_isic2018/train/images/1708.png": [
+        "data_isic2018/train/masks/1708.png"
+    ],
+    "data_isic2018/train/images/1286.png": [
+        "data_isic2018/train/masks/1286.png"
+    ],
+    "data_isic2018/train/images/1811.png": [
+        "data_isic2018/train/masks/1811.png"
+    ],
+    "data_isic2018/train/images/1652.png": [
+        "data_isic2018/train/masks/1652.png"
+    ],
+    "data_isic2018/train/images/257.png": [
+        "data_isic2018/train/masks/257.png"
+    ],
+    "data_isic2018/train/images/370.png": [
+        "data_isic2018/train/masks/370.png"
+    ],
+    "data_isic2018/train/images/191.png": [
+        "data_isic2018/train/masks/191.png"
+    ],
+    "data_isic2018/train/images/332.png": [
+        "data_isic2018/train/masks/332.png"
+    ],
+    "data_isic2018/train/images/141.png": [
+        "data_isic2018/train/masks/141.png"
+    ],
+    "data_isic2018/train/images/897.png": [
+        "data_isic2018/train/masks/897.png"
+    ],
+    "data_isic2018/train/images/1511.png": [
+        "data_isic2018/train/masks/1511.png"
+    ],
+    "data_isic2018/train/images/986.png": [
+        "data_isic2018/train/masks/986.png"
+    ],
+    "data_isic2018/train/images/666.png": [
+        "data_isic2018/train/masks/666.png"
+    ],
+    "data_isic2018/train/images/823.png": [
+        "data_isic2018/train/masks/823.png"
+    ],
+    "data_isic2018/train/images/1390.png": [
+        "data_isic2018/train/masks/1390.png"
+    ],
+    "data_isic2018/train/images/765.png": [
+        "data_isic2018/train/masks/765.png"
+    ],
+    "data_isic2018/train/images/407.png": [
+        "data_isic2018/train/masks/407.png"
+    ],
+    "data_isic2018/train/images/1495.png": [
+        "data_isic2018/train/masks/1495.png"
+    ],
+    "data_isic2018/train/images/1035.png": [
+        "data_isic2018/train/masks/1035.png"
+    ],
+    "data_isic2018/train/images/910.png": [
+        "data_isic2018/train/masks/910.png"
+    ],
+    "data_isic2018/train/images/173.png": [
+        "data_isic2018/train/masks/173.png"
+    ],
+    "data_isic2018/train/images/1656.png": [
+        "data_isic2018/train/masks/1656.png"
+    ],
+    "data_isic2018/train/images/736.png": [
+        "data_isic2018/train/masks/736.png"
+    ],
+    "data_isic2018/train/images/9.png": [
+        "data_isic2018/train/masks/9.png"
+    ],
+    "data_isic2018/train/images/569.png": [
+        "data_isic2018/train/masks/569.png"
+    ],
+    "data_isic2018/train/images/507.png": [
+        "data_isic2018/train/masks/507.png"
+    ],
+    "data_isic2018/train/images/95.png": [
+        "data_isic2018/train/masks/95.png"
+    ],
+    "data_isic2018/train/images/530.png": [
+        "data_isic2018/train/masks/530.png"
+    ],
+    "data_isic2018/train/images/805.png": [
+        "data_isic2018/train/masks/805.png"
+    ],
+    "data_isic2018/train/images/261.png": [
+        "data_isic2018/train/masks/261.png"
+    ],
+    "data_isic2018/train/images/707.png": [
+        "data_isic2018/train/masks/707.png"
+    ],
+    "data_isic2018/train/images/967.png": [
+        "data_isic2018/train/masks/967.png"
+    ],
+    "data_isic2018/train/images/108.png": [
+        "data_isic2018/train/masks/108.png"
+    ],
+    "data_isic2018/train/images/1641.png": [
+        "data_isic2018/train/masks/1641.png"
+    ],
+    "data_isic2018/train/images/1198.png": [
+        "data_isic2018/train/masks/1198.png"
+    ],
+    "data_isic2018/train/images/368.png": [
+        "data_isic2018/train/masks/368.png"
+    ],
+    "data_isic2018/train/images/1562.png": [
+        "data_isic2018/train/masks/1562.png"
+    ],
+    "data_isic2018/train/images/1781.png": [
+        "data_isic2018/train/masks/1781.png"
+    ],
+    "data_isic2018/train/images/294.png": [
+        "data_isic2018/train/masks/294.png"
+    ],
+    "data_isic2018/train/images/1521.png": [
+        "data_isic2018/train/masks/1521.png"
+    ],
+    "data_isic2018/train/images/912.png": [
+        "data_isic2018/train/masks/912.png"
+    ],
+    "data_isic2018/train/images/477.png": [
+        "data_isic2018/train/masks/477.png"
+    ],
+    "data_isic2018/train/images/1132.png": [
+        "data_isic2018/train/masks/1132.png"
+    ],
+    "data_isic2018/train/images/376.png": [
+        "data_isic2018/train/masks/376.png"
+    ],
+    "data_isic2018/train/images/537.png": [
+        "data_isic2018/train/masks/537.png"
+    ],
+    "data_isic2018/train/images/631.png": [
+        "data_isic2018/train/masks/631.png"
+    ],
+    "data_isic2018/train/images/224.png": [
+        "data_isic2018/train/masks/224.png"
+    ],
+    "data_isic2018/train/images/1724.png": [
+        "data_isic2018/train/masks/1724.png"
+    ],
+    "data_isic2018/train/images/1645.png": [
+        "data_isic2018/train/masks/1645.png"
+    ],
+    "data_isic2018/train/images/1394.png": [
+        "data_isic2018/train/masks/1394.png"
+    ],
+    "data_isic2018/train/images/1625.png": [
+        "data_isic2018/train/masks/1625.png"
+    ],
+    "data_isic2018/train/images/865.png": [
+        "data_isic2018/train/masks/865.png"
+    ],
+    "data_isic2018/train/images/1047.png": [
+        "data_isic2018/train/masks/1047.png"
+    ],
+    "data_isic2018/train/images/1520.png": [
+        "data_isic2018/train/masks/1520.png"
+    ],
+    "data_isic2018/train/images/1688.png": [
+        "data_isic2018/train/masks/1688.png"
+    ],
+    "data_isic2018/train/images/1709.png": [
+        "data_isic2018/train/masks/1709.png"
+    ],
+    "data_isic2018/train/images/392.png": [
+        "data_isic2018/train/masks/392.png"
+    ],
+    "data_isic2018/train/images/162.png": [
+        "data_isic2018/train/masks/162.png"
+    ],
+    "data_isic2018/train/images/1556.png": [
+        "data_isic2018/train/masks/1556.png"
+    ],
+    "data_isic2018/train/images/1071.png": [
+        "data_isic2018/train/masks/1071.png"
+    ],
+    "data_isic2018/train/images/1855.png": [
+        "data_isic2018/train/masks/1855.png"
+    ],
+    "data_isic2018/train/images/1505.png": [
+        "data_isic2018/train/masks/1505.png"
+    ],
+    "data_isic2018/train/images/1862.png": [
+        "data_isic2018/train/masks/1862.png"
+    ],
+    "data_isic2018/train/images/1503.png": [
+        "data_isic2018/train/masks/1503.png"
+    ],
+    "data_isic2018/train/images/1425.png": [
+        "data_isic2018/train/masks/1425.png"
+    ],
+    "data_isic2018/train/images/297.png": [
+        "data_isic2018/train/masks/297.png"
+    ],
+    "data_isic2018/train/images/463.png": [
+        "data_isic2018/train/masks/463.png"
+    ],
+    "data_isic2018/train/images/985.png": [
+        "data_isic2018/train/masks/985.png"
+    ],
+    "data_isic2018/train/images/1761.png": [
+        "data_isic2018/train/masks/1761.png"
+    ],
+    "data_isic2018/train/images/1268.png": [
+        "data_isic2018/train/masks/1268.png"
+    ],
+    "data_isic2018/train/images/633.png": [
+        "data_isic2018/train/masks/633.png"
+    ],
+    "data_isic2018/train/images/1575.png": [
+        "data_isic2018/train/masks/1575.png"
+    ],
+    "data_isic2018/train/images/983.png": [
+        "data_isic2018/train/masks/983.png"
+    ],
+    "data_isic2018/train/images/61.png": [
+        "data_isic2018/train/masks/61.png"
+    ],
+    "data_isic2018/train/images/884.png": [
+        "data_isic2018/train/masks/884.png"
+    ],
+    "data_isic2018/train/images/1498.png": [
+        "data_isic2018/train/masks/1498.png"
+    ],
+    "data_isic2018/train/images/1810.png": [
+        "data_isic2018/train/masks/1810.png"
+    ],
+    "data_isic2018/train/images/466.png": [
+        "data_isic2018/train/masks/466.png"
+    ],
+    "data_isic2018/train/images/643.png": [
+        "data_isic2018/train/masks/643.png"
+    ],
+    "data_isic2018/train/images/1740.png": [
+        "data_isic2018/train/masks/1740.png"
+    ],
+    "data_isic2018/train/images/1461.png": [
+        "data_isic2018/train/masks/1461.png"
+    ],
+    "data_isic2018/train/images/486.png": [
+        "data_isic2018/train/masks/486.png"
+    ],
+    "data_isic2018/train/images/1310.png": [
+        "data_isic2018/train/masks/1310.png"
+    ],
+    "data_isic2018/train/images/744.png": [
+        "data_isic2018/train/masks/744.png"
+    ],
+    "data_isic2018/train/images/1854.png": [
+        "data_isic2018/train/masks/1854.png"
+    ],
+    "data_isic2018/train/images/1463.png": [
+        "data_isic2018/train/masks/1463.png"
+    ],
+    "data_isic2018/train/images/1276.png": [
+        "data_isic2018/train/masks/1276.png"
+    ],
+    "data_isic2018/train/images/555.png": [
+        "data_isic2018/train/masks/555.png"
+    ],
+    "data_isic2018/train/images/267.png": [
+        "data_isic2018/train/masks/267.png"
+    ],
+    "data_isic2018/train/images/142.png": [
+        "data_isic2018/train/masks/142.png"
+    ],
+    "data_isic2018/train/images/708.png": [
+        "data_isic2018/train/masks/708.png"
+    ],
+    "data_isic2018/train/images/628.png": [
+        "data_isic2018/train/masks/628.png"
+    ],
+    "data_isic2018/train/images/1385.png": [
+        "data_isic2018/train/masks/1385.png"
+    ],
+    "data_isic2018/train/images/813.png": [
+        "data_isic2018/train/masks/813.png"
+    ],
+    "data_isic2018/train/images/453.png": [
+        "data_isic2018/train/masks/453.png"
+    ],
+    "data_isic2018/train/images/524.png": [
+        "data_isic2018/train/masks/524.png"
+    ],
+    "data_isic2018/train/images/1304.png": [
+        "data_isic2018/train/masks/1304.png"
+    ],
+    "data_isic2018/train/images/526.png": [
+        "data_isic2018/train/masks/526.png"
+    ],
+    "data_isic2018/train/images/1694.png": [
+        "data_isic2018/train/masks/1694.png"
+    ],
+    "data_isic2018/train/images/138.png": [
+        "data_isic2018/train/masks/138.png"
+    ],
+    "data_isic2018/train/images/1050.png": [
+        "data_isic2018/train/masks/1050.png"
+    ],
+    "data_isic2018/train/images/171.png": [
+        "data_isic2018/train/masks/171.png"
+    ],
+    "data_isic2018/train/images/254.png": [
+        "data_isic2018/train/masks/254.png"
+    ],
+    "data_isic2018/train/images/1646.png": [
+        "data_isic2018/train/masks/1646.png"
+    ],
+    "data_isic2018/train/images/740.png": [
+        "data_isic2018/train/masks/740.png"
+    ],
+    "data_isic2018/train/images/88.png": [
+        "data_isic2018/train/masks/88.png"
+    ],
+    "data_isic2018/train/images/1078.png": [
+        "data_isic2018/train/masks/1078.png"
+    ],
+    "data_isic2018/train/images/918.png": [
+        "data_isic2018/train/masks/918.png"
+    ],
+    "data_isic2018/train/images/1377.png": [
+        "data_isic2018/train/masks/1377.png"
+    ],
+    "data_isic2018/train/images/1053.png": [
+        "data_isic2018/train/masks/1053.png"
+    ],
+    "data_isic2018/train/images/1659.png": [
+        "data_isic2018/train/masks/1659.png"
+    ],
+    "data_isic2018/train/images/152.png": [
+        "data_isic2018/train/masks/152.png"
+    ],
+    "data_isic2018/train/images/608.png": [
+        "data_isic2018/train/masks/608.png"
+    ],
+    "data_isic2018/train/images/812.png": [
+        "data_isic2018/train/masks/812.png"
+    ],
+    "data_isic2018/train/images/1203.png": [
+        "data_isic2018/train/masks/1203.png"
+    ],
+    "data_isic2018/train/images/323.png": [
+        "data_isic2018/train/masks/323.png"
+    ],
+    "data_isic2018/train/images/1559.png": [
+        "data_isic2018/train/masks/1559.png"
+    ],
+    "data_isic2018/train/images/1626.png": [
+        "data_isic2018/train/masks/1626.png"
+    ],
+    "data_isic2018/train/images/870.png": [
+        "data_isic2018/train/masks/870.png"
+    ],
+    "data_isic2018/train/images/811.png": [
+        "data_isic2018/train/masks/811.png"
+    ],
+    "data_isic2018/train/images/164.png": [
+        "data_isic2018/train/masks/164.png"
+    ],
+    "data_isic2018/train/images/1126.png": [
+        "data_isic2018/train/masks/1126.png"
+    ],
+    "data_isic2018/train/images/13.png": [
+        "data_isic2018/train/masks/13.png"
+    ],
+    "data_isic2018/train/images/1858.png": [
+        "data_isic2018/train/masks/1858.png"
+    ],
+    "data_isic2018/train/images/976.png": [
+        "data_isic2018/train/masks/976.png"
+    ],
+    "data_isic2018/train/images/1805.png": [
+        "data_isic2018/train/masks/1805.png"
+    ],
+    "data_isic2018/train/images/975.png": [
+        "data_isic2018/train/masks/975.png"
+    ],
+    "data_isic2018/train/images/275.png": [
+        "data_isic2018/train/masks/275.png"
+    ],
+    "data_isic2018/train/images/1446.png": [
+        "data_isic2018/train/masks/1446.png"
+    ],
+    "data_isic2018/train/images/520.png": [
+        "data_isic2018/train/masks/520.png"
+    ],
+    "data_isic2018/train/images/1598.png": [
+        "data_isic2018/train/masks/1598.png"
+    ],
+    "data_isic2018/train/images/883.png": [
+        "data_isic2018/train/masks/883.png"
+    ],
+    "data_isic2018/train/images/500.png": [
+        "data_isic2018/train/masks/500.png"
+    ],
+    "data_isic2018/train/images/298.png": [
+        "data_isic2018/train/masks/298.png"
+    ],
+    "data_isic2018/train/images/52.png": [
+        "data_isic2018/train/masks/52.png"
+    ],
+    "data_isic2018/train/images/330.png": [
+        "data_isic2018/train/masks/330.png"
+    ],
+    "data_isic2018/train/images/1526.png": [
+        "data_isic2018/train/masks/1526.png"
+    ],
+    "data_isic2018/train/images/754.png": [
+        "data_isic2018/train/masks/754.png"
+    ],
+    "data_isic2018/train/images/1170.png": [
+        "data_isic2018/train/masks/1170.png"
+    ],
+    "data_isic2018/train/images/1482.png": [
+        "data_isic2018/train/masks/1482.png"
+    ],
+    "data_isic2018/train/images/1102.png": [
+        "data_isic2018/train/masks/1102.png"
+    ],
+    "data_isic2018/train/images/751.png": [
+        "data_isic2018/train/masks/751.png"
+    ],
+    "data_isic2018/train/images/629.png": [
+        "data_isic2018/train/masks/629.png"
+    ],
+    "data_isic2018/train/images/1509.png": [
+        "data_isic2018/train/masks/1509.png"
+    ],
+    "data_isic2018/train/images/322.png": [
+        "data_isic2018/train/masks/322.png"
+    ],
+    "data_isic2018/train/images/613.png": [
+        "data_isic2018/train/masks/613.png"
+    ],
+    "data_isic2018/train/images/393.png": [
+        "data_isic2018/train/masks/393.png"
+    ],
+    "data_isic2018/train/images/1015.png": [
+        "data_isic2018/train/masks/1015.png"
+    ],
+    "data_isic2018/train/images/15.png": [
+        "data_isic2018/train/masks/15.png"
+    ],
+    "data_isic2018/train/images/1703.png": [
+        "data_isic2018/train/masks/1703.png"
+    ],
+    "data_isic2018/train/images/1853.png": [
+        "data_isic2018/train/masks/1853.png"
+    ],
+    "data_isic2018/train/images/1546.png": [
+        "data_isic2018/train/masks/1546.png"
+    ],
+    "data_isic2018/train/images/1275.png": [
+        "data_isic2018/train/masks/1275.png"
+    ],
+    "data_isic2018/train/images/418.png": [
+        "data_isic2018/train/masks/418.png"
+    ],
+    "data_isic2018/train/images/1529.png": [
+        "data_isic2018/train/masks/1529.png"
+    ],
+    "data_isic2018/train/images/146.png": [
+        "data_isic2018/train/masks/146.png"
+    ],
+    "data_isic2018/train/images/1359.png": [
+        "data_isic2018/train/masks/1359.png"
+    ],
+    "data_isic2018/train/images/1165.png": [
+        "data_isic2018/train/masks/1165.png"
+    ],
+    "data_isic2018/train/images/1076.png": [
+        "data_isic2018/train/masks/1076.png"
+    ],
+    "data_isic2018/train/images/1220.png": [
+        "data_isic2018/train/masks/1220.png"
+    ],
+    "data_isic2018/train/images/1768.png": [
+        "data_isic2018/train/masks/1768.png"
+    ],
+    "data_isic2018/train/images/1448.png": [
+        "data_isic2018/train/masks/1448.png"
+    ],
+    "data_isic2018/train/images/952.png": [
+        "data_isic2018/train/masks/952.png"
+    ],
+    "data_isic2018/train/images/1362.png": [
+        "data_isic2018/train/masks/1362.png"
+    ],
+    "data_isic2018/train/images/340.png": [
+        "data_isic2018/train/masks/340.png"
+    ],
+    "data_isic2018/train/images/512.png": [
+        "data_isic2018/train/masks/512.png"
+    ],
+    "data_isic2018/train/images/1453.png": [
+        "data_isic2018/train/masks/1453.png"
+    ],
+    "data_isic2018/train/images/620.png": [
+        "data_isic2018/train/masks/620.png"
+    ],
+    "data_isic2018/train/images/1824.png": [
+        "data_isic2018/train/masks/1824.png"
+    ],
+    "data_isic2018/train/images/1665.png": [
+        "data_isic2018/train/masks/1665.png"
+    ],
+    "data_isic2018/train/images/1483.png": [
+        "data_isic2018/train/masks/1483.png"
+    ],
+    "data_isic2018/train/images/1236.png": [
+        "data_isic2018/train/masks/1236.png"
+    ],
+    "data_isic2018/train/images/47.png": [
+        "data_isic2018/train/masks/47.png"
+    ],
+    "data_isic2018/train/images/114.png": [
+        "data_isic2018/train/masks/114.png"
+    ],
+    "data_isic2018/train/images/601.png": [
+        "data_isic2018/train/masks/601.png"
+    ],
+    "data_isic2018/train/images/786.png": [
+        "data_isic2018/train/masks/786.png"
+    ],
+    "data_isic2018/train/images/31.png": [
+        "data_isic2018/train/masks/31.png"
+    ],
+    "data_isic2018/train/images/379.png": [
+        "data_isic2018/train/masks/379.png"
+    ],
+    "data_isic2018/train/images/1847.png": [
+        "data_isic2018/train/masks/1847.png"
+    ],
+    "data_isic2018/train/images/489.png": [
+        "data_isic2018/train/masks/489.png"
+    ],
+    "data_isic2018/train/images/506.png": [
+        "data_isic2018/train/masks/506.png"
+    ],
+    "data_isic2018/train/images/898.png": [
+        "data_isic2018/train/masks/898.png"
+    ],
+    "data_isic2018/train/images/113.png": [
+        "data_isic2018/train/masks/113.png"
+    ],
+    "data_isic2018/train/images/1670.png": [
+        "data_isic2018/train/masks/1670.png"
+    ],
+    "data_isic2018/train/images/551.png": [
+        "data_isic2018/train/masks/551.png"
+    ],
+    "data_isic2018/train/images/197.png": [
+        "data_isic2018/train/masks/197.png"
+    ],
+    "data_isic2018/train/images/1627.png": [
+        "data_isic2018/train/masks/1627.png"
+    ],
+    "data_isic2018/train/images/969.png": [
+        "data_isic2018/train/masks/969.png"
+    ],
+    "data_isic2018/train/images/467.png": [
+        "data_isic2018/train/masks/467.png"
+    ],
+    "data_isic2018/train/images/235.png": [
+        "data_isic2018/train/masks/235.png"
+    ],
+    "data_isic2018/train/images/1044.png": [
+        "data_isic2018/train/masks/1044.png"
+    ],
+    "data_isic2018/train/images/1576.png": [
+        "data_isic2018/train/masks/1576.png"
+    ],
+    "data_isic2018/train/images/217.png": [
+        "data_isic2018/train/masks/217.png"
+    ],
+    "data_isic2018/train/images/85.png": [
+        "data_isic2018/train/masks/85.png"
+    ],
+    "data_isic2018/train/images/403.png": [
+        "data_isic2018/train/masks/403.png"
+    ],
+    "data_isic2018/train/images/515.png": [
+        "data_isic2018/train/masks/515.png"
+    ],
+    "data_isic2018/train/images/1479.png": [
+        "data_isic2018/train/masks/1479.png"
+    ],
+    "data_isic2018/train/images/1771.png": [
+        "data_isic2018/train/masks/1771.png"
+    ],
+    "data_isic2018/train/images/1745.png": [
+        "data_isic2018/train/masks/1745.png"
+    ],
+    "data_isic2018/train/images/410.png": [
+        "data_isic2018/train/masks/410.png"
+    ],
+    "data_isic2018/train/images/1031.png": [
+        "data_isic2018/train/masks/1031.png"
+    ],
+    "data_isic2018/train/images/609.png": [
+        "data_isic2018/train/masks/609.png"
+    ],
+    "data_isic2018/train/images/1430.png": [
+        "data_isic2018/train/masks/1430.png"
+    ],
+    "data_isic2018/train/images/1143.png": [
+        "data_isic2018/train/masks/1143.png"
+    ],
+    "data_isic2018/train/images/127.png": [
+        "data_isic2018/train/masks/127.png"
+    ],
+    "data_isic2018/train/images/310.png": [
+        "data_isic2018/train/masks/310.png"
+    ],
+    "data_isic2018/train/images/449.png": [
+        "data_isic2018/train/masks/449.png"
+    ],
+    "data_isic2018/train/images/502.png": [
+        "data_isic2018/train/masks/502.png"
+    ],
+    "data_isic2018/train/images/1380.png": [
+        "data_isic2018/train/masks/1380.png"
+    ],
+    "data_isic2018/train/images/984.png": [
+        "data_isic2018/train/masks/984.png"
+    ],
+    "data_isic2018/train/images/638.png": [
+        "data_isic2018/train/masks/638.png"
+    ],
+    "data_isic2018/train/images/1582.png": [
+        "data_isic2018/train/masks/1582.png"
+    ],
+    "data_isic2018/train/images/648.png": [
+        "data_isic2018/train/masks/648.png"
+    ],
+    "data_isic2018/train/images/886.png": [
+        "data_isic2018/train/masks/886.png"
+    ],
+    "data_isic2018/train/images/800.png": [
+        "data_isic2018/train/masks/800.png"
+    ],
+    "data_isic2018/train/images/820.png": [
+        "data_isic2018/train/masks/820.png"
+    ],
+    "data_isic2018/train/images/1179.png": [
+        "data_isic2018/train/masks/1179.png"
+    ],
+    "data_isic2018/train/images/1474.png": [
+        "data_isic2018/train/masks/1474.png"
+    ],
+    "data_isic2018/train/images/1229.png": [
+        "data_isic2018/train/masks/1229.png"
+    ],
+    "data_isic2018/train/images/645.png": [
+        "data_isic2018/train/masks/645.png"
+    ],
+    "data_isic2018/train/images/1512.png": [
+        "data_isic2018/train/masks/1512.png"
+    ],
+    "data_isic2018/train/images/894.png": [
+        "data_isic2018/train/masks/894.png"
+    ],
+    "data_isic2018/train/images/917.png": [
+        "data_isic2018/train/masks/917.png"
+    ],
+    "data_isic2018/train/images/1166.png": [
+        "data_isic2018/train/masks/1166.png"
+    ],
+    "data_isic2018/train/images/1421.png": [
+        "data_isic2018/train/masks/1421.png"
+    ],
+    "data_isic2018/train/images/1612.png": [
+        "data_isic2018/train/masks/1612.png"
+    ],
+    "data_isic2018/train/images/899.png": [
+        "data_isic2018/train/masks/899.png"
+    ],
+    "data_isic2018/train/images/1218.png": [
+        "data_isic2018/train/masks/1218.png"
+    ],
+    "data_isic2018/train/images/42.png": [
+        "data_isic2018/train/masks/42.png"
+    ],
+    "data_isic2018/train/images/686.png": [
+        "data_isic2018/train/masks/686.png"
+    ],
+    "data_isic2018/train/images/1616.png": [
+        "data_isic2018/train/masks/1616.png"
+    ],
+    "data_isic2018/train/images/1732.png": [
+        "data_isic2018/train/masks/1732.png"
+    ],
+    "data_isic2018/train/images/136.png": [
+        "data_isic2018/train/masks/136.png"
+    ],
+    "data_isic2018/train/images/1194.png": [
+        "data_isic2018/train/masks/1194.png"
+    ],
+    "data_isic2018/train/images/552.png": [
+        "data_isic2018/train/masks/552.png"
+    ],
+    "data_isic2018/train/images/1704.png": [
+        "data_isic2018/train/masks/1704.png"
+    ],
+    "data_isic2018/train/images/1247.png": [
+        "data_isic2018/train/masks/1247.png"
+    ],
+    "data_isic2018/train/images/781.png": [
+        "data_isic2018/train/masks/781.png"
+    ],
+    "data_isic2018/train/images/1159.png": [
+        "data_isic2018/train/masks/1159.png"
+    ],
+    "data_isic2018/train/images/1254.png": [
+        "data_isic2018/train/masks/1254.png"
+    ],
+    "data_isic2018/train/images/447.png": [
+        "data_isic2018/train/masks/447.png"
+    ],
+    "data_isic2018/train/images/1750.png": [
+        "data_isic2018/train/masks/1750.png"
+    ],
+    "data_isic2018/train/images/358.png": [
+        "data_isic2018/train/masks/358.png"
+    ],
+    "data_isic2018/train/images/535.png": [
+        "data_isic2018/train/masks/535.png"
+    ],
+    "data_isic2018/train/images/725.png": [
+        "data_isic2018/train/masks/725.png"
+    ],
+    "data_isic2018/train/images/1737.png": [
+        "data_isic2018/train/masks/1737.png"
+    ],
+    "data_isic2018/train/images/1571.png": [
+        "data_isic2018/train/masks/1571.png"
+    ],
+    "data_isic2018/train/images/1870.png": [
+        "data_isic2018/train/masks/1870.png"
+    ],
+    "data_isic2018/train/images/531.png": [
+        "data_isic2018/train/masks/531.png"
+    ],
+    "data_isic2018/train/images/172.png": [
+        "data_isic2018/train/masks/172.png"
+    ],
+    "data_isic2018/train/images/831.png": [
+        "data_isic2018/train/masks/831.png"
+    ],
+    "data_isic2018/train/images/699.png": [
+        "data_isic2018/train/masks/699.png"
+    ],
+    "data_isic2018/train/images/1303.png": [
+        "data_isic2018/train/masks/1303.png"
+    ],
+    "data_isic2018/train/images/1028.png": [
+        "data_isic2018/train/masks/1028.png"
+    ],
+    "data_isic2018/train/images/599.png": [
+        "data_isic2018/train/masks/599.png"
+    ],
+    "data_isic2018/train/images/1064.png": [
+        "data_isic2018/train/masks/1064.png"
+    ],
+    "data_isic2018/train/images/1138.png": [
+        "data_isic2018/train/masks/1138.png"
+    ],
+    "data_isic2018/train/images/864.png": [
+        "data_isic2018/train/masks/864.png"
+    ],
+    "data_isic2018/train/images/223.png": [
+        "data_isic2018/train/masks/223.png"
+    ],
+    "data_isic2018/train/images/937.png": [
+        "data_isic2018/train/masks/937.png"
+    ],
+    "data_isic2018/train/images/1687.png": [
+        "data_isic2018/train/masks/1687.png"
+    ],
+    "data_isic2018/train/images/817.png": [
+        "data_isic2018/train/masks/817.png"
+    ],
+    "data_isic2018/train/images/724.png": [
+        "data_isic2018/train/masks/724.png"
+    ],
+    "data_isic2018/train/images/1353.png": [
+        "data_isic2018/train/masks/1353.png"
+    ],
+    "data_isic2018/train/images/749.png": [
+        "data_isic2018/train/masks/749.png"
+    ],
+    "data_isic2018/train/images/374.png": [
+        "data_isic2018/train/masks/374.png"
+    ],
+    "data_isic2018/train/images/534.png": [
+        "data_isic2018/train/masks/534.png"
+    ],
+    "data_isic2018/train/images/1003.png": [
+        "data_isic2018/train/masks/1003.png"
+    ],
+    "data_isic2018/train/images/44.png": [
+        "data_isic2018/train/masks/44.png"
+    ],
+    "data_isic2018/train/images/1262.png": [
+        "data_isic2018/train/masks/1262.png"
+    ],
+    "data_isic2018/train/images/1428.png": [
+        "data_isic2018/train/masks/1428.png"
+    ],
+    "data_isic2018/train/images/189.png": [
+        "data_isic2018/train/masks/189.png"
+    ],
+    "data_isic2018/train/images/353.png": [
+        "data_isic2018/train/masks/353.png"
+    ],
+    "data_isic2018/train/images/97.png": [
+        "data_isic2018/train/masks/97.png"
+    ],
+    "data_isic2018/train/images/213.png": [
+        "data_isic2018/train/masks/213.png"
+    ],
+    "data_isic2018/train/images/1609.png": [
+        "data_isic2018/train/masks/1609.png"
+    ],
+    "data_isic2018/train/images/1146.png": [
+        "data_isic2018/train/masks/1146.png"
+    ],
+    "data_isic2018/train/images/196.png": [
+        "data_isic2018/train/masks/196.png"
+    ],
+    "data_isic2018/train/images/106.png": [
+        "data_isic2018/train/masks/106.png"
+    ],
+    "data_isic2018/train/images/446.png": [
+        "data_isic2018/train/masks/446.png"
+    ],
+    "data_isic2018/train/images/1176.png": [
+        "data_isic2018/train/masks/1176.png"
+    ],
+    "data_isic2018/train/images/664.png": [
+        "data_isic2018/train/masks/664.png"
+    ],
+    "data_isic2018/train/images/1476.png": [
+        "data_isic2018/train/masks/1476.png"
+    ],
+    "data_isic2018/train/images/1396.png": [
+        "data_isic2018/train/masks/1396.png"
+    ],
+    "data_isic2018/train/images/691.png": [
+        "data_isic2018/train/masks/691.png"
+    ],
+    "data_isic2018/train/images/1181.png": [
+        "data_isic2018/train/masks/1181.png"
+    ],
+    "data_isic2018/train/images/998.png": [
+        "data_isic2018/train/masks/998.png"
+    ],
+    "data_isic2018/train/images/862.png": [
+        "data_isic2018/train/masks/862.png"
+    ],
+    "data_isic2018/train/images/1226.png": [
+        "data_isic2018/train/masks/1226.png"
+    ],
+    "data_isic2018/train/images/829.png": [
+        "data_isic2018/train/masks/829.png"
+    ],
+    "data_isic2018/train/images/1136.png": [
+        "data_isic2018/train/masks/1136.png"
+    ],
+    "data_isic2018/train/images/1361.png": [
+        "data_isic2018/train/masks/1361.png"
+    ],
+    "data_isic2018/train/images/1030.png": [
+        "data_isic2018/train/masks/1030.png"
+    ],
+    "data_isic2018/train/images/1718.png": [
+        "data_isic2018/train/masks/1718.png"
+    ],
+    "data_isic2018/train/images/1698.png": [
+        "data_isic2018/train/masks/1698.png"
+    ],
+    "data_isic2018/train/images/1065.png": [
+        "data_isic2018/train/masks/1065.png"
+    ],
+    "data_isic2018/train/images/350.png": [
+        "data_isic2018/train/masks/350.png"
+    ],
+    "data_isic2018/train/images/1599.png": [
+        "data_isic2018/train/masks/1599.png"
+    ],
+    "data_isic2018/train/images/250.png": [
+        "data_isic2018/train/masks/250.png"
+    ],
+    "data_isic2018/train/images/1701.png": [
+        "data_isic2018/train/masks/1701.png"
+    ],
+    "data_isic2018/train/images/1825.png": [
+        "data_isic2018/train/masks/1825.png"
+    ],
+    "data_isic2018/train/images/947.png": [
+        "data_isic2018/train/masks/947.png"
+    ],
+    "data_isic2018/train/images/579.png": [
+        "data_isic2018/train/masks/579.png"
+    ],
+    "data_isic2018/train/images/1438.png": [
+        "data_isic2018/train/masks/1438.png"
+    ],
+    "data_isic2018/train/images/1399.png": [
+        "data_isic2018/train/masks/1399.png"
+    ],
+    "data_isic2018/train/images/230.png": [
+        "data_isic2018/train/masks/230.png"
+    ],
+    "data_isic2018/train/images/459.png": [
+        "data_isic2018/train/masks/459.png"
+    ],
+    "data_isic2018/train/images/1633.png": [
+        "data_isic2018/train/masks/1633.png"
+    ],
+    "data_isic2018/train/images/709.png": [
+        "data_isic2018/train/masks/709.png"
+    ],
+    "data_isic2018/train/images/59.png": [
+        "data_isic2018/train/masks/59.png"
+    ],
+    "data_isic2018/train/images/936.png": [
+        "data_isic2018/train/masks/936.png"
+    ],
+    "data_isic2018/train/images/1230.png": [
+        "data_isic2018/train/masks/1230.png"
+    ],
+    "data_isic2018/train/images/73.png": [
+        "data_isic2018/train/masks/73.png"
+    ],
+    "data_isic2018/train/images/1550.png": [
+        "data_isic2018/train/masks/1550.png"
+    ],
+    "data_isic2018/train/images/105.png": [
+        "data_isic2018/train/masks/105.png"
+    ],
+    "data_isic2018/train/images/290.png": [
+        "data_isic2018/train/masks/290.png"
+    ],
+    "data_isic2018/train/images/885.png": [
+        "data_isic2018/train/masks/885.png"
+    ],
+    "data_isic2018/train/images/887.png": [
+        "data_isic2018/train/masks/887.png"
+    ],
+    "data_isic2018/train/images/922.png": [
+        "data_isic2018/train/masks/922.png"
+    ],
+    "data_isic2018/train/images/351.png": [
+        "data_isic2018/train/masks/351.png"
+    ],
+    "data_isic2018/train/images/159.png": [
+        "data_isic2018/train/masks/159.png"
+    ],
+    "data_isic2018/train/images/1014.png": [
+        "data_isic2018/train/masks/1014.png"
+    ],
+    "data_isic2018/train/images/188.png": [
+        "data_isic2018/train/masks/188.png"
+    ],
+    "data_isic2018/train/images/382.png": [
+        "data_isic2018/train/masks/382.png"
+    ],
+    "data_isic2018/train/images/1545.png": [
+        "data_isic2018/train/masks/1545.png"
+    ],
+    "data_isic2018/train/images/1130.png": [
+        "data_isic2018/train/masks/1130.png"
+    ],
+    "data_isic2018/train/images/949.png": [
+        "data_isic2018/train/masks/949.png"
+    ],
+    "data_isic2018/train/images/1607.png": [
+        "data_isic2018/train/masks/1607.png"
+    ],
+    "data_isic2018/train/images/712.png": [
+        "data_isic2018/train/masks/712.png"
+    ],
+    "data_isic2018/train/images/1677.png": [
+        "data_isic2018/train/masks/1677.png"
+    ],
+    "data_isic2018/train/images/23.png": [
+        "data_isic2018/train/masks/23.png"
+    ],
+    "data_isic2018/train/images/343.png": [
+        "data_isic2018/train/masks/343.png"
+    ],
+    "data_isic2018/train/images/695.png": [
+        "data_isic2018/train/masks/695.png"
+    ],
+    "data_isic2018/train/images/982.png": [
+        "data_isic2018/train/masks/982.png"
+    ],
+    "data_isic2018/train/images/673.png": [
+        "data_isic2018/train/masks/673.png"
+    ],
+    "data_isic2018/train/images/1119.png": [
+        "data_isic2018/train/masks/1119.png"
+    ],
+    "data_isic2018/train/images/560.png": [
+        "data_isic2018/train/masks/560.png"
+    ],
+    "data_isic2018/train/images/1135.png": [
+        "data_isic2018/train/masks/1135.png"
+    ],
+    "data_isic2018/train/images/1596.png": [
+        "data_isic2018/train/masks/1596.png"
+    ],
+    "data_isic2018/train/images/1525.png": [
+        "data_isic2018/train/masks/1525.png"
+    ],
+    "data_isic2018/train/images/988.png": [
+        "data_isic2018/train/masks/988.png"
+    ],
+    "data_isic2018/train/images/596.png": [
+        "data_isic2018/train/masks/596.png"
+    ],
+    "data_isic2018/train/images/1113.png": [
+        "data_isic2018/train/masks/1113.png"
+    ],
+    "data_isic2018/train/images/670.png": [
+        "data_isic2018/train/masks/670.png"
+    ],
+    "data_isic2018/train/images/819.png": [
+        "data_isic2018/train/masks/819.png"
+    ],
+    "data_isic2018/train/images/1018.png": [
+        "data_isic2018/train/masks/1018.png"
+    ],
+    "data_isic2018/train/images/1436.png": [
+        "data_isic2018/train/masks/1436.png"
+    ],
+    "data_isic2018/train/images/713.png": [
+        "data_isic2018/train/masks/713.png"
+    ],
+    "data_isic2018/train/images/79.png": [
+        "data_isic2018/train/masks/79.png"
+    ],
+    "data_isic2018/train/images/205.png": [
+        "data_isic2018/train/masks/205.png"
+    ],
+    "data_isic2018/train/images/1648.png": [
+        "data_isic2018/train/masks/1648.png"
+    ],
+    "data_isic2018/train/images/304.png": [
+        "data_isic2018/train/masks/304.png"
+    ],
+    "data_isic2018/train/images/1123.png": [
+        "data_isic2018/train/masks/1123.png"
+    ],
+    "data_isic2018/train/images/1775.png": [
+        "data_isic2018/train/masks/1775.png"
+    ],
+    "data_isic2018/train/images/1879.png": [
+        "data_isic2018/train/masks/1879.png"
+    ],
+    "data_isic2018/train/images/1189.png": [
+        "data_isic2018/train/masks/1189.png"
+    ],
+    "data_isic2018/train/images/1061.png": [
+        "data_isic2018/train/masks/1061.png"
+    ],
+    "data_isic2018/train/images/1610.png": [
+        "data_isic2018/train/masks/1610.png"
+    ],
+    "data_isic2018/train/images/1097.png": [
+        "data_isic2018/train/masks/1097.png"
+    ],
+    "data_isic2018/train/images/674.png": [
+        "data_isic2018/train/masks/674.png"
+    ],
+    "data_isic2018/train/images/1158.png": [
+        "data_isic2018/train/masks/1158.png"
+    ],
+    "data_isic2018/train/images/243.png": [
+        "data_isic2018/train/masks/243.png"
+    ],
+    "data_isic2018/train/images/1205.png": [
+        "data_isic2018/train/masks/1205.png"
+    ],
+    "data_isic2018/train/images/55.png": [
+        "data_isic2018/train/masks/55.png"
+    ],
+    "data_isic2018/train/images/1706.png": [
+        "data_isic2018/train/masks/1706.png"
+    ],
+    "data_isic2018/train/images/1174.png": [
+        "data_isic2018/train/masks/1174.png"
+    ],
+    "data_isic2018/train/images/1325.png": [
+        "data_isic2018/train/masks/1325.png"
+    ],
+    "data_isic2018/train/images/1402.png": [
+        "data_isic2018/train/masks/1402.png"
+    ],
+    "data_isic2018/train/images/457.png": [
+        "data_isic2018/train/masks/457.png"
+    ],
+    "data_isic2018/train/images/523.png": [
+        "data_isic2018/train/masks/523.png"
+    ],
+    "data_isic2018/train/images/387.png": [
+        "data_isic2018/train/masks/387.png"
+    ],
+    "data_isic2018/train/images/879.png": [
+        "data_isic2018/train/masks/879.png"
+    ],
+    "data_isic2018/train/images/299.png": [
+        "data_isic2018/train/masks/299.png"
+    ],
+    "data_isic2018/train/images/153.png": [
+        "data_isic2018/train/masks/153.png"
+    ],
+    "data_isic2018/train/images/1539.png": [
+        "data_isic2018/train/masks/1539.png"
+    ],
+    "data_isic2018/train/images/1336.png": [
+        "data_isic2018/train/masks/1336.png"
+    ],
+    "data_isic2018/train/images/1710.png": [
+        "data_isic2018/train/masks/1710.png"
+    ],
+    "data_isic2018/train/images/1090.png": [
+        "data_isic2018/train/masks/1090.png"
+    ],
+    "data_isic2018/train/images/1263.png": [
+        "data_isic2018/train/masks/1263.png"
+    ],
+    "data_isic2018/train/images/661.png": [
+        "data_isic2018/train/masks/661.png"
+    ],
+    "data_isic2018/train/images/758.png": [
+        "data_isic2018/train/masks/758.png"
+    ],
+    "data_isic2018/train/images/1117.png": [
+        "data_isic2018/train/masks/1117.png"
+    ],
+    "data_isic2018/train/images/1100.png": [
+        "data_isic2018/train/masks/1100.png"
+    ],
+    "data_isic2018/train/images/282.png": [
+        "data_isic2018/train/masks/282.png"
+    ],
+    "data_isic2018/train/images/1692.png": [
+        "data_isic2018/train/masks/1692.png"
+    ],
+    "data_isic2018/train/images/1528.png": [
+        "data_isic2018/train/masks/1528.png"
+    ],
+    "data_isic2018/train/images/901.png": [
+        "data_isic2018/train/masks/901.png"
+    ],
+    "data_isic2018/train/images/195.png": [
+        "data_isic2018/train/masks/195.png"
+    ],
+    "data_isic2018/train/images/238.png": [
+        "data_isic2018/train/masks/238.png"
+    ],
+    "data_isic2018/train/images/198.png": [
+        "data_isic2018/train/masks/198.png"
+    ],
+    "data_isic2018/train/images/50.png": [
+        "data_isic2018/train/masks/50.png"
+    ],
+    "data_isic2018/train/images/1266.png": [
+        "data_isic2018/train/masks/1266.png"
+    ],
+    "data_isic2018/train/images/742.png": [
+        "data_isic2018/train/masks/742.png"
+    ],
+    "data_isic2018/train/images/1334.png": [
+        "data_isic2018/train/masks/1334.png"
+    ],
+    "data_isic2018/train/images/1679.png": [
+        "data_isic2018/train/masks/1679.png"
+    ],
+    "data_isic2018/train/images/938.png": [
+        "data_isic2018/train/masks/938.png"
+    ],
+    "data_isic2018/train/images/210.png": [
+        "data_isic2018/train/masks/210.png"
+    ],
+    "data_isic2018/train/images/1021.png": [
+        "data_isic2018/train/masks/1021.png"
+    ],
+    "data_isic2018/train/images/8.png": [
+        "data_isic2018/train/masks/8.png"
+    ],
+    "data_isic2018/train/images/1260.png": [
+        "data_isic2018/train/masks/1260.png"
+    ],
+    "data_isic2018/train/images/1098.png": [
+        "data_isic2018/train/masks/1098.png"
+    ],
+    "data_isic2018/train/images/701.png": [
+        "data_isic2018/train/masks/701.png"
+    ],
+    "data_isic2018/train/images/161.png": [
+        "data_isic2018/train/masks/161.png"
+    ],
+    "data_isic2018/train/images/1790.png": [
+        "data_isic2018/train/masks/1790.png"
+    ],
+    "data_isic2018/train/images/91.png": [
+        "data_isic2018/train/masks/91.png"
+    ],
+    "data_isic2018/train/images/1244.png": [
+        "data_isic2018/train/masks/1244.png"
+    ],
+    "data_isic2018/train/images/787.png": [
+        "data_isic2018/train/masks/787.png"
+    ],
+    "data_isic2018/train/images/214.png": [
+        "data_isic2018/train/masks/214.png"
+    ],
+    "data_isic2018/train/images/562.png": [
+        "data_isic2018/train/masks/562.png"
+    ],
+    "data_isic2018/train/images/209.png": [
+        "data_isic2018/train/masks/209.png"
+    ],
+    "data_isic2018/train/images/1754.png": [
+        "data_isic2018/train/masks/1754.png"
+    ],
+    "data_isic2018/train/images/1046.png": [
+        "data_isic2018/train/masks/1046.png"
+    ],
+    "data_isic2018/train/images/882.png": [
+        "data_isic2018/train/masks/882.png"
+    ],
+    "data_isic2018/train/images/1468.png": [
+        "data_isic2018/train/masks/1468.png"
+    ],
+    "data_isic2018/train/images/437.png": [
+        "data_isic2018/train/masks/437.png"
+    ],
+    "data_isic2018/train/images/585.png": [
+        "data_isic2018/train/masks/585.png"
+    ],
+    "data_isic2018/train/images/696.png": [
+        "data_isic2018/train/masks/696.png"
+    ],
+    "data_isic2018/train/images/493.png": [
+        "data_isic2018/train/masks/493.png"
+    ],
+    "data_isic2018/train/images/782.png": [
+        "data_isic2018/train/masks/782.png"
+    ],
+    "data_isic2018/train/images/1167.png": [
+        "data_isic2018/train/masks/1167.png"
+    ],
+    "data_isic2018/train/images/513.png": [
+        "data_isic2018/train/masks/513.png"
+    ],
+    "data_isic2018/train/images/1497.png": [
+        "data_isic2018/train/masks/1497.png"
+    ],
+    "data_isic2018/train/images/957.png": [
+        "data_isic2018/train/masks/957.png"
+    ],
+    "data_isic2018/train/images/1850.png": [
+        "data_isic2018/train/masks/1850.png"
+    ],
+    "data_isic2018/train/images/1238.png": [
+        "data_isic2018/train/masks/1238.png"
+    ],
+    "data_isic2018/train/images/315.png": [
+        "data_isic2018/train/masks/315.png"
+    ],
+    "data_isic2018/train/images/790.png": [
+        "data_isic2018/train/masks/790.png"
+    ],
+    "data_isic2018/train/images/286.png": [
+        "data_isic2018/train/masks/286.png"
+    ],
+    "data_isic2018/train/images/594.png": [
+        "data_isic2018/train/masks/594.png"
+    ],
+    "data_isic2018/train/images/1083.png": [
+        "data_isic2018/train/masks/1083.png"
+    ],
+    "data_isic2018/train/images/274.png": [
+        "data_isic2018/train/masks/274.png"
+    ],
+    "data_isic2018/train/images/1087.png": [
+        "data_isic2018/train/masks/1087.png"
+    ],
+    "data_isic2018/train/images/1327.png": [
+        "data_isic2018/train/masks/1327.png"
+    ],
+    "data_isic2018/train/images/895.png": [
+        "data_isic2018/train/masks/895.png"
+    ],
+    "data_isic2018/train/images/30.png": [
+        "data_isic2018/train/masks/30.png"
+    ],
+    "data_isic2018/train/images/1155.png": [
+        "data_isic2018/train/masks/1155.png"
+    ],
+    "data_isic2018/train/images/104.png": [
+        "data_isic2018/train/masks/104.png"
+    ],
+    "data_isic2018/train/images/929.png": [
+        "data_isic2018/train/masks/929.png"
+    ],
+    "data_isic2018/train/images/1387.png": [
+        "data_isic2018/train/masks/1387.png"
+    ],
+    "data_isic2018/train/images/698.png": [
+        "data_isic2018/train/masks/698.png"
+    ],
+    "data_isic2018/train/images/102.png": [
+        "data_isic2018/train/masks/102.png"
+    ],
+    "data_isic2018/train/images/807.png": [
+        "data_isic2018/train/masks/807.png"
+    ],
+    "data_isic2018/train/images/1036.png": [
+        "data_isic2018/train/masks/1036.png"
+    ],
+    "data_isic2018/train/images/815.png": [
+        "data_isic2018/train/masks/815.png"
+    ],
+    "data_isic2018/train/images/10.png": [
+        "data_isic2018/train/masks/10.png"
+    ],
+    "data_isic2018/train/images/260.png": [
+        "data_isic2018/train/masks/260.png"
+    ],
+    "data_isic2018/train/images/1108.png": [
+        "data_isic2018/train/masks/1108.png"
+    ],
+    "data_isic2018/train/images/878.png": [
+        "data_isic2018/train/masks/878.png"
+    ],
+    "data_isic2018/train/images/480.png": [
+        "data_isic2018/train/masks/480.png"
+    ],
+    "data_isic2018/train/images/473.png": [
+        "data_isic2018/train/masks/473.png"
+    ],
+    "data_isic2018/train/images/1561.png": [
+        "data_isic2018/train/masks/1561.png"
+    ],
+    "data_isic2018/train/images/367.png": [
+        "data_isic2018/train/masks/367.png"
+    ],
+    "data_isic2018/train/images/163.png": [
+        "data_isic2018/train/masks/163.png"
+    ],
+    "data_isic2018/train/images/115.png": [
+        "data_isic2018/train/masks/115.png"
+    ],
+    "data_isic2018/train/images/563.png": [
+        "data_isic2018/train/masks/563.png"
+    ],
+    "data_isic2018/train/images/934.png": [
+        "data_isic2018/train/masks/934.png"
+    ],
+    "data_isic2018/train/images/1277.png": [
+        "data_isic2018/train/masks/1277.png"
+    ],
+    "data_isic2018/train/images/1702.png": [
+        "data_isic2018/train/masks/1702.png"
+    ],
+    "data_isic2018/train/images/1278.png": [
+        "data_isic2018/train/masks/1278.png"
+    ],
+    "data_isic2018/train/images/1542.png": [
+        "data_isic2018/train/masks/1542.png"
+    ],
+    "data_isic2018/train/images/220.png": [
+        "data_isic2018/train/masks/220.png"
+    ],
+    "data_isic2018/train/images/860.png": [
+        "data_isic2018/train/masks/860.png"
+    ],
+    "data_isic2018/train/images/1280.png": [
+        "data_isic2018/train/masks/1280.png"
+    ],
+    "data_isic2018/train/images/90.png": [
+        "data_isic2018/train/masks/90.png"
+    ],
+    "data_isic2018/train/images/98.png": [
+        "data_isic2018/train/masks/98.png"
+    ],
+    "data_isic2018/train/images/125.png": [
+        "data_isic2018/train/masks/125.png"
+    ],
+    "data_isic2018/train/images/333.png": [
+        "data_isic2018/train/masks/333.png"
+    ],
+    "data_isic2018/train/images/1077.png": [
+        "data_isic2018/train/masks/1077.png"
+    ],
+    "data_isic2018/train/images/1691.png": [
+        "data_isic2018/train/masks/1691.png"
+    ],
+    "data_isic2018/train/images/1234.png": [
+        "data_isic2018/train/masks/1234.png"
+    ],
+    "data_isic2018/train/images/441.png": [
+        "data_isic2018/train/masks/441.png"
+    ],
+    "data_isic2018/train/images/1885.png": [
+        "data_isic2018/train/masks/1885.png"
+    ],
+    "data_isic2018/train/images/166.png": [
+        "data_isic2018/train/masks/166.png"
+    ],
+    "data_isic2018/train/images/1581.png": [
+        "data_isic2018/train/masks/1581.png"
+    ],
+    "data_isic2018/train/images/842.png": [
+        "data_isic2018/train/masks/842.png"
+    ],
+    "data_isic2018/train/images/830.png": [
+        "data_isic2018/train/masks/830.png"
+    ],
+    "data_isic2018/train/images/1496.png": [
+        "data_isic2018/train/masks/1496.png"
+    ],
+    "data_isic2018/train/images/591.png": [
+        "data_isic2018/train/masks/591.png"
+    ],
+    "data_isic2018/train/images/1637.png": [
+        "data_isic2018/train/masks/1637.png"
+    ],
+    "data_isic2018/train/images/1274.png": [
+        "data_isic2018/train/masks/1274.png"
+    ],
+    "data_isic2018/train/images/1204.png": [
+        "data_isic2018/train/masks/1204.png"
+    ],
+    "data_isic2018/train/images/1315.png": [
+        "data_isic2018/train/masks/1315.png"
+    ],
+    "data_isic2018/train/images/945.png": [
+        "data_isic2018/train/masks/945.png"
+    ],
+    "data_isic2018/train/images/1246.png": [
+        "data_isic2018/train/masks/1246.png"
+    ],
+    "data_isic2018/train/images/82.png": [
+        "data_isic2018/train/masks/82.png"
+    ],
+    "data_isic2018/train/images/176.png": [
+        "data_isic2018/train/masks/176.png"
+    ],
+    "data_isic2018/train/images/271.png": [
+        "data_isic2018/train/masks/271.png"
+    ],
+    "data_isic2018/train/images/237.png": [
+        "data_isic2018/train/masks/237.png"
+    ],
+    "data_isic2018/train/images/265.png": [
+        "data_isic2018/train/masks/265.png"
+    ],
+    "data_isic2018/train/images/462.png": [
+        "data_isic2018/train/masks/462.png"
+    ],
+    "data_isic2018/train/images/1697.png": [
+        "data_isic2018/train/masks/1697.png"
+    ],
+    "data_isic2018/train/images/931.png": [
+        "data_isic2018/train/masks/931.png"
+    ],
+    "data_isic2018/train/images/327.png": [
+        "data_isic2018/train/masks/327.png"
+    ],
+    "data_isic2018/train/images/611.png": [
+        "data_isic2018/train/masks/611.png"
+    ],
+    "data_isic2018/train/images/1547.png": [
+        "data_isic2018/train/masks/1547.png"
+    ],
+    "data_isic2018/train/images/553.png": [
+        "data_isic2018/train/masks/553.png"
+    ],
+    "data_isic2018/train/images/1370.png": [
+        "data_isic2018/train/masks/1370.png"
+    ],
+    "data_isic2018/train/images/1210.png": [
+        "data_isic2018/train/masks/1210.png"
+    ],
+    "data_isic2018/train/images/1375.png": [
+        "data_isic2018/train/masks/1375.png"
+    ],
+    "data_isic2018/train/images/1048.png": [
+        "data_isic2018/train/masks/1048.png"
+    ],
+    "data_isic2018/train/images/71.png": [
+        "data_isic2018/train/masks/71.png"
+    ],
+    "data_isic2018/train/images/731.png": [
+        "data_isic2018/train/masks/731.png"
+    ],
+    "data_isic2018/train/images/942.png": [
+        "data_isic2018/train/masks/942.png"
+    ],
+    "data_isic2018/train/images/1842.png": [
+        "data_isic2018/train/masks/1842.png"
+    ],
+    "data_isic2018/train/images/1391.png": [
+        "data_isic2018/train/masks/1391.png"
+    ],
+    "data_isic2018/train/images/970.png": [
+        "data_isic2018/train/masks/970.png"
+    ],
+    "data_isic2018/train/images/703.png": [
+        "data_isic2018/train/masks/703.png"
+    ],
+    "data_isic2018/train/images/110.png": [
+        "data_isic2018/train/masks/110.png"
+    ],
+    "data_isic2018/train/images/20.png": [
+        "data_isic2018/train/masks/20.png"
+    ],
+    "data_isic2018/train/images/556.png": [
+        "data_isic2018/train/masks/556.png"
+    ],
+    "data_isic2018/train/images/646.png": [
+        "data_isic2018/train/masks/646.png"
+    ],
+    "data_isic2018/train/images/779.png": [
+        "data_isic2018/train/masks/779.png"
+    ],
+    "data_isic2018/train/images/1417.png": [
+        "data_isic2018/train/masks/1417.png"
+    ],
+    "data_isic2018/train/images/764.png": [
+        "data_isic2018/train/masks/764.png"
+    ],
+    "data_isic2018/train/images/49.png": [
+        "data_isic2018/train/masks/49.png"
+    ],
+    "data_isic2018/train/images/1287.png": [
+        "data_isic2018/train/masks/1287.png"
+    ],
+    "data_isic2018/train/images/426.png": [
+        "data_isic2018/train/masks/426.png"
+    ],
+    "data_isic2018/train/images/461.png": [
+        "data_isic2018/train/masks/461.png"
+    ],
+    "data_isic2018/train/images/748.png": [
+        "data_isic2018/train/masks/748.png"
+    ],
+    "data_isic2018/train/images/29.png": [
+        "data_isic2018/train/masks/29.png"
+    ],
+    "data_isic2018/train/images/733.png": [
+        "data_isic2018/train/masks/733.png"
+    ],
+    "data_isic2018/train/images/204.png": [
+        "data_isic2018/train/masks/204.png"
+    ],
+    "data_isic2018/train/images/1593.png": [
+        "data_isic2018/train/masks/1593.png"
+    ],
+    "data_isic2018/train/images/1211.png": [
+        "data_isic2018/train/masks/1211.png"
+    ],
+    "data_isic2018/train/images/143.png": [
+        "data_isic2018/train/masks/143.png"
+    ],
+    "data_isic2018/train/images/1603.png": [
+        "data_isic2018/train/masks/1603.png"
+    ],
+    "data_isic2018/train/images/384.png": [
+        "data_isic2018/train/masks/384.png"
+    ],
+    "data_isic2018/train/images/277.png": [
+        "data_isic2018/train/masks/277.png"
+    ],
+    "data_isic2018/train/images/644.png": [
+        "data_isic2018/train/masks/644.png"
+    ],
+    "data_isic2018/train/images/700.png": [
+        "data_isic2018/train/masks/700.png"
+    ],
+    "data_isic2018/train/images/1714.png": [
+        "data_isic2018/train/masks/1714.png"
+    ],
+    "data_isic2018/train/images/1611.png": [
+        "data_isic2018/train/masks/1611.png"
+    ],
+    "data_isic2018/train/images/193.png": [
+        "data_isic2018/train/masks/193.png"
+    ],
+    "data_isic2018/train/images/288.png": [
+        "data_isic2018/train/masks/288.png"
+    ],
+    "data_isic2018/train/images/345.png": [
+        "data_isic2018/train/masks/345.png"
+    ],
+    "data_isic2018/train/images/641.png": [
+        "data_isic2018/train/masks/641.png"
+    ],
+    "data_isic2018/train/images/1800.png": [
+        "data_isic2018/train/masks/1800.png"
+    ],
+    "data_isic2018/train/images/598.png": [
+        "data_isic2018/train/masks/598.png"
+    ],
+    "data_isic2018/train/images/1389.png": [
+        "data_isic2018/train/masks/1389.png"
+    ],
+    "data_isic2018/train/images/1120.png": [
+        "data_isic2018/train/masks/1120.png"
+    ],
+    "data_isic2018/train/images/1756.png": [
+        "data_isic2018/train/masks/1756.png"
+    ],
+    "data_isic2018/train/images/1079.png": [
+        "data_isic2018/train/masks/1079.png"
+    ],
+    "data_isic2018/train/images/464.png": [
+        "data_isic2018/train/masks/464.png"
+    ],
+    "data_isic2018/train/images/1726.png": [
+        "data_isic2018/train/masks/1726.png"
+    ],
+    "data_isic2018/train/images/868.png": [
+        "data_isic2018/train/masks/868.png"
+    ],
+    "data_isic2018/train/images/246.png": [
+        "data_isic2018/train/masks/246.png"
+    ],
+    "data_isic2018/train/images/27.png": [
+        "data_isic2018/train/masks/27.png"
+    ],
+    "data_isic2018/train/images/873.png": [
+        "data_isic2018/train/masks/873.png"
+    ],
+    "data_isic2018/train/images/1411.png": [
+        "data_isic2018/train/masks/1411.png"
+    ],
+    "data_isic2018/train/images/1685.png": [
+        "data_isic2018/train/masks/1685.png"
+    ],
+    "data_isic2018/train/images/187.png": [
+        "data_isic2018/train/masks/187.png"
+    ],
+    "data_isic2018/train/images/415.png": [
+        "data_isic2018/train/masks/415.png"
+    ],
+    "data_isic2018/train/images/1705.png": [
+        "data_isic2018/train/masks/1705.png"
+    ],
+    "data_isic2018/train/images/1808.png": [
+        "data_isic2018/train/masks/1808.png"
+    ],
+    "data_isic2018/train/images/503.png": [
+        "data_isic2018/train/masks/503.png"
+    ],
+    "data_isic2018/train/images/810.png": [
+        "data_isic2018/train/masks/810.png"
+    ],
+    "data_isic2018/train/images/1591.png": [
+        "data_isic2018/train/masks/1591.png"
+    ],
+    "data_isic2018/train/images/165.png": [
+        "data_isic2018/train/masks/165.png"
+    ],
+    "data_isic2018/train/images/1019.png": [
+        "data_isic2018/train/masks/1019.png"
+    ],
+    "data_isic2018/train/images/1615.png": [
+        "data_isic2018/train/masks/1615.png"
+    ],
+    "data_isic2018/train/images/465.png": [
+        "data_isic2018/train/masks/465.png"
+    ],
+    "data_isic2018/train/images/630.png": [
+        "data_isic2018/train/masks/630.png"
+    ],
+    "data_isic2018/train/images/900.png": [
+        "data_isic2018/train/masks/900.png"
+    ],
+    "data_isic2018/train/images/774.png": [
+        "data_isic2018/train/masks/774.png"
+    ],
+    "data_isic2018/train/images/1007.png": [
+        "data_isic2018/train/masks/1007.png"
+    ],
+    "data_isic2018/train/images/602.png": [
+        "data_isic2018/train/masks/602.png"
+    ],
+    "data_isic2018/train/images/1602.png": [
+        "data_isic2018/train/masks/1602.png"
+    ],
+    "data_isic2018/train/images/880.png": [
+        "data_isic2018/train/masks/880.png"
+    ],
+    "data_isic2018/train/images/2.png": [
+        "data_isic2018/train/masks/2.png"
+    ],
+    "data_isic2018/train/images/34.png": [
+        "data_isic2018/train/masks/34.png"
+    ],
+    "data_isic2018/train/images/1070.png": [
+        "data_isic2018/train/masks/1070.png"
+    ],
+    "data_isic2018/train/images/1419.png": [
+        "data_isic2018/train/masks/1419.png"
+    ],
+    "data_isic2018/train/images/1565.png": [
+        "data_isic2018/train/masks/1565.png"
+    ],
+    "data_isic2018/train/images/527.png": [
+        "data_isic2018/train/masks/527.png"
+    ],
+    "data_isic2018/train/images/734.png": [
+        "data_isic2018/train/masks/734.png"
+    ],
+    "data_isic2018/train/images/432.png": [
+        "data_isic2018/train/masks/432.png"
+    ],
+    "data_isic2018/train/images/160.png": [
+        "data_isic2018/train/masks/160.png"
+    ],
+    "data_isic2018/train/images/385.png": [
+        "data_isic2018/train/masks/385.png"
+    ],
+    "data_isic2018/train/images/180.png": [
+        "data_isic2018/train/masks/180.png"
+    ],
+    "data_isic2018/train/images/1261.png": [
+        "data_isic2018/train/masks/1261.png"
+    ],
+    "data_isic2018/train/images/420.png": [
+        "data_isic2018/train/masks/420.png"
+    ],
+    "data_isic2018/train/images/1719.png": [
+        "data_isic2018/train/masks/1719.png"
+    ],
+    "data_isic2018/train/images/35.png": [
+        "data_isic2018/train/masks/35.png"
+    ],
+    "data_isic2018/train/images/773.png": [
+        "data_isic2018/train/masks/773.png"
+    ],
+    "data_isic2018/train/images/1522.png": [
+        "data_isic2018/train/masks/1522.png"
+    ],
+    "data_isic2018/train/images/1225.png": [
+        "data_isic2018/train/masks/1225.png"
+    ],
+    "data_isic2018/train/images/365.png": [
+        "data_isic2018/train/masks/365.png"
+    ],
+    "data_isic2018/train/images/1175.png": [
+        "data_isic2018/train/masks/1175.png"
+    ],
+    "data_isic2018/train/images/1034.png": [
+        "data_isic2018/train/masks/1034.png"
+    ],
+    "data_isic2018/train/images/580.png": [
+        "data_isic2018/train/masks/580.png"
+    ],
+    "data_isic2018/train/images/1248.png": [
+        "data_isic2018/train/masks/1248.png"
+    ],
+    "data_isic2018/train/images/1101.png": [
+        "data_isic2018/train/masks/1101.png"
+    ],
+    "data_isic2018/train/images/7.png": [
+        "data_isic2018/train/masks/7.png"
+    ],
+    "data_isic2018/train/images/1435.png": [
+        "data_isic2018/train/masks/1435.png"
+    ],
+    "data_isic2018/train/images/1873.png": [
+        "data_isic2018/train/masks/1873.png"
+    ],
+    "data_isic2018/train/images/86.png": [
+        "data_isic2018/train/masks/86.png"
+    ],
+    "data_isic2018/train/images/244.png": [
+        "data_isic2018/train/masks/244.png"
+    ],
+    "data_isic2018/train/images/192.png": [
+        "data_isic2018/train/masks/192.png"
+    ],
+    "data_isic2018/train/images/364.png": [
+        "data_isic2018/train/masks/364.png"
+    ],
+    "data_isic2018/train/images/268.png": [
+        "data_isic2018/train/masks/268.png"
+    ],
+    "data_isic2018/train/images/1043.png": [
+        "data_isic2018/train/masks/1043.png"
+    ],
+    "data_isic2018/train/images/574.png": [
+        "data_isic2018/train/masks/574.png"
+    ],
+    "data_isic2018/train/images/1209.png": [
+        "data_isic2018/train/masks/1209.png"
+    ],
+    "data_isic2018/train/images/232.png": [
+        "data_isic2018/train/masks/232.png"
+    ],
+    "data_isic2018/train/images/1042.png": [
+        "data_isic2018/train/masks/1042.png"
+    ],
+    "data_isic2018/train/images/1860.png": [
+        "data_isic2018/train/masks/1860.png"
+    ],
+    "data_isic2018/train/images/360.png": [
+        "data_isic2018/train/masks/360.png"
+    ],
+    "data_isic2018/train/images/211.png": [
+        "data_isic2018/train/masks/211.png"
+    ],
+    "data_isic2018/train/images/964.png": [
+        "data_isic2018/train/masks/964.png"
+    ],
+    "data_isic2018/train/images/1696.png": [
+        "data_isic2018/train/masks/1696.png"
+    ],
+    "data_isic2018/train/images/940.png": [
+        "data_isic2018/train/masks/940.png"
+    ],
+    "data_isic2018/train/images/702.png": [
+        "data_isic2018/train/masks/702.png"
+    ],
+    "data_isic2018/train/images/1202.png": [
+        "data_isic2018/train/masks/1202.png"
+    ],
+    "data_isic2018/train/images/1803.png": [
+        "data_isic2018/train/masks/1803.png"
+    ],
+    "data_isic2018/train/images/896.png": [
+        "data_isic2018/train/masks/896.png"
+    ],
+    "data_isic2018/train/images/1712.png": [
+        "data_isic2018/train/masks/1712.png"
+    ],
+    "data_isic2018/train/images/1008.png": [
+        "data_isic2018/train/masks/1008.png"
+    ],
+    "data_isic2018/train/images/522.png": [
+        "data_isic2018/train/masks/522.png"
+    ],
+    "data_isic2018/train/images/132.png": [
+        "data_isic2018/train/masks/132.png"
+    ],
+    "data_isic2018/train/images/263.png": [
+        "data_isic2018/train/masks/263.png"
+    ],
+    "data_isic2018/train/images/1060.png": [
+        "data_isic2018/train/masks/1060.png"
+    ],
+    "data_isic2018/train/images/77.png": [
+        "data_isic2018/train/masks/77.png"
+    ],
+    "data_isic2018/train/images/1654.png": [
+        "data_isic2018/train/masks/1654.png"
+    ],
+    "data_isic2018/train/images/200.png": [
+        "data_isic2018/train/masks/200.png"
+    ],
+    "data_isic2018/train/images/1415.png": [
+        "data_isic2018/train/masks/1415.png"
+    ],
+    "data_isic2018/train/images/1852.png": [
+        "data_isic2018/train/masks/1852.png"
+    ],
+    "data_isic2018/train/images/1364.png": [
+        "data_isic2018/train/masks/1364.png"
+    ],
+    "data_isic2018/train/images/1406.png": [
+        "data_isic2018/train/masks/1406.png"
+    ],
+    "data_isic2018/train/images/1716.png": [
+        "data_isic2018/train/masks/1716.png"
+    ],
+    "data_isic2018/train/images/1727.png": [
+        "data_isic2018/train/masks/1727.png"
+    ],
+    "data_isic2018/train/images/245.png": [
+        "data_isic2018/train/masks/245.png"
+    ],
+    "data_isic2018/train/images/300.png": [
+        "data_isic2018/train/masks/300.png"
+    ],
+    "data_isic2018/train/images/1636.png": [
+        "data_isic2018/train/masks/1636.png"
+    ],
+    "data_isic2018/train/images/1494.png": [
+        "data_isic2018/train/masks/1494.png"
+    ],
+    "data_isic2018/train/images/1149.png": [
+        "data_isic2018/train/masks/1149.png"
+    ],
+    "data_isic2018/train/images/1267.png": [
+        "data_isic2018/train/masks/1267.png"
+    ],
+    "data_isic2018/train/images/1686.png": [
+        "data_isic2018/train/masks/1686.png"
+    ],
+    "data_isic2018/train/images/1467.png": [
+        "data_isic2018/train/masks/1467.png"
+    ],
+    "data_isic2018/train/images/1557.png": [
+        "data_isic2018/train/masks/1557.png"
+    ],
+    "data_isic2018/train/images/1554.png": [
+        "data_isic2018/train/masks/1554.png"
+    ],
+    "data_isic2018/train/images/1869.png": [
+        "data_isic2018/train/masks/1869.png"
+    ],
+    "data_isic2018/train/images/408.png": [
+        "data_isic2018/train/masks/408.png"
+    ],
+    "data_isic2018/train/images/16.png": [
+        "data_isic2018/train/masks/16.png"
+    ],
+    "data_isic2018/train/images/1245.png": [
+        "data_isic2018/train/masks/1245.png"
+    ],
+    "data_isic2018/train/images/131.png": [
+        "data_isic2018/train/masks/131.png"
+    ],
+    "data_isic2018/train/images/496.png": [
+        "data_isic2018/train/masks/496.png"
+    ],
+    "data_isic2018/train/images/1834.png": [
+        "data_isic2018/train/masks/1834.png"
+    ],
+    "data_isic2018/train/images/1780.png": [
+        "data_isic2018/train/masks/1780.png"
+    ],
+    "data_isic2018/train/images/1604.png": [
+        "data_isic2018/train/masks/1604.png"
+    ],
+    "data_isic2018/train/images/1499.png": [
+        "data_isic2018/train/masks/1499.png"
+    ],
+    "data_isic2018/train/images/1172.png": [
+        "data_isic2018/train/masks/1172.png"
+    ],
+    "data_isic2018/train/images/1016.png": [
+        "data_isic2018/train/masks/1016.png"
+    ],
+    "data_isic2018/train/images/1349.png": [
+        "data_isic2018/train/masks/1349.png"
+    ],
+    "data_isic2018/train/images/1066.png": [
+        "data_isic2018/train/masks/1066.png"
+    ],
+    "data_isic2018/train/images/43.png": [
+        "data_isic2018/train/masks/43.png"
+    ],
+    "data_isic2018/train/images/861.png": [
+        "data_isic2018/train/masks/861.png"
+    ],
+    "data_isic2018/train/images/1054.png": [
+        "data_isic2018/train/masks/1054.png"
+    ],
+    "data_isic2018/train/images/1662.png": [
+        "data_isic2018/train/masks/1662.png"
+    ],
+    "data_isic2018/train/images/1305.png": [
+        "data_isic2018/train/masks/1305.png"
+    ],
+    "data_isic2018/train/images/247.png": [
+        "data_isic2018/train/masks/247.png"
+    ],
+    "data_isic2018/train/images/454.png": [
+        "data_isic2018/train/masks/454.png"
+    ],
+    "data_isic2018/train/images/1859.png": [
+        "data_isic2018/train/masks/1859.png"
+    ],
+    "data_isic2018/train/images/1613.png": [
+        "data_isic2018/train/masks/1613.png"
+    ],
+    "data_isic2018/train/images/140.png": [
+        "data_isic2018/train/masks/140.png"
+    ],
+    "data_isic2018/train/images/69.png": [
+        "data_isic2018/train/masks/69.png"
+    ],
+    "data_isic2018/train/images/1376.png": [
+        "data_isic2018/train/masks/1376.png"
+    ],
+    "data_isic2018/train/images/1462.png": [
+        "data_isic2018/train/masks/1462.png"
+    ],
+    "data_isic2018/train/images/354.png": [
+        "data_isic2018/train/masks/354.png"
+    ],
+    "data_isic2018/train/images/212.png": [
+        "data_isic2018/train/masks/212.png"
+    ],
+    "data_isic2018/train/images/858.png": [
+        "data_isic2018/train/masks/858.png"
+    ],
+    "data_isic2018/train/images/1806.png": [
+        "data_isic2018/train/masks/1806.png"
+    ],
+    "data_isic2018/train/images/538.png": [
+        "data_isic2018/train/masks/538.png"
+    ],
+    "data_isic2018/train/images/92.png": [
+        "data_isic2018/train/masks/92.png"
+    ],
+    "data_isic2018/train/images/429.png": [
+        "data_isic2018/train/masks/429.png"
+    ],
+    "data_isic2018/train/images/926.png": [
+        "data_isic2018/train/masks/926.png"
+    ],
+    "data_isic2018/train/images/1213.png": [
+        "data_isic2018/train/masks/1213.png"
+    ],
+    "data_isic2018/train/images/1442.png": [
+        "data_isic2018/train/masks/1442.png"
+    ],
+    "data_isic2018/train/images/203.png": [
+        "data_isic2018/train/masks/203.png"
+    ],
+    "data_isic2018/train/images/1171.png": [
+        "data_isic2018/train/masks/1171.png"
+    ],
+    "data_isic2018/train/images/770.png": [
+        "data_isic2018/train/masks/770.png"
+    ],
+    "data_isic2018/train/images/1374.png": [
+        "data_isic2018/train/masks/1374.png"
+    ],
+    "data_isic2018/train/images/1161.png": [
+        "data_isic2018/train/masks/1161.png"
+    ],
+    "data_isic2018/train/images/1618.png": [
+        "data_isic2018/train/masks/1618.png"
+    ],
+    "data_isic2018/train/images/1823.png": [
+        "data_isic2018/train/masks/1823.png"
+    ],
+    "data_isic2018/train/images/1477.png": [
+        "data_isic2018/train/masks/1477.png"
+    ],
+    "data_isic2018/train/images/1720.png": [
+        "data_isic2018/train/masks/1720.png"
+    ],
+    "data_isic2018/train/images/404.png": [
+        "data_isic2018/train/masks/404.png"
+    ],
+    "data_isic2018/train/images/783.png": [
+        "data_isic2018/train/masks/783.png"
+    ],
+    "data_isic2018/train/images/1188.png": [
+        "data_isic2018/train/masks/1188.png"
+    ],
+    "data_isic2018/train/images/1851.png": [
+        "data_isic2018/train/masks/1851.png"
+    ],
+    "data_isic2018/train/images/859.png": [
+        "data_isic2018/train/masks/859.png"
+    ],
+    "data_isic2018/train/images/928.png": [
+        "data_isic2018/train/masks/928.png"
+    ]
+}
